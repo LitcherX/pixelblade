@@ -66,4 +66,4 @@ npm run e2e         # browser tests, with the sample data in site/e2e/data
 node sync/src/main.ts --once    # a real sync into data/
 ```
 
-Texts and pictures come from [pixelblade.fandom.com](https://pixelblade.fandom.com) and [pixelblade.wiki](https://pixelblade.wiki), under CC BY-SA. What to build and why: `docs/superpowers/specs/`.
+Texts and pictures come from [pixelblade.fandom.com](https://pixelblade.fandom.com) and [pixelblade.wiki](https://pixelblade.wiki), under CC BY-SA.

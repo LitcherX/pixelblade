@@ -1,10 +1,31 @@
+# Packages and build output
 node_modules/
 dist/
-.superpowers/
-.env
-data/
+.astro/
 *.log
+
+# Test output
 test-results/
 playwright-report/
-.astro/
-site/.astro/
+
+# Secrets and synced wiki data
+.env
+data/
+
+# Documents and design files used to make the site
+/docs/
+/design/
+/reports/
+/research_notes/
+/pixel-blade-wiki-handoff.zip
+
+# AI files
+CLAUDE.md
+.claude/
+.superpowers/
+/graphify-out/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
