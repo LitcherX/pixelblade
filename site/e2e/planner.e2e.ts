@@ -133,3 +133,13 @@ test('the planner fits a phone', async ({ page }) => {
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   expect((await dps(page).boundingBox())!.y).toBeLessThan((await page.getByLabel('Weapon', { exact: true }).boundingBox())!.y);
 });
+
+test('the planner keeps working when the builds service fails', async ({ page }) => {
+  await page.route('**/api/**', (r) => r.fulfill({ status: 500, json: { error: 'Something went wrong' } }));
+  await open(page);
+  await page.getByLabel('Weapon', { exact: true }).selectOption('Atlantis');
+  await expect(dps(page)).toContainText('28,460');
+  await expect(page.getByRole('region', { name: 'Time to clear' })).toContainText('Health unknown');
+  await page.getByRole('button', { name: 'Save and get link' }).click();
+  await expect(page.getByRole('status')).toContainText('Something went wrong');
+});

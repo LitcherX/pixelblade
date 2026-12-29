@@ -73,7 +73,7 @@
     } catch { notice = OFFLINE; }
   }
   async function loadEstimates() {
-    try { estimates = (await api<HealthEstimate[]>('hits')).data; } catch { estimates = []; }
+    try { const { status, data } = await api<HealthEstimate[]>('hits'); estimates = status === 200 ? data : []; } catch { estimates = []; }
   }
   if (savedId) void load(savedId);
   void loadEstimates();
