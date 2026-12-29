@@ -11,7 +11,11 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "@types/sanitize-html": "^2.16.2",
     "typescript": "^7.1.2",
     "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "sanitize-html": "^2.19.0"
   }
 }

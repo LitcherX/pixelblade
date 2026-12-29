@@ -29,6 +29,7 @@ Three containers: `sync` (fetch, parse, build), `web` (Caddy: static files, pass
 - **API:** `https://pixelblade.fandom.com/api.php` (`action=query`, `prop=revisions`, `rvprop=ids|content`, `rvslots=main`, `formatversion=2`; `action=parse` for rendered HTML). Checked 2026-12-29: the API answers this server, while ordinary Fandom pages return a browser challenge. Use the API only; if it is blocked too, stop and report it.
 - **Second source:** pixelblade.wiki (CC BY-SA 4.0), for attack speeds and for tier stats Fandom lacks or has in the wrong tier. Its robots.txt bars automated tools from `/w/` (including the API), so read only `/wiki/<page>`, once a day, one request every 2 seconds. Every value keeps its source, and a disagreement with Fandom is shown, not hidden.
 - **Build:** strip scripts and event handlers from wiki HTML; point links and images to local copies; download images in the sync. Publish by swapping a directory only after a successful build.
+- **Images, open:** checked 2026-12-29, Fandom's image server (`static.wikia.nocookie.net`) answers this server with a browser challenge, so the sync does not contact it. Until the owner picks a source, pages use the line icons.
 - **Search:** Pagefind.
 - **HTTPS:** the owner runs HAProxy in front and sets it up. Caddy serves plain HTTP on one internal port and keeps the shared password. Do not expose that port to the internet.
 - **Footer:** credits both wikis under CC BY-SA and says the site is unofficial.
