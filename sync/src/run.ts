@@ -5,7 +5,7 @@ import type { World } from '../../shared/types.ts';
 import { BlockedError, createClient, type Client } from './api.ts';
 import { parseBaits, parseClasses, parseEnchantments, parseFishing, parseItem, parsePoles, parseRing, parseWorld, parseWorlds } from './parse.ts';
 import { sanitize, slugs } from './sanitize.ts';
-import { merge, parsePictures, parseSecondSource, type Picture, type SecondItem } from './second.ts';
+import { decode, merge, parsePictures, parseSecondSource, type Picture, type SecondItem } from './second.ts';
 
 export type Result = 'published' | 'unchanged' | 'failed';
 export interface SyncOptions {
@@ -120,7 +120,7 @@ async function fetchSecond(cache: Cache, client: Client, dir: string, log: (m: s
     if (!wanted.has(short)) wanted.set(short, name);
   }
   const lists = await client.fetchSecondSource(SECOND_LISTS);
-  const listed = lists.flatMap(({ html }) => [...html.matchAll(/href="\/wiki\/([^":?#]+)"/g)].map(([, t]) => decodeURIComponent(t!).replaceAll('_', ' ')));
+  const listed = lists.flatMap(({ html }) => [...html.matchAll(/href="\/wiki\/([^":?#]+)"/g)].map(([, t]) => decode(t!)?.replaceAll('_', ' ') ?? ''));
   const titles = [...new Set(listed)].filter((title) => wanted.has(key(title)));
   const pages = await client.fetchSecondSource(titles);
   for (const { title, html } of pages) {
@@ -138,9 +138,9 @@ async function fetchPictures(cache: Cache, client: Client, dir: string, pictures
     const id = pictureKey(name);
     if (Object.hasOwn(cache.pictures, id) && cache.pictures[id]!.url === url) continue;
     try {
-      const bytes = await client.fetchPicture(url);
+      const { bytes, type } = await client.fetchPicture(url);
       const hash = createHash('sha256').update(url).digest('hex').slice(0, 8);
-      const file = `${slugs([name.slice(0, name.length - extname(name).length)]).values().next().value}-${hash}${extname(name).toLowerCase()}`;
+      const file = `${slugs([name.slice(0, name.length - extname(name).length)]).values().next().value}-${hash}.${type}`;
       await writeFile(join(dir, 'img', file), bytes);
       cache.pictures[id] = { url, file };
     } catch (error) {

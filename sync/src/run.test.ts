@@ -29,12 +29,12 @@ const client = (): Client => ({
   },
   async fetchSecondSource(titles) {
     calls.push(`second ${titles.join()}`);
-    return titles.flatMap((title) => title === 'Weapons' ? [{ title, html: '<a href="/wiki/Bow_of_Luna">x</a><a href="/wiki/Unrelated">x</a>' }]
+    return titles.flatMap((title) => title === 'Weapons' ? [{ title, html: '<a href="/wiki/Bow_of_Luna">x</a><a href="/wiki/Unrelated">x</a><a href="/wiki/%E0%A4%A">x</a>' }]
       : title === 'Bow of Luna' ? [{ title, html: fixture('second-bow-of-luna.html') }] : []);
   },
   async fetchPicture(url) {
     calls.push(`picture ${url.split('/').at(-1)}`);
-    return new TextEncoder().encode(url);
+    return { bytes: new TextEncoder().encode(url), type: 'webp' };
   },
   ...broken,
 });
@@ -126,7 +126,7 @@ describe('runSync', () => {
     it('stores them locally and gives them to items, worlds, bosses, poles and articles', async () => {
       await sync({ full: true });
       const { image } = read('items.json')[0];
-      expect(image).toMatch(/^\/img\/bow-of-luna-[0-9a-f]{8}\.png$/);
+      expect(image).toMatch(/^\/img\/bow-of-luna-[0-9a-f]{8}\.webp$/);
       expect(readFileSync(join(dir, 'current', image), 'utf8')).toMatch(/220px-Bow_Of_Luna/);
       const depths = read('worlds.json').find((w: { name: string }) => w.name === 'Sunken Depths');
       expect(depths.image).toMatch(/sunken-depths-island/);
@@ -142,7 +142,7 @@ describe('runSync', () => {
     });
     it('downloads each only once and carries on when one fails', async () => {
       const ok = broken.fetchPicture;
-      broken.fetchPicture = async (url) => { if (url.includes('Luna')) throw new Error('too big'); return new Uint8Array([1]); };
+      broken.fetchPicture = async (url) => { if (url.includes('Luna')) throw new Error('too big'); return { bytes: new Uint8Array([1]), type: 'png' }; };
       expect(await sync({ full: true })).toBe('published');
       expect(logs.join()).toMatch(/Bow_Of_Luna\.png.*too big/);
       broken.fetchPicture = ok;

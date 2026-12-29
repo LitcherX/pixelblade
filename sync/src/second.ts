@@ -74,14 +74,24 @@ export interface Picture { name: string; width: number; url: string }
 /** Pictures that only say a photo is still to come. */
 const PLACEHOLDERS = ['Voidsucks.jpg'];
 
+/** Null when an address is not properly encoded. */
+export function decode(text: string): string | null {
+  try {
+    return decodeURIComponent(text);
+  } catch {
+    return null;
+  }
+}
+
 /** The largest version of every picture on a rendered pixelblade.wiki page. */
 export function parsePictures(html: string): Picture[] {
   const found = new Map<string, Picture>();
   for (const [tag] of html.matchAll(/<img[^>]*>/g)) {
-    for (const [url, file, px] of tag.matchAll(/\/\/static\.wikitide\.net\/pixelbladewiki\/(?:thumb\/)?\w\/\w\w\/([^/"\s]+)(?:\/(\d+)px[^"\s]*)?/g)) {
-      const name = decodeURIComponent(file!);
+    const sources = [...tag.matchAll(/\ssrc(?:set)?="([^"]*)"/g)].map(([, value]) => value).join(' ');
+    for (const [url, file, px] of sources.matchAll(/\/\/static\.wikitide\.net\/pixelbladewiki\/(?:thumb\/)?\w\/\w\w\/([^/"\s]+)(?:\/(\d+)px[^"\s]*)?/g)) {
+      const name = decode(file!);
       const width = Number(px ?? 0);
-      if (PLACEHOLDERS.includes(name) || width < (found.get(name)?.width ?? 0)) continue;
+      if (!name || !/\.(?:png|jpe?g|webp|gif)$/i.test(name) || PLACEHOLDERS.includes(name) || width < (found.get(name)?.width ?? 0)) continue;
       found.set(name, { name, width, url: `https:${url}` });
     }
   }

@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { BlockedError, createClient } from './api.ts';
 
-type Reply = { status?: number; json?: unknown; text?: string; url?: string; type?: string };
+type Reply = { status?: number; json?: unknown; text?: string; url?: string; type?: string; body?: BodyInit };
 
 /** Answers each request from `answer`; records the URLs asked for. */
 function client(answer: (url: URL, call: number) => Reply | Error) {
@@ -14,7 +14,7 @@ function client(answer: (url: URL, call: number) => Reply | Error) {
     agents.push(new Headers(init?.headers).get('user-agent'));
     const r = answer(url, urls.length);
     if (r instanceof Error) throw r;
-    const res = new Response(r.text ?? JSON.stringify(r.json), {
+    const res = new Response(r.body ?? r.text ?? JSON.stringify(r.json), {
       status: r.status ?? 200,
       headers: { 'content-type': r.type ?? (r.text === undefined ? 'application/json' : 'text/html') },
     });
@@ -132,17 +132,28 @@ describe('fetchSecondSource', () => {
 
 describe('fetchPicture', () => {
   const url = 'https://static.wikitide.net/pixelbladewiki/thumb/f/f5/Volt.png/270px-Volt.png';
-  it('downloads a picture', async () => {
-    const { c, waits } = client(() => ({ text: 'PNG', type: 'image/png' }));
-    expect(new TextDecoder().decode(await c.fetchPicture(url))).toBe('PNG');
+  const png = '\x89PNG\r\n\x1a\n';
+  const latin = (text: string) => Uint8Array.from(text, (c) => c.charCodeAt(0));
+  it('downloads a picture and tells its real type', async () => {
+    const { c, waits } = client(() => ({ body: latin(png + 'data'), type: 'image/png' }));
+    expect(await c.fetchPicture(url)).toEqual({ bytes: latin(png + 'data'), type: 'png' });
     expect(waits).toEqual([500]);
+    for (const [start, type] of [['\xff\xd8\xff', 'jpg'], ['GIF89a', 'gif'], ['RIFF1234WEBP', 'webp']]) {
+      expect((await client(() => ({ body: latin(start!), type: 'image/png' })).c.fetchPicture(url)).type).toBe(type);
+    }
   });
-  it('refuses other places, page text, drawings with scripts and huge files', async () => {
-    const { c, urls } = client((u) => u.pathname.endsWith('big.png') ? { text: 'x'.repeat(2_000_001), type: 'image/png' }
-      : u.pathname.endsWith('svg') ? { text: '<svg>', type: 'image/svg+xml' } : { text: 'no' });
+  it('refuses other places and anything that is not a picture', async () => {
+    const { c, urls } = client((u) => u.pathname.endsWith('svg') ? { text: '<svg>', type: 'image/svg+xml' }
+      : u.pathname.endsWith('fake.png') ? { text: '<script>x</script>', type: 'image/png' } : { text: 'no' });
     for (const bad of ['https://static.wikia.nocookie.net/a.png', 'https://static.wikitide.net/otherwiki/a.png', 'http://static.wikitide.net/pixelbladewiki/a.png',
       'https://static.wikitide.net/pixelbladewiki/../otherwiki/a.png']) await expect(c.fetchPicture(bad)).rejects.toThrow();
     expect(urls).toHaveLength(0);
-    for (const file of ['a.png', 'a.svg', 'big.png']) await expect(c.fetchPicture(`https://static.wikitide.net/pixelbladewiki/${file}`)).rejects.toThrow();
+    for (const file of ['a.png', 'a.svg', 'fake.png']) await expect(c.fetchPicture(`https://static.wikitide.net/pixelbladewiki/${file}`)).rejects.toThrow(/no picture/);
+  });
+  it('stops reading a file that is too large', async () => {
+    let sent = 0;
+    const body = new ReadableStream({ pull(s) { sent++; if (sent > 1000) s.close(); else s.enqueue(new Uint8Array(100_000)); } });
+    await expect(client(() => ({ body, type: 'image/png' })).c.fetchPicture(url)).rejects.toThrow(/too large/);
+    expect(sent).toBeLessThan(30);
   });
 });

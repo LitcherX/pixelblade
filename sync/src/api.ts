@@ -1,7 +1,9 @@
 const FANDOM = 'https://pixelblade.fandom.com/api.php';
 const SECOND = 'https://pixelblade.wiki/wiki/';
 const PICTURES = 'https://static.wikitide.net/pixelbladewiki/';
-const PICTURE_TYPES = /^image\/(png|jpeg|webp|gif)\b/;
+/** What a file really is, by its first bytes. Never trust its name or the header alone. */
+const PICTURE_TYPES = { png: /^\x89PNG\r\n\x1a\n/, jpg: /^\xff\xd8\xff/, gif: /^GIF8[79]a/, webp: /^RIFF[^]{4}WEBP/ };
+export type PictureType = keyof typeof PICTURE_TYPES;
 const MAX_PICTURE_BYTES = 2_000_000;
 const PICTURE_WAIT = 500;
 const USER_AGENT = 'pixel-blade-wiki-sync/1.0 (private read-only copy)';
@@ -115,16 +117,25 @@ export function createClient(deps: { fetch?: typeof fetch; sleep?: (ms: number) 
       return pages;
     },
 
-    async fetchPicture(url: string): Promise<Uint8Array> {
+    async fetchPicture(url: string): Promise<{ bytes: Uint8Array; type: PictureType }> {
       const { href } = new URL(url);
       if (!href.startsWith(PICTURES)) throw new Error('not a picture of pixelblade.wiki');
       await sleep(PICTURE_WAIT);
       const res = await get(href);
-      const type = res.headers.get('content-type') ?? '';
-      if (!res.ok || !PICTURE_TYPES.test(type)) throw new Error(`no picture: ${res.status} ${type}`);
-      const bytes = new Uint8Array(await res.arrayBuffer());
-      if (bytes.length > MAX_PICTURE_BYTES) throw new Error(`picture too large: ${bytes.length} bytes`);
-      return bytes;
+      const chunks: Uint8Array[] = [];
+      let size = 0;
+      if (res.ok) {
+        for await (const chunk of res.body ?? []) {
+          size += chunk.length;
+          if (size > MAX_PICTURE_BYTES) throw new Error('picture too large');
+          chunks.push(chunk);
+        }
+      }
+      const bytes = new Uint8Array(Buffer.concat(chunks));
+      const start = Buffer.from(bytes.subarray(0, 16)).toString('latin1');
+      const type = (Object.keys(PICTURE_TYPES) as PictureType[]).find((t) => PICTURE_TYPES[t].test(start));
+      if (!type) throw new Error(`no picture: ${res.status} ${res.headers.get('content-type')}`);
+      return { bytes, type };
     },
   };
 }

@@ -87,4 +87,8 @@ describe('parsePictures', () => {
       { name: 'Small.png', width: 0, url: `https:${base}/a/ab/Small.png` },
     ]);
   });
+  it('ignores broken addresses, other attributes and files that are no pictures', () => {
+    const at = (file: string) => `//static.wikitide.net/pixelbladewiki/a/ab/${file}`;
+    expect(parsePictures(`<img src="${at('%E0%A4%A.png')}"><img alt="${at('Alt.png')}"><img src="${at('x.html')}"><img src="${at('Ok.PNG')}">`).map((p) => p.name)).toEqual(['Ok.PNG']);
+  });
 });
