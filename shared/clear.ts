@@ -13,17 +13,18 @@ export interface ClearTime {
 export function clearTime(
   w: WeaponStats,
   enemies: { health: number; count: number }[],
-  opts: { runs: number; random: () => number; damageBonusPct?: number[] },
+  opts: { runs: number; random: () => number; damageBonusPct?: number[]; critDamageLossPct?: number },
 ): ClearTime | null {
   const hit = w.damage * damageFactor(opts.damageBonusPct);
   if (w.speed === undefined || hit <= 0) return null;
   const crit = critChance(w.critPct);
+  const critHit = hit * (CRIT_MULTIPLIER - (opts.critDamageLossPct ?? 0) / 100);
   const times: number[] = [];
   for (let run = 0; run < opts.runs; run++) {
     let hits = 0;
     for (const { health, count } of enemies) {
       for (let e = 0; e < count; e++) {
-        for (let left = health; left > 0; hits++) left -= opts.random() < crit ? hit * CRIT_MULTIPLIER : hit;
+        for (let left = health; left > 0; hits++) left -= opts.random() < crit ? critHit : hit;
       }
     }
     times.push(hits / w.speed);

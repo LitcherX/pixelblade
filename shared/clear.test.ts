@@ -28,4 +28,10 @@ describe('clearTime', () => {
     expect(clearTime({ damage: 5000, critPct: 0 }, world, { runs: 1, random: never })).toBeNull();
     expect(clearTime({ damage: 5000, speed: 1, critPct: 0 }, world, { runs: 1, random: never, damageBonusPct: [-100] })).toBeNull();
   });
+  it('makes crits weaker when crit damage is lost', () => {
+    const w = { damage: 100, critPct: 100, speed: 1 };
+    const time = (critDamageLossPct: number) => clearTime(w, [{ health: 140, count: 1 }], { runs: 5, random: Math.random, critDamageLossPct })!.mean;
+    expect(time(0)).toBe(1);
+    expect(time(30)).toBe(2);
+  });
 });
