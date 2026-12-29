@@ -147,9 +147,10 @@ function content(cache: Cache, log: (m: string) => void): { files: Map<string, s
     return found;
   };
 
-  const items = parseAll(parseItem).map((item) => {
-    const second = cache.second[key(item.name)];
-    return { ...(second ? merge(item, second) : item), path: `/${item.kind}s/${slug.get(item.name)}` };
+  const items = parseAll((title, wikitext) => {
+    const item = parseItem(title, wikitext);
+    const second = Object.hasOwn(cache.second, key(title)) ? cache.second[key(title)] : undefined;
+    return item && { ...(second ? merge(item, second) : item), path: `/${item.kind}s/${slug.get(title)}` };
   });
   const listed = from('Worlds', parseWorlds);
   const worlds = parseAll(parseWorld).map((world: World) => {

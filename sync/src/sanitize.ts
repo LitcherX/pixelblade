@@ -4,11 +4,25 @@ const FANDOM = 'pixelblade.fandom.com';
 const PICTURES = 'static.wikia.nocookie.net';
 const BASE = `https://${FANDOM}/`;
 
+/** File names may have 255 bytes. This leaves room for a number and an extension. */
+const MAX_SLUG_BYTES = 200;
+
+function shorten(text: string): string {
+  let bytes = 0;
+  let short = '';
+  for (const char of text) {
+    bytes += Buffer.byteLength(char);
+    if (bytes > MAX_SLUG_BYTES) break;
+    short += char;
+  }
+  return short;
+}
+
 /** Local names for wiki pages: safe as file name and address, and unique. */
 export function slugs(titles: string[]): Map<string, string> {
   const taken = new Set<string>();
   return new Map(titles.map((title) => {
-    const base = title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'page';
+    const base = shorten(title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-/, '')).replace(/-$/, '') || 'page';
     let slug = base;
     for (let n = 2; taken.has(slug); n++) slug = `${base}-${n}`;
     taken.add(slug);

@@ -55,4 +55,12 @@ describe('slugs', () => {
       ['A-B', 'a-b'], ['A B', 'a-b-2'], ['???', 'page'],
     ]);
   });
+  it('fits the longest titles in a file name, still unique', () => {
+    const names = [...slugs(['あ'.repeat(85), 'あ'.repeat(84) + 'い', 'İ'.repeat(127)]).values()];
+    expect(new Set(names).size).toBe(3);
+    for (const name of names) {
+      expect(Buffer.byteLength(`${name}.json`)).toBeLessThanOrEqual(255);
+      expect(name).not.toContain('\uFFFD');
+    }
+  });
 });

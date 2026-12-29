@@ -111,6 +111,21 @@ describe('runSync', () => {
     expect(existsSync(join(dir, 'current/pages/empty.json'))).toBe(false);
     expect(read('pages/books.json').html).toBe('<p>ok <span>x</span></p>');
   });
+  it('reads an item named like a built-in property', async () => {
+    wiki.Constructor = { revid: 1, text: fixture('volt.wikitext') };
+    expect(await sync({ full: true })).toBe('published');
+    expect(read('items.json').map((i: { name: string }) => i.name)).toContain('Constructor');
+  });
+  it('skips an item whose second wiki data is broken', async () => {
+    await sync({ full: true });
+    const cache = JSON.parse(readFileSync(join(dir, 'cache.json'), 'utf8'));
+    wiki.Volt = { revid: 1, text: fixture('volt.wikitext') };
+    cache.second.volt = {};
+    writeFileSync(join(dir, 'cache.json'), JSON.stringify(cache));
+    expect(await sync()).toBe('published');
+    expect(logs.join()).toMatch(/Volt: /);
+    expect(read('items.json').map((i: { name: string }) => i.name)).toEqual(['Bow Of Luna']);
+  });
   it('drops pages that were deleted on the wiki', async () => {
     await sync({ full: true });
     delete wiki['Rage Ring'];
