@@ -45,7 +45,7 @@ function healthRange(hits:number, w:{damage:number;critPct:number}, damageBonusP
 function clearTime(w, enemies:{health:number;count:number}[], opts:{runs:number;random:()=>number;damageBonusPct?:number[]}): {mean:number;low:number;high:number}|null
 ```
 - [ ] Test `dps`: `(26757.5,1.3,36.3)===41098`; `(12083.2,1.3,90)===22777`; bonuses `[80,20]` double it; crit above 100% counts as 100%; `critDamageLossPct:30` at 90% crit gives 18536 for Volt; no speed gives `null`.
-- [ ] Test `healthRange`: 1 hit at 17933.1 gives min 0, max 17933.1; 5 hits at 26.6% crit gives 81274 to 101593 (rounded).
+- [ ] Test `healthRange`: 1 hit at 17933.1 gives min 0, max 17933.1; 5 hits at 26.6% crit gives 81273 to 101591 (rounded).
 - [ ] Test `clearTime`: 200 enemies of 5000 health with Bow Of Luna tier 6 takes 200 hits / 1.3 = 153.8 s; damage beyond a kill is wasted; no speed gives `null`.
 - [ ] Run `npx vitest run shared` (FAIL), implement, run (PASS), commit.
 
