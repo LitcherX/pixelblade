@@ -21,7 +21,7 @@
   const valid = $derived(spaces !== null && Number.isInteger(spaces) && spaces >= 1 && spaces <= MAX);
   const odds = $derived(catchOdds(drops.filter((d) => d.area === area), luck, lures));
   const about = (t: Tackle) => [t.luck === null ? 'luck unknown' : `${t.luck}% luck`, t.lure && `draws ${t.lure}`].filter(Boolean).join(', ');
-  const pct = (n: number) => `${n >= 10 ? n.toFixed(1).replace(/\.0$/, '') : Number(n.toPrecision(3))}%`;
+  const pct = (n: number) => n > 99.9 && n < 100 ? 'over 99.9%' : `${n >= 10 ? n.toFixed(1).replace(/\.0$/, '') : Number(n.toPrecision(3))}%`;
 </script>
 
 <div class="stack">

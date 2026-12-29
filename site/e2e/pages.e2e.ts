@@ -24,6 +24,7 @@ test('the fishing calculator counts a full bag', async ({ page }) => {
   await expect(row).toContainText('5%');
   await expect(row).toContainText('2.5');
   await expect(row).toContainText('92.3%');
+  await expect(page.getByRole('row', { name: /^Grey Fish/ })).toContainText('over 99.9%');
   await expect(page.getByText('Estimate', { exact: true })).toBeHidden();
   await page.getByLabel('Bait').selectOption('Magic Eyeballs');
   await expect(page.getByText('Estimate', { exact: true })).toBeVisible();

@@ -34,4 +34,15 @@ describe('clearTime', () => {
     expect(time(0)).toBe(1);
     expect(time(30)).toBe(2);
   });
+  it('stays quick and right for enemies that take very many hits', () => {
+    const w = { damage: 10, critPct: 40, speed: 1 };
+    let rolls = 0;
+    const random = () => { rolls++; return Math.random(); };
+    const huge = clearTime(w, [{ health: 1e9, count: 200 }], { runs: 1000, random })!;
+    expect(huge.mean / ((200 * 1e9) / 12)).toBeCloseTo(1, 4);
+    expect(rolls).toBeLessThan(10_000_000);
+    // Just below and above the switch the results must meet.
+    const per = (health: number) => clearTime(w, [{ health, count: 200 }], { runs: 300, random: Math.random })!.mean / health;
+    expect(per(400) / per(300)).toBeCloseTo(1, 1);
+  });
 });

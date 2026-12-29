@@ -1,0 +1,38 @@
+name: pixel-blade-wiki
+
+services:
+  sync:
+    build: { context: ., dockerfile: docker/node.Dockerfile, target: sync }
+    init: true
+    restart: unless-stopped
+    environment: { SYNC_DIR: /data }
+    volumes: ["site:/data"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+
+  builds:
+    build: { context: ., dockerfile: docker/node.Dockerfile, target: builds }
+    init: true
+    restart: unless-stopped
+    environment: { BUILDS_DIR: /data, CATALOGUE: /site/current/catalogue.json, PORT: "8081" }
+    volumes: ["builds:/data", "site:/site:ro"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8081/api/health"]
+      interval: 30s
+
+  web:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      SITE_USER: ${SITE_USER:?Set SITE_USER in .env}
+      SITE_PASSWORD_HASH: ${SITE_PASSWORD_HASH:?Set SITE_PASSWORD_HASH in .env}
+    ports: ["${SITE_BIND:-127.0.0.1}:${SITE_PORT:-8090}:8080"]
+    volumes: ["./docker/Caddyfile:/etc/caddy/Caddyfile:ro", "site:/srv/site:ro"]
+    security_opt: ["no-new-privileges:true"]
+    depends_on: [builds]
+
+volumes:
+  site:
+  builds:

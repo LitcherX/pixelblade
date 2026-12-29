@@ -30,6 +30,8 @@ interface Cache {
   /** By file name without extension, in letters and digits only. */
   pictures: Record<string, { url: string; file: string }>;
   publishedItems: number;
+  /** When both wikis were last read completely, in ms. */
+  lastFull?: number;
 }
 
 const TEMPLATES = ['Template:Poles', 'Template:Baits'];
@@ -50,6 +52,7 @@ export async function runSync({ full, dir, client = createClient(), build = copy
     const cache = await readCache(dir);
     try {
       await fetchChanges(cache, client, dir, full, log);
+      if (full) cache.lastFull = Date.now();
     } finally {
       await writeCache(dir, cache);
     }
@@ -65,6 +68,8 @@ export async function runSync({ full, dir, client = createClient(), build = copy
     return 'failed';
   }
 }
+
+export const lastFullRun = async (dir: string) => (await readCache(dir)).lastFull ?? -Infinity;
 
 const EMPTY: Cache = { pages: {}, templates: {}, second: {}, pictures: {}, publishedItems: 0 };
 
@@ -267,12 +272,12 @@ async function publish(dir: string, files: Map<string, string>, pictures: string
 const HOUR = 3_600_000;
 
 /** Runs every hour, one after the other, and once a day in full. Never returns. */
-export async function schedule({ run, now = Date.now, sleep = (ms) => new Promise<void>((done) => setTimeout(done, ms)) }: {
+export async function schedule({ run, lastFull = -Infinity, now = Date.now, sleep = (ms) => new Promise<void>((done) => setTimeout(done, ms)) }: {
   run: (full: boolean) => Promise<Result>;
+  lastFull?: number;
   now?: () => number;
   sleep?: (ms: number) => Promise<void>;
 }): Promise<never> {
-  let lastFull = -Infinity;
   for (;;) {
     const start = now();
     const full = start - lastFull >= 24 * HOUR;

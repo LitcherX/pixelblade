@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { BlockedError, type Client } from './api.ts';
-import { runSync, schedule, type SyncOptions } from './run.ts';
+import { lastFullRun, runSync, schedule, type SyncOptions } from './run.ts';
 
 const fixture = (name: string) => readFileSync(new URL(`../../fixtures/${name}`, import.meta.url), 'utf8');
 
@@ -152,6 +152,17 @@ describe('runSync', () => {
       expect(calls.filter((c) => c.startsWith('picture'))).toEqual(['picture 220px-Bow_Of_Luna.png']);
     });
   });
+  it('remembers the last complete full run, for after a restart', async () => {
+    expect(await lastFullRun(dir)).toBe(-Infinity);
+    await sync();
+    expect(await lastFullRun(dir)).toBe(-Infinity);
+    await sync({ full: true });
+    const at = await lastFullRun(dir);
+    expect(Math.abs(Date.now() - at)).toBeLessThan(5000);
+    broken.fetchSecondSource = async () => { throw new BlockedError('403'); };
+    await sync({ full: true });
+    expect(await lastFullRun(dir)).toBe(at);
+  });
   it('publishes again when the site itself is a new version', async () => {
     expect(await sync({ version: 'a' })).toBe('published');
     expect(await sync({ version: 'a' })).toBe('unchanged');
@@ -271,5 +282,15 @@ describe('schedule', () => {
     })).rejects.toBe(stop);
     expect(runs.map(([h]) => h)).toEqual(runs.map((_, i) => i));
     expect(runs.filter(([, full]) => full).map(([h]) => h)).toEqual([0, 24]);
+  });
+  it('does not start with a full run soon after the last one', async () => {
+    const HOUR = 3_600_000;
+    let now = 100 * HOUR;
+    const runs: boolean[] = [];
+    await expect(schedule({
+      lastFull: 90 * HOUR, now: () => now, sleep: async (ms) => { now += ms; if (runs.length > 14) throw new Error('stop'); },
+      run: async (full) => { runs.push(full); return 'unchanged'; },
+    })).rejects.toThrow('stop');
+    expect(runs.indexOf(true)).toBe(14);
   });
 });

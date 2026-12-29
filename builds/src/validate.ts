@@ -4,7 +4,7 @@ import { DIFFICULTIES, ENEMIES, MAX_ENCHANTS, type Build, type Catalogue, type C
 export class InvalidError extends Error {}
 
 const MAX_RING_PCT = 1000;
-const MAX_BONUS_PCT = 10_000;
+const MAX_BONUS_PCT = 2000;
 const MAX_HITS = 1000;
 
 function check(ok: boolean, message: string): asserts ok {

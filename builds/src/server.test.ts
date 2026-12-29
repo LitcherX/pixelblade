@@ -141,6 +141,6 @@ describe('hits', () => {
   });
   it.each<[string, object]>([
     ['0 hits', { hits: 0 }], ['1001 hits', { hits: 1001 }], ['half a hit', { hits: 1.5 }], ['an unknown world', { world: 'Moon' }], ['an unknown difficulty', { difficulty: 'Easy' }],
-    ['an unknown enemy', { enemy: 'cat' }], ['an armor', { weapon: 'Mushroom Armor' }], ['an unknown tier', { tier: 9 }], ['a text bonus', { damageBonusPct: '10' }], ['a bonus below -100%', { damageBonusPct: -101 }],
+    ['an unknown enemy', { enemy: 'cat' }], ['an armor', { weapon: 'Mushroom Armor' }], ['an unknown tier', { tier: 9 }], ['a text bonus', { damageBonusPct: '10' }], ['a bonus below -100%', { damageBonusPct: -101 }], ['a bonus above 2000%', { damageBonusPct: 2001 }],
   ])('refuses %s', async (_, change) => expect((await post('/api/hits', { ...report, ...change })).status).toBe(400));
 });

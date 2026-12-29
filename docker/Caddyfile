@@ -1,0 +1,37 @@
+{
+	admin off
+	auto_https off
+}
+
+:8080 {
+	# HAProxy adds HTTPS and stands in front of this port.
+	basic_auth {
+		{$SITE_USER} {$SITE_PASSWORD_HASH}
+	}
+
+	header {
+		Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		X-Robots-Tag "noindex, nofollow"
+		-Server
+	}
+
+	handle /api/* {
+		reverse_proxy builds:8081
+	}
+
+	handle {
+		root * /srv/site/current
+		encode zstd gzip
+
+		@fixed path /_astro/* /img/*
+		header @fixed Cache-Control "private, max-age=31536000, immutable"
+		@changing not path /_astro/* /img/*
+		header @changing Cache-Control "private, no-cache"
+
+		rewrite /b/* /b.html
+		try_files {path} {path}.html
+		file_server
+	}
+}

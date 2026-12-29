@@ -1,0 +1,12 @@
+**
+!package.json
+!package-lock.json
+!shared
+!sync
+!builds
+!site/src
+!site/public
+!site/astro.config.mjs
+!site/svelte.config.js
+!site/tsconfig.json
+**/*.test.ts
