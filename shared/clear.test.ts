@@ -1,3 +1,4 @@
+import { dps } from './dps.ts';
 import { describe, expect, it } from 'vitest';
 import { clearTime } from './clear.ts';
 
@@ -44,5 +45,12 @@ describe('clearTime', () => {
     // Just below and above the switch the results must meet.
     const per = (health: number) => clearTime(w, [{ health, count: 200 }], { runs: 300, random: Math.random })!.mean / health;
     expect(per(400) / per(300)).toBeCloseTo(1, 1);
+  });
+  it('never lets a crit hit weaker than a normal hit, whatever the wiki says', () => {
+    let rolls = 0;
+    const random = () => { if (++rolls > 100_000) throw new Error('endless'); return Math.random(); };
+    const w = { damage: 100, critPct: 90, speed: 1 };
+    expect(clearTime(w, [{ health: 500, count: 1 }], { runs: 10, random, critDamageLossPct: 900 })!.mean).toBe(5);
+    expect(dps(w, { critDamageLossPct: 900 })).toBe(100);
   });
 });

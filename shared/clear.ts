@@ -1,4 +1,4 @@
-import { CRIT_MULTIPLIER, critChance, damageFactor } from './dps.ts';
+import { critChance, critFactor, damageFactor } from './dps.ts';
 import type { WeaponStats } from './types.ts';
 
 export interface ClearTime {
@@ -21,7 +21,7 @@ export function clearTime(
   const hit = w.damage * damageFactor(opts.damageBonusPct);
   if (w.speed === undefined || hit <= 0) return null;
   const crit = critChance(w.critPct);
-  const critHit = hit * (CRIT_MULTIPLIER - (opts.critDamageLossPct ?? 0) / 100);
+  const critHit = hit * critFactor(opts.critDamageLossPct);
   const average = hit * (1 - crit) + critHit * crit;
   const times: number[] = [];
   for (let run = 0; run < opts.runs; run++) {

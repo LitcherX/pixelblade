@@ -5,12 +5,15 @@ export const CRIT_MULTIPLIER = 1.5;
 
 export const critChance = (critPct: number) => Math.min(Math.max(critPct, 0), 100) / 100;
 
+/** What a crit multiplies damage by. Never below a normal hit: the loss comes from wiki text, which anyone can edit. */
+export const critFactor = (critDamageLossPct = 0) => Math.max(1, CRIT_MULTIPLIER - critDamageLossPct / 100);
+
 /** Bonuses add: +80% and +20% make +100%. */
 export const damageFactor = (bonusPct: number[] = []) =>
   Math.max(0, 1 + bonusPct.reduce((sum, b) => sum + b, 0) / 100);
 
-const averageHit = (w: WeaponStats, bonusPct?: number[], critDamageLossPct = 0) =>
-  w.damage * damageFactor(bonusPct) * (1 + (CRIT_MULTIPLIER - critDamageLossPct / 100 - 1) * critChance(w.critPct));
+const averageHit = (w: WeaponStats, bonusPct?: number[], critDamageLossPct?: number) =>
+  w.damage * damageFactor(bonusPct) * (1 + (critFactor(critDamageLossPct) - 1) * critChance(w.critPct));
 
 export function dps(
   w: WeaponStats,
