@@ -1,0 +1,326 @@
+<div class="pb-wrapper">
+== '''Overview''' ==
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">[[File:Void Fishing.png|150x150px|frameless]]</span>
+<div class="pb-grow">
+<div class="pb-title">Void Fishing</div>
+<div class="pb-row-center">
+<span class="pb-pill">🐟 Fishing System</span>
+<span class="pb-pill pb-pill--alt">✨ Fishing</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+'''Void Fishing''' was introduced in '''Pixel Blade''' in '''v1.16.0'''. Players can fish anywhere they want, but the Fishing Island, now next to the main island, spawns the luck circles more frequently.
+
+Void Fishing is useful for obtaining items found in the "Drops" page.
+
+'''To unlock Fishing:''' complete Clyde's Grasslands questline, specifically beating Kingslayer in Heroic mode.
+</div>
+
+== '''Mechanics''' ==
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Fishing Steps</div>
+# '''Cast your rod.''' A green bobber will appear. Face the desired location before casting. Each rod has a limited range.
+# '''Timing minigame.''' Release at the right time for a better score.
+# '''Reel in.''' After the minigame, press the "10x" button ten times to reel in your catch.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Timing Minigame</div>
+
+{| style="width:100%; max-width:500px; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Result
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Effect
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#4ade80;">Perfect</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |5-??% Luck
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#ffffff;">Good</span>
+| style="padding:12px 14px; text-align:center; font-weight:700; color:rgba(255,255,255,.75); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0-?% Luck
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Poor</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#fca5a5; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |-5-??% Luck
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#f87171;">Bad</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#ef4444; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |-10-??% Luck
+|}
+</div>
+
+<tabber>
+|-|Fishing Poles=
+== '''Fishing Poles''' ==
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+'''Fishing Poles''' are items used for fishing.
+
+Fishing Poles can be purchased from the Fishing Shop (Stall), located to the right of the large library. Most poles can be bought with gold, but some require a certain amount of stardust (also used to refine [[Rings]]), and particular ingredients.
+
+There are 14 fishing poles available, with [[Classic Pole]] as the starter pole, and one being a secret.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Poles</div>
+
+{{Template:Poles}}
+</div>
+
+
+
+|-|Baits=
+== '''Bait''' ==
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+'''Baits''' are items obtained from breaking [[Breakables]] and killing [[Enemies]] from certain Worlds.
+
+Currently, baits are known to lure in specific items, increase luck, and have a specific catch time.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Baits</div>
+
+{{Template:Baits}}
+</div>
+
+
+
+|-|Charm Drops=
+== '''Charm Drops''' ==
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+When a Charm is caught (??% global rate), it rolls into one of the following Charm types. Note that the '''Legendary Super Charm''' cannot be obtained from fishing.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Charm Rates</div>
+
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:50px;" |Icon
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Charm type
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:110px;" |Global rate
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:110px;" |Out of 1000
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Notes
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Common_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Common Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |3.7%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |37
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |50% of all "Charm" drops
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Rare_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#5dade2;">Rare Charm</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |3.7%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |37
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |50% of all "Charm" drops
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Rare_Super_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#5dade2;">Rare Super Charm</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1.5%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |15
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |75% of Super Charm drops
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Epic_Super_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#c084fc;">Epic Super Charm</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.5%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |5
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |25% of Super Charm drops
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Legendary_Super_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Legendary Super Charm</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |0%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |0
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Cannot be fished. Quest Board only.
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Epic_Ultimate_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#c084fc;">Epic Ultimate Charm</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.2%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |2
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |20% of Ultimate Charm drops
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Legendary_Ultimate_Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Legendary Ultimate Charm</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |0.6%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |6
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |80% of Ultimate Charm drops
+|}
+</div>
+
+|-|Drop Chances=
+== '''Drop Chances''' ==
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+Global drop chances for every catchable item in Void Fishing.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Drop Chances from lobby</div>
+
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:60px;" |Icon
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Drop
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:120px;" |Chance
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Grey_Fish.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Grey Fish
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |26.7%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Blue_Fish.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#5dade2;">Blue Fish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |13.4%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Cyan_Fish.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#67e8f9;">Cyan Fish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |2.67%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:The_Golden_Cod.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">The Golden Cod</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.267%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Brown_Starfish.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Brown Starfish
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |12.5%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Blue_Starfish.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#5dade2;">Blue Starfish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |6.25%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Purple_Starfish.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#c084fc;">Purple Starfish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1.25%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Old_Boot.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Old Boot
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |20.00%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Charm.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |7.33%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Page.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#c084fc;">Page</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |5.00%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Dark Key.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Dark Key</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1.50%
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Golden Tooth.png|center|36x36px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Golden Tooth</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.50%
+|}
+</div>
+
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Drop Chances from Lost Islands</div>
+
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Drop
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:120px;" |Chance
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Grey Fish
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |14.9%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#5dade2;">Blue Fish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |7.43%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#67e8f9;">Cyan Fish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1.49%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">The Golden Cod</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.149%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Spiritfish
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |17.3%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Giant Spiritfish
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |3.47%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Brown Starfish
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |13.0%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#5dade2;">Blue Starfish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |6.50%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#c084fc;">Purple Starfish</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1.30%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Old Boot
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |15.6%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |7.35%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Super Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |1.95%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Ultimate Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |0.735%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Relic Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.368%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#c084fc;">Page</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |5.20%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Dark Key</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |1.56%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Enchanter's Stone
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1.04%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:#fbbf24;">Golden Tooth</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |0.520%
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03);" |Wish in a Jar
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03);" |0.104%
+|}
+</div>
+
+
+
+
+
+
+|-|Fishing Stash=
+== Fishing Stash ==
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+The '''Fishing Stash''' is a dedicated storage for your catches, accessible by pressing a button.
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Upgrading Capacity (v2.0.9)</div>
+Stash capacity used to be determined by which fishing pole you owned. As of the '''v2.0.9''' update, you can now upgrade stash capacity directly, independent of your pole:
+*Open your Fishing Stash and click '''"Upgrade Stash"''', located directly above the inventory grid.
+*Each upgrade costs '''Gold''' plus '''Golden Cod''' (the Legendary fish caught while fishing).
+*You can upgrade at any time to add more stash slots.
+
+{| class="wikitable"
+! Tier !! Capacity !! Gold cost !! Golden Cod
+|-
+| 1 (base) || 50 || — || —
+|-
+| 2 || 75 (+25) || 9,000 || 1
+|-
+| 3 || 125 (+75) || 16,000 || 2
+|-
+| 4 || 200 (+150) || 35,000 || 2
+|}
+</div>
+
+
+</tabber>
+== '''Credits''' ==
+Special thanks to TailsDaFoxxo for building this page ahead of the wiki team
+
+Additionally, thank you to the Devs for providing the stats of the calculated items.
+
+The wiki team also sends their regards to [https://www.youtube.com/@InferThe1 Infer] for helping out with calculating the Charms.
+
+Lastly, thanks from TailsDaFoxxo to Sire Woofleton for helping with enriching the page and making it appealing.
+</div>

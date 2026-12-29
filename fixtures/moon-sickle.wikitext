@@ -1,0 +1,79 @@
+{{Statsbox
+|image=Moon Sickle.png
+|stats-1=Damage: 44.8<br />Crit: 11.6%<br />Knockback: 3.0
+|copy-1=0
+|stats-2=Damage: 71.6<br />Crit: 15.4%<br />Knockback: 3.0
+|copy-2=4
+|stats-3=Damage: 102.3<br />Crit: 19.7%<br />Knockback: 3.0
+|copy-3=10
+|stats-4=Damage: 134.7<br />Crit: 24.2%<br />Knockback: 3.0
+|copy-4=20
+|stats-5=Damage: 168.2<br />Crit: 28.9%<br />Knockback: 3.0
+|copy-5=40
+|stats-6=Damage: 202.5<br />Crit: 33.8%<br />Knockback: 3.0
+|copy-6=65
+|stats-7=Damage: 237.5<br />Crit: 38.7%<br />Knockback: 3.0
+|copy-7=110
+|stats-8=Damage: 273.1<br />Crit: 43.7%<br />Knockback: 3.0
+|copy-8=250
+}}
+
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">{{#ifexist:File:Moon Sickle.png|[[File:Moon Sickle.png|150x150px|frameless]]|[[File:Moon Sickle.png|150x150px|frameless]]}}</span>
+<div class="pb-grow">
+<div class="pb-title">Moon Sickle</div>
+<div class="pb-row-center">
+<span class="pb-pill">⭐ Rarity: {{Rare}}</span>
+<span class="pb-pill pb-pill--alt">🗡️ Weapon: '''Sickle'''</span>
+<span class="pb-pill pb-pill--alt">🗡️ Attack Speed: '''Medium'''</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+<b>Moon Sickle</b> is a rare, light weapon known for its slow but steady <b>poison damage</b>.<br /><br />
+While it does not provide strong immediate bursts, its <b>low ability cooldown</b> lets you cast frequently, stacking poison across multiple encounters and end-of-room sequences.<br /><br />
+This weapon can be acquired in the <b>[[Maps|Ancient Sands]]</b> (World 2) from Normal, Heroic, or Nightmare difficulty runs, as well as from chests such as <b>Sandy Chests</b>, <b>Fossil Chests</b>, <b>Raven Chests</b>, and <b>Ancient Electric Chests</b>.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Ability</div>
+
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:LunarSpell..webp|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Lunar Spell</div>
+<div class="pb-description-box">
+Cast a <b>tracking poison projectile</b> that seeks out and hits the <b>nearest enemy</b>.<br /><br />
+Lunar Spell focuses on <b>damage over time</b>, applying poison ticks that stack with Moon Sickle’s inherent poison element.
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details — Lunar Spell</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Scaling</b><br />Scales with weapon level, dealing about <b>2× the damage of a normal swing</b></div>
+<div class="pb-stats-tile"><b>Targeting</b><br />Tracks and hits the nearest enemy</div>
+<div class="pb-stats-tile"><b>Ability Cooldown</b><br />7s</div>
+<div class="pb-stats-tile"><b>Poison Duration</b><br />~2s (2 ticks)</div>
+</div>
+</div>
+
+<div class="pb-panel pb-panel--gallery">
+<div class="pb-panel__title">Gallery</div>
+[[File:Roblox 08-18-2025 17-39-33-350.mp4|814x814px|frameless|center|Moon Sickle — Lunar Spell in action]]
+</div>
+
+</div>
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Weapons]]

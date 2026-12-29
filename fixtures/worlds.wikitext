@@ -1,0 +1,38 @@
+
+
+Levels are the primary objective for players to run through and complete in Pixel Blade. Each Levels has [[enemies]] that can be fought. Defeating an enemy will grant players experience points. In order to obtain armor, weapons, chest, and gold. Players will need to complete the selected World. And once players have completed the levels, items will be placed in the inventory.
+
+== Worlds ==
+
+==[[Grasslands|'''Grasslands''']]  ==
+[[File:Grasslands Map.png|thumb|201x201px|Grasslands]]
+'''Grasslands''' is the first world in Pixel Blade. Players will fight Enemies, Mini-bosses before facing off against the final boss. The theme of this level is a forest, based on natural, woodland environments.
+
+Boss 1: John the Lumberjack<br>Boss 2: Giant Goblin<br>Boss 3: The Kingslayer
+
+== [[Ancient Sands|'''Ancient Sands''']] ==
+
+'''Ancient Sands''' or people called it World 2 essentially a desert-themed complete with sandy landscapes, new enemies, and the traps included in rooms to make it all the more deadlier.
+
+Boss 1: The Maneater<br>Boss 2: Nekros (Nightmare: Dark Nekros)<br>Boss 3: Atticus the Forgotten
+
+==[[Haunted Tundra|'''Haunted Tundra''']]==
+
+The Haunted Tundra is the third world in Pixel Blade. Once known as North Endo, this snowy and mountainous and has been overtaken by the Wrath and the damned. The map has frozen villages, misty forests, and crystal caves filled with dangerous enemies, traps, being much bigger than the previous maps. Mutated creatures, frost-wielding goblins, and lurking yetis haunt the land, leading to epic battles against corrupted warriors and the Dragonlord Kori. The theme of this level is a frozen, Japanese-inspired tundra, mixing dark fantasy and icy survival.
+
+Boss 1: Shin Bombo the Cave Beast<br>Boss 2: Akuma the Elder (Nightmare: Akuma the Honored)<br>Boss 3: Kori, Commander of the Damned<br>
+
+==[[Crimson Abyss|'''Crimson Abyss''']]==
+Crimson Abyss the the fourth world in Pixel Blade and the last world in Arc 1. The Crimson Abyss is a flesh like biome with many enemies being having lots of flesh sticking out or feeds off flesh. It has many labyrinths with many paths and pits.
+
+Boss 1: Gatekeeper (Nightmare: Corrupt Gatekeeper) <br>Boss 2: Infested Beast <br>Boss 3: Korth, Lord of the Wrath<br>
+
+== Trivia ==
+
+*During the limited events, World 2, World 3 and World 4 (ongoing) dropped [[wishes]] at varying rates, with wish chances dropping depending on how many you get a day since the Void Set Update.
+*When World 3 first released, players complained about it being underpowered, so all enemies got their HP buffed by an average of 15%, some bosses got buffed, and the overall difficulty of World 3 increased. Additionally, World 1 and 2 were nerfed.
+*World 2 was the first world to include traps.
+*World 3 was the first world to have unique enemy attacks and features on Nightmare mode.
+*World 4 is the first world to have multiple secrets with varying rewards. 
+
+{{Navigation}}

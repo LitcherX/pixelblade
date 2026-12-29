@@ -1,0 +1,117 @@
+﻿{{Statsbox
+|image=BlackStar.png
+|stats-1=Damage: 83.0<br />Crit: 20.0%<br />Knockback: 3.5*
+|copy-1=1
+|stats-2=Damage: 132.8<br />Crit: 20.0%<br />Knockback: 3.5*
+|copy-2=2
+|coinreq-2=1000
+|xpreq-2=4000
+|stats-3=Damage: 182.6<br />Crit: 35.0%<br />Knockback: 3.5*
+|copy-3=1
+|coinreq-3=1000
+|xpreq-3=4000
+|stats-4=Damage: 236.6<br />Crit: 35.0%<br />Knockback: 3.5*
+|copy-4=2
+|coinreq-4=1500
+|xpreq-4=4000
+|stats-5=Damage: 298.8<br />Crit: 60.0%<br />Knockback: 3.5*
+|copy-5=1
+|coinreq-5=2000
+|xpreq-5=4000
+|stats-6=Damage: 369.4<br />Crit: 60.0%<br />Knockback: 3.5*
+|copy-6=1
+|coinreq-6=2000
+|xpreq-6=4000
+|ability-1=0
+|ability-2=Black Hole: 33.2 * 12 tick<br /> = 398.4
+|ability-3=Black Hole: 45.6 * 12 tick<br /> = 547.2
+|ability-4=Black Hole: 59.1 * 12 tick<br /> = 709.2<br />Cosmic Beam: 157.7 * 8 tick<br /> = 1261.6
+|ability-5=Black Hole: 74.7 * 12 tick<br /> = 896.4<br />Cosmic Beam: 199.2 * 8 tick<br /> = 1593.6
+|ability-6=Black Hole: 92.3 * 12 tick<br /> = 1108.2<br />Cosmic Beam: 246.2 * 8 tick<br /> = 1969.6
+}}
+
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">{{#ifexist:File:BlackStar.png|[[File:BlackStar.png|150x150px|frameless]]|[[File:BlackStar.png|150x150px|frameless]]}}</span>
+<div class="pb-grow">
+<div class="pb-title">Black Star</div>
+<div class="pb-row-center">
+<span class="pb-pill">⭐ Rarity: {{vaulted}}</span>
+<span class="pb-pill pb-pill--alt">🗡️ Weapon: '''Greatsword'''</span>
+</div>
+</div>
+</div>
+</div><div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+<b>Black Star</b> is the first limited weapon in <b>Pixel Blade</b> and also the first weapon in the game to possess <b>two abilities</b>.<br /><br />
+Black Star was obtainable from <b>June 27, 2025</b> to <b>July 11, 2025</b> by using <b>[[Wishes]]</b>. After this period, it became {{vaulted}}.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Abilities</div>
+
+<div class="pb-row-start-gap" style="margin-bottom:16px;">
+<span class="pb-avatar">[[File:Blackhole.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Black Hole</div>
+<div class="pb-description-box">
+Cast a powerful black hole onto the nearest enemy, pulling nearby enemies inward and dealing heavy damage over time.
+</div>
+</div>
+</div>
+
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:CosmicBeam.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Cosmic Beam</div>
+<div class="pb-description-box">
+Unleash a focused cosmic beam in the direction you are facing, dealing intense continuous damage to enemies caught in its path.
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details — Black Hole</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Cooldown</b><br />E: 19.5s</div>
+<div class="pb-stats-tile"><b>Duration</b><br />~5.9s</div>
+<div class="pb-stats-tile"><b>Damage Model</b><br />Damage applied over multiple ticks (see tier values in statsbox)</div>
+<div class="pb-stats-tile"><b>Effect</b><br />Pulls nearby enemies into the black hole</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details — Cosmic Beam</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Cooldown</b><br />R: 19.5s</div>
+<div class="pb-stats-tile"><b>Duration</b><br />~4.3s</div>
+<div class="pb-stats-tile"><b>Damage Model</b><br />High sustained damage across multiple ticks</div>
+<div class="pb-stats-tile"><b>Graphics Note</b><br />Beam is invisible on lowest graphics quality</div>
+</div>
+</div>
+
+<div class="pb-panel pb-panel--gallery">
+<div class="pb-panel__title">Gallery</div>
+{{#ev:youtube|Q1IP4dUqWRw|500x370px}}
+{{#ev:youtube|8Dj-JqAquQg|500x370px}}
+</div>
+
+</div>
+
+
+== Ideal Enchants ==
+* Aerodynamic (the higher the level the better, depending on how strong your survivability is)
+* Smite
+* Stamina Spirits II
+'''Armor:''' Speed III + Magnet III
+
+''See the full [[Weapons#Ideal Enchants|ideal enchants table]] for all weapons.''
+
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Weapons]]

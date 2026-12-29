@@ -1,0 +1,149 @@
+
+{{Statsbox
+|image=Volt.png
+|stats-1=Damage: 2924.8<br />Crit: 36.0%<br />Speed: 0.9
+|copy-1=0 and 0 obsidian
+|stats-2=Damage: 4918.0<br />Crit: 47.8%<br />Speed: 1.0
+|copy-2=2
+|obsidianreq-2=30
+|coinreq-2=1250
+|xpreq-2=6000
+|stats-3=Damage: 7197.3<br />Crit: 61.2%<br />Speed: 1.1
+|copy-3=1
+|obsidianreq-3=48
+|coinreq-3=1750
+|xpreq-3=6000
+|stats-4=Damage: 9598.8<br />Crit: 75.4%<br />Speed: 1.2
+|copy-4=1
+|obsidianreq-4=72
+|coinreq-4=2500
+|xpreq-4=6000
+|stats-5=Damage: 12083.2<br />Crit: 90.0%<br />Speed: 1.3
+|copy-5=1
+|obsidianreq-5=102
+|coinreq-5=3750
+|xpreq-5=6000
+|ability-1=Unlocks Lightning Balls
+|ability-2=Lightning Balls Buff: Strikes Per Orb 3 > 4
+|ability-3=Unlocks Blue Streak
+|ability-4=Blue Streak Buff: Duration 6s > 8s
+|ability-5=Lightning Balls Buff: Orb Damage x0.45 > x0.55<br />Blue Streak Buff: Damage Boost +15% > +20%
+}}
+
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">{{#ifexist:File:Volt.png|[[File:Volt.png|150x150px|frameless]]|[[File:Volt.png|150x150px|frameless]]}}</span>
+<div class="pb-grow">
+<div class="pb-title">Volt</div>
+<div class="pb-row-center">
+<span class="pb-pill">⭐ Rarity: {{Mythical}}</span>
+<span class="pb-pill pb-pill--alt">⚔️ Weapon: '''Sword'''</span>
+<span class="pb-pill pb-pill--alt">⚡️ Attack Speed: '''Fast'''</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+
+Volt is a Mythical weapon with a six-tier progression system. As it evolves, its damage, critical rate and speed increase, while its abilities receive additional upgrades.<br /><br />
+
+Volt unlocks <b>Lightning Balls</b> at Tier 1 and <b>Blue Streak</b> at Tier 3. Both abilities receive additional improvements at higher tiers.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Abilities</div>
+
+<div class="pb-row-start-gap" style="margin-bottom:16px;">
+<span class="pb-avatar">[[File:LightningBalls.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Lightning Balls</div>
+<div class="pb-description-box">
+Unlocked at <b>Tier 1</b>.<br /><br />
+
+<b>Cooldown:</b> 10s<br />
+<b>Energy Cost:</b> 25<br />
+<b>Type:</b> Lightning / Physical<br /><br />
+
+Hurl <b>3 crackling lightning orbs</b> that lock onto the enemies before you. Each orb strikes for <b>0.55x</b> and stuns, then leaps to the next enemy, up to <b>4 strikes per orb</b>.<br /><br />
+
+At Tier 2, strikes per orb increase from <b>3 to 4</b>. At Tier 5, orb damage increases from <b>x0.45 to x0.55</b>.
+</div>
+</div>
+</div>
+
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:BlueStreak.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Blue Streak</div>
+<div class="pb-description-box">
+Unlocked at <b>Tier 3</b>.<br /><br />
+
+<b>Cooldown:</b> 18s<br />
+<b>Energy Cost:</b> 25<br />
+<b>Duration:</b> 8s<br />
+<b>Type:</b> Lightning / Physical<br /><br />
+
+Become a living storm for <b>8s</b>: gain <b>35% movement speed</b>, <b>25% attack speed</b> and <b>20% damage</b>.<br /><br />
+
+Lightning blasts every enemy near you for <b>1.1x</b>, then zaps any enemy that comes close for <b>0.35x every 1s</b>. Allies within <b>30 studs</b> gain <b>15% movement speed</b> and <b>10% attack speed</b>.<br /><br />
+
+At Tier 4, duration increases from <b>6s to 8s</b>. At Tier 5, damage boost increases from <b>+15% to +20%</b>.
+</div>
+</div>
+</div>
+
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Scaling — Lightning Balls</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Unlock</b><br />Tier 1</div>
+<div class="pb-stats-tile"><b>Cooldown</b><br />10s</div>
+<div class="pb-stats-tile"><b>Energy Cost</b><br />25</div>
+<div class="pb-stats-tile"><b>Initial Orbs</b><br />3</div>
+<div class="pb-stats-tile"><b>Strikes Per Orb — Tier 1</b><br />3</div>
+<div class="pb-stats-tile"><b>Strikes Per Orb — Tier 2</b><br />4</div>
+<div class="pb-stats-tile"><b>Orb Damage — Before Tier 5</b><br />x0.45</div>
+<div class="pb-stats-tile"><b>Orb Damage — Tier 5</b><br />x0.55</div>
+<div class="pb-stats-tile"><b>Type</b><br />Lightning / Physical</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Scaling — Blue Streak</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Unlock</b><br />Tier 3</div>
+<div class="pb-stats-tile"><b>Cooldown</b><br />18s</div>
+<div class="pb-stats-tile"><b>Energy Cost</b><br />25</div>
+<div class="pb-stats-tile"><b>Duration — Before Tier 4</b><br />6s</div>
+<div class="pb-stats-tile"><b>Duration — Tier 4</b><br />8s</div>
+<div class="pb-stats-tile"><b>Movement Speed</b><br />+35%</div>
+<div class="pb-stats-tile"><b>Attack Speed</b><br />+25%</div>
+<div class="pb-stats-tile"><b>Damage Boost — Before Tier 5</b><br />+15%</div>
+<div class="pb-stats-tile"><b>Damage Boost — Tier 5</b><br />+20%</div>
+<div class="pb-stats-tile"><b>Lightning Blast</b><br />1.1x</div>
+<div class="pb-stats-tile"><b>Close Range Zap</b><br />0.35x every 1s</div>
+<div class="pb-stats-tile"><b>Ally Buff Range</b><br />30 studs</div>
+<div class="pb-stats-tile"><b>Ally Movement Speed</b><br />+15%</div>
+<div class="pb-stats-tile"><b>Ally Attack Speed</b><br />+10%</div>
+<div class="pb-stats-tile"><b>Type</b><br />Lightning / Physical</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Tier Progression & Scaling</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Tier 1</b><br />2,924.8 Damage<br />36.0% Crit Rate<br />0.9 Speed</div>
+<div class="pb-stats-tile"><b>Tier 2</b><br />4,918.0 Damage<br />47.8% Crit Rate<br />1.0 Speed</div>
+<div class="pb-stats-tile"><b>Tier 3</b><br />7,197.3 Damage<br />61.2% Crit Rate<br />1.1 Speed</div>
+<div class="pb-stats-tile"><b>Tier 4</b><br />9,598.8 Damage<br />75.4% Crit Rate<br />1.2 Speed</div>
+<div class="pb-stats-tile"><b>Tier 5</b><br />12,083.2 Damage<br />90.0% Crit Rate<br />1.3 Speed</div>
+<div class="pb-stats-tile"><b>Tier 6</b><br />Damage: —<br />Crit Rate: —<br />1.3 Speed</div>
+</div>
+</div>
+
+</div>

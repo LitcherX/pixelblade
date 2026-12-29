@@ -19,7 +19,7 @@ export interface Tier {
 
 export interface Item {
   name: string;
-  kind: 'weapon' | 'armor' | 'ring';
+  kind: 'weapon' | 'armor';
   rarity: Rarity | null;
   weaponType?: string;
   image?: string;
@@ -34,4 +34,20 @@ export interface WeaponStats {
   /** Hits per second. Missing when no wiki lists it. */
   speed?: number;
   critPct: number;
+}
+
+/** A chance in percent, for one cast without any luck. */
+export interface Drop { name: string; chance: number; area: string }
+/** Luck in percent. The lure is the kind of catch it draws, null for none. */
+export interface Tackle { name: string; luck: number | null; lure: string | null }
+export interface World { name: string; number?: number; bosses: { name: string; nightmare?: string }[] }
+export interface Enchantment { name: string; on: 'weapon' | 'armor'; buff: string; nerf: string; maxLevel: number }
+export interface Ring { name: string; rarity: Rarity | null; bonuses: string[]; image?: string }
+export interface GameClass {
+  name: string;
+  rarity: Rarity | null;
+  role?: string;
+  chance?: number;
+  modifiers: string[];
+  perks: { name: string; text: string }[];
 }

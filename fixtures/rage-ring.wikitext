@@ -1,0 +1,43 @@
+<div style="display:flex;align-items:flex-start;gap:18px;">
+
+<div class="pb-wrapper" style="flex:1 1 auto;">
+
+==Overview==
+<div class="pb-section--details pb-card--large">
+<div class="pb-row-start-gap">
+
+<div>
+[[File:Rage Spirits.png|100px]]
+</div>
+
+<div class="pb-grow">
+<div class="pb-pill pb-pill--heading pb-pill--alt">{{PAGENAME}}</div>
+
+It is a strong Damage Per Second (DPS) ring as it provides instant damage boosted by its Starting Banner, Rage Spirits, making it a powerful ring. However, it offers very mid buffs.
+
+<span class="pb-strong">Starting Banner:</span> Rage Spirits
+
+</div>
+
+</div>
+</div>
+
+==Stats Buff==
+<div class="pb-section--dark pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Stat Bonuses</div>
+<ul class="pb-panel__list">
+<li>Crit (Best Buff)</li>
+<li>Damage</li>
+<li>Dodge Chance (Worst Buff)</li>
+</ul>Note: The Damage stat buff ONLY increases the DAMAGE of a weapon, not the ELEMENTAL CHIP DAMAGES of a weapon. Also, the increase in damage by the Damage stat buff is calculated using the DAMAGE of a weapon at TIER 1.
+</div>
+
+</div>
+
+<div style="flex:0 0 auto;">
+{{Legendary-infobox|image=Screenshot 2025-08-05 155347-removebg-preview.png}}
+</div>
+
+</div>
+
+[[Category:Rings]]

@@ -1,0 +1,1274 @@
+<div class="pb-wrapper"><div class="pb-hero">
+<div class="pb-row-center">
+== '''Overview''' ==
+'''Grasslands''' is the first world in Pixel Blade that every player needs to beat in order to progress. It has 3 chapters, each spanning 5 levels and then a mini boss fight that leads into the next chapter. There are 7 enemies in Grasslands that use close and long range attacks. Grasslands also has 3 difficulties, each one increasing the health and damage of each enemy, miniboss, and boss. The difficulties are Normal, Heroic, and Nightmare, with Nightmare giving enemies armor that further increases their durability. 
+<tabber>
+|-|Normal Enemies=
+'''''These enemies are in every room and are for helping the player level up during the run. With each room completed, they become stronger by 1 or 2 levels, gaining more health and more damage. They can also increase in variety and number.'''''
+{{#tag:tabber|Zombie=
+==&nbsp;Description ==
+'''Zombies''' are close range enemies that grab and bite the player. They appear in <span style="color:#FFDA03">'''Chapters 1, 2, & 3.'''</span> If there's enough, zombies are one of the more formidable opponents the player can face while exploring.
+{{#tag:tabber|Normal=
+== Statistics ==
+*Health: Low [[File:Normal-Zombie.png|140px|right]]
+*Speed: Medium
+*Strength: Weak
+*XP Drop: 1-3 XP
+*Coins Drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Heroic=
+== Statistics ==
+*Health: Medium [[File:Heroic-Zombie.png|140px|right]]
+*Speed: Medium
+*Strength: Weak
+*XP Drop: 1-3 XP
+*Coins Drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: Medium [[File:Cursed Zombie.png|140px|right]]
+*Armor: Low
+*Speed: Medium
+*Strength: Medium
+*XP Drop: 1-3 XP
+*Coins Drop: 0-2 coins
+*Difficulty: Medium
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+
+}}
+
+{{!}}-{{!}}Archer=
+== Description ==
+'''Archers''' are long range enemies that draw their bow and shoot the player. They appear in <span style="color:#FFDA03">'''Chapters 1, 2, & 3.'''</span> Archers are known for assisting the front lines from afar, making them deadly if you don't handle them first.
+{{#tag:tabber|Normal=
+== Statistics ==
+*Health: Low [[File:Normal-Archer.png|140px|right]]
+*Speed: Medium
+*Strength: Weak
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Heroic=
+== Statistics ==
+*Health: Medium [[File:Heroic-Archer.png|140px| right]]
+*Speed: Medium
+*Strength: Weak
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: Medium  [[File:Cursed Archer.png|140px|right]]
+*Armor: Low
+*Speed: Medium
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Medium
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+}}
+
+{{!}}-{{!}}Giant=
+== Description ==
+'''Giants''' are close range enemies that wield spiked clubs used to whack players with brute force. They appear in <span style="color:#FFDA03">'''Chapters 1, 2, & 3.'''</span> Giants are by far the most durable of the mobs, as their big build allows them to take more punishment than others. 
+{{#tag:tabber|Normal=
+== Statistics ==
+*Health: Medium [[File:Normal-Giant.png|140px|right]]
+*Speed: Slow
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Heroic=
+== Statistics ==
+*Health: High [[File:Heroic-Giant.png|140px|right]]
+*Speed: Slow
+*Strength: Strong
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: High [[File:Mega Giant.png|140px|right]]
+*Armor: Medium
+*Speed: Slow
+*Strength: Very Strong
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Medium
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+}}
+
+{{!}}-{{!}}Mage=
+== Description ==
+'''Mages''' are long range enemies that shoot magic at the player. They appear in <span style="color:#FFDA03">'''Chapters 2 & 3.'''</span> When mages hit the player with magic, 1 of 3 debuffs are casted on the player. These debuffs are Fire, Frost, & Poison.
+{{#tag:tabber|Normal=
+== Statistics == 
+*Health: Low [[File:Normal-Mage.png|140px|right]]
+*Speed: Medium
+*Strength: Weak
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Heroic=
+== Statistics == 
+*Health: Low [[File:Heroic-Mage.png|140px| right]]
+*Speed: Medium
+*Strength: Weak
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Nightmare=
+== Statistics == 
+*Health: Medium [[File:Dark Mage.png|140px|right]]
+*Armor: Low
+*Speed: Medium
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Medium
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+}}
+
+{{!}}-{{!}}Cannon Goblin=
+== Description ==
+'''Cannon Goblins''' are long range enemies that operate a cannon to shoot cannonballs at the player. They appear in <span style="color:#FFDA03">'''Chapters 2 & 3.'''</span> Cannon Goblins cannot move, as they are manning a cannon, so it's easier to take care of them first before fighting moving mobs.
+{{#tag:tabber|Normal=
+== Statistics == 
+*Health: Low [[File:Normal-CannonGoblin.png|140px|right]]
+*Speed: Can't move
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+
+{{!}}-{{!}}Heroic=
+== Statistics == 
+*Health: Low [[File:Heroic-CannonGoblin.png|140px|right]]
+*Speed: Can't move
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+
+{{!}}-{{!}}Nightmare=
+== Statistics == 
+*Health: Low [[File:Double-Cannon Goblin.png|140px|right]]
+*Armor: Low
+*Speed: Can't move
+*Strength: Strong
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+
+}}
+
+{{!}}-{{!}}Mortar Goblin=
+== Description ==
+Mortar Goblins are similar to Cannon Goblins in the sense that they don't move and are long range enemies. They appear in <span style="color:#FFDA03">'''Chapters 2 & 3.'''</span> Mortar Goblins instead shoot explosives at the player, which rain down from the sky. When hit, the player will be stunned and burned for a couple seconds.
+{{#tag:tabber|Normal=
+== Statistics == 
+*Health: Low [[File:Normal-MortarGoblin.png|140px|right]]
+*Speed: Can't move
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Heroic=
+== Statistics == 
+*Health: Low [[File:Heroic-MortarGoblin.png|140px|right]]
+*Speed: Can't move
+*Strength: Strong
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Easy
+
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: Low [[File:Mega Mortar Goblin.png|140px|right]]
+*Armor: Low
+*Speed: Can't move
+*Strength: Strong
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins 
+*Difficulty: Easy
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+}}
+
+{{!}}-{{!}}Bolt=
+== Description ==
+Bolts are close range enemies that use dual wielding daggers. They appear in <span style="color:#FFDA03">'''Chapter 3.'''</span> As the name suggests, Bolts have a correlation to lightning. When dashing in, Bolts amplify their speed, blitzing to the player quickly and slashing the player. This attack stuns the player for a couple seconds and deals high damage.
+{{#tag:tabber|Normal=
+== Statistics == 
+*Health: Medium [[File:Normal-Bolt.png|140px|right]]
+*Speed: Fast
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Medium
+
+{{!}}-{{!}}Heroic=
+== Statistics == 
+*Health: Medium [[File:Heroic-Bolt.png|140px|right]]
+*Speed: Fast
+*Strength: Medium
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Medium
+
+{{!}}-{{!}}Nightmare=
+== Statistics == 
+*Health: Medium [[File:Dark Bolt.png|140px|right]]
+*Armor: Medium
+*Speed: Very fast
+*Strength: Strong
+*XP drop: 1-3 XP
+*Coins drop: 0-2 coins
+*Difficulty: Hard
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+}}
+}}
+
+|-|Mini-Bosses=
+To continue the journey, players have to defeat all the Mini-Bosses. They are the strongest character in each section of the dungeon and they have their own unique names and skill sets. 
+
+{{#tag:tabber|John The Lumberjack=
+== Description ==
+John the Lumberjack is the first miniboss you run into after clearing 5 rooms in Chapter 1. He's noticeably bigger than the giant and wields a big axe to chop and slice the player. 
+
+== Axe Smash== 
+John leaps into the air and slams his axe into the ground, sending a shockwave of rubble in a straight line. Players caught in its path suffer heavy damage and are knocked back with force.
+
+== Double Axe Swing == 
+John charges forward with two powerful axe swings in quick succession. Each strike deals significant damage and causes knockback to anyone caught in his path.
+
+== Tornado Chop == 
+John spins his axe in a relentless whirlwind as he slowly advances toward players. Anyone caught in the spinning blades takes heavy damage and is thrown back by the force of the assault.
+{{#tag:tabber|Normal=
+
+== Statistics == 
+*Health: Medium [[File:Normal-JohnTheLumberjack.png|140px|right]]
+*Speed: Medium
+*Strength: Medium 
+*XP drop: 12-20 XP
+*Coins drop: unknown
+*Difficulty: Mid-Easy
+
+{{!}}-{{!}}Heroic=
+== Statistics == 
+*Health: Medium High [[File:Heroic-JohnTheLumberjack.png|140px|right]]
+*Speed: Medium
+*Strength: Medium
+*XP drop: 12-20 XP
+*Coins drop: unknow
+*Difficulty: Easy
+
+{{!}}-{{!}}Nightmare=
+== Statistics == 
+*Health: Medium High [[File:NM John The Lumberjack.png|140px|right]]
+*Armor: Low Medium
+*Speed: Medium
+*Strength: Strong
+*XP drop: unknown
+*Coins drop: unknown
+*Difficulty: Medium
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+
+}}
+{{!}}-{{!}}Giant Goblin=
+== Description ==
+The Giant Goblin is the second miniboss the player runs into after clearing 5 rooms in Chapter 2. Like John the Lumberjack, the Giant Goblin is bigger than the giants and wields a sword-cannon combo. He's also paired with 2 Mortar Goblins and 2 Cannon Goblins that assist him.
+
+== Normal Slash ==
+The Giant Goblin delivers a single, heavy swing with his massive blade. If it connects, players take significant damage and are knocked back by the sheer force.
+
+== Double Cut ==
+With a powerful upward slash followed by a downward strike, the Giant Goblin unleashes a devastating combo. This move deals heavy damage and strong knockback to anyone caught in its range.
+
+== Cannon Attack ==
+After swinging his sword aside, the Giant Goblin readies his built-in cannon. He then fires a burst of bullets in a wide arc. Each bullet deals moderate damage individually—but getting hit by multiple shots can be lethal.
+
+{{#tag:tabber|Normal=
+== Statistics == 
+*Health: Medium [[File:Normal-GiantGoblin.png|140px|right]]
+*Speed: Medium
+*Strength: Strong
+*XP drop: 12-20 XP
+*Coins drop: unknown
+*Difficulty: Medium
+
+
+{{!}}-{{!}}Heroic=
+== Statistics == 
+*Health: High [[File:Heroic-GiantGoblin.png|140px|right]]
+*Speed: Medium
+*Strength: Strong
+*XP drop: 12-20 XP
+*Coins drop: unknown
+*Difficulty: Hard
+
+
+{{!}}-{{!}}Nightmare=
+== Statistics == 
+*Health: High [[File:NM Giant Goblin.png|140px|right]]
+*Armor: Medium
+*Speed: Medium
+*Strength: Very Strong
+*XP drop: unknown 
+*Coins drop: unknown
+*Difficulty: Hard
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+
+}}
+}}
+
+|-|Boss=
+'''''“Warrior… Is it peace that you seek? Yet you kill others for the illusion of harmony. Lend me the strength of your blood and you shall join the Wrath.”''''' - Kingslayer
+
+==&nbsp;Overview == 
+He was once the hero of Grassland Island—a symbol of hope and strength. But now, he has fallen to the dark side. Strong, powerful, and gifted beyond measure, he became blinded by the lure of limitless power. That ambition consumed him. Now, he is no longer a hero. He is a monster. He is the ruler of the Wrath that plagues Grassland Island.
+
+==&nbsp;Flying Sword ==
+Kingslayer hurls his blade forward, slicing through everything in its path. After a moment, the sword is pulled back to him, dealing a second wave of damage. Players hit by either pass take heavy damage and are knocked back.
+
+==&nbsp;Double Slash == 
+Kingslayer unleashes two swift, deadly slashes in succession. This powerful combo deals high damage and strong knockback to anyone caught in its arc.
+
+==&nbsp;Full Swing == 
+With a wide, sweeping motion, Kingslayer spins his sword around his body, creating a devastating area-of-effect attack. Anyone nearby suffers major damage and is forcefully knocked back.
+
+==&nbsp;Sword Slam == 
+Kingslayer leaps into the air, briefly drifting backward before crashing his sword into the ground. The impact sends a line of rubble forward, dealing massive damage and knockback to anyone in its path.
+
+==&nbsp;Summon == 
+When Kingslayer’s health drops to 50% or below, he summons 3 random enemies—either Bolts or Mages—to aid him in battle.
+
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==  
+*Health: Medium High [[File:Normal-Kingslayer.png|140px|right]]
+*Speed: Medium 
+*Strength: Strong
+*XP drop: 12-20 XP
+*Coins drop: unknown
+*Difficulty: Hard
+
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==  
+*Health: Very High [[File:Heroic-Kingslayer.png|140px|right]]
+*Speed: Medium
+*Strength: Strong
+*XP drop: 12-20 XP 
+*Coins drop: unknown
+*Difficulty: Hard
+
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==  
+*Health: Very High [[File:NM Kingslayer.png|140px|right]]
+*Armor: High
+*Speed: Medium
+*Strength: Very Strong
+*XP drop: unknown
+*Coins drop: unknown
+*Difficulty: Hard
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+
+}}
+</tabber>
+</div>
+<div class="pb-row-center">
+</div>
+
+== Normal W1 Drops ==
+<tabber>
+|-|Common=
+
+{{#tag:tabber|
+
+<!-- -------------------- COMMON / NORMAL -------------------- -->
+{{!}}-{{!}}Normal=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Crusher]]'''</td>
+<td>14.0%</td>
+<td>{{Common}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Steel Sword]]'''</td>
+<td>14.0%</td>
+<td>{{Common}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Wooden Sword]]'''</td>
+<td>17.4%</td>
+<td>{{Common}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Chainmail]]'''</td>
+<td>14.0%</td>
+<td>{{Common}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Leather Armor]]'''</td>
+<td>23.3%</td>
+<td>{{Common}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Wooden Scythe]]'''</td>
+<td>17.4%</td>
+<td>{{Common}}</td>
+<td>Normal</td>
+</tr>
+</table>
+
+<!-- -------------------- COMMON / HEROIC -------------------- -->
+{{!}}-{{!}}Heroic=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Crusher]]'''</td>
+<td>13.5%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Steel Sword]]'''</td>
+<td>13.5%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Wooden Sword]]'''</td>
+<td>9.0%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Chainmail]]'''</td>
+<td>17.9%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Leather Armor]]'''</td>
+<td>17.9%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Wooden Scythe]]'''</td>
+<td>13.5%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Sinner]]'''</td>
+<td>14.8%</td>
+<td>{{Common}}</td>
+<td>Heroic</td>
+</tr>
+</table>
+
+<!-- ------------------- COMMON / NIGHTMARE ------------------ -->
+{{!}}-{{!}}Nightmare=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Crusher]]'''</td>
+<td>11.1%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Steel Sword]]'''</td>
+<td>11.1%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Wooden Sword]]'''</td>
+<td>7.4%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Chainmail]]'''</td>
+<td>22.2%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Leather Armor]]'''</td>
+<td>14.8%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Wooden Scythe]]'''</td>
+<td>11.1%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Sinner]]'''</td>
+<td>22.2%</td>
+<td>{{Common}}</td>
+<td>Nightmare</td>
+</tr>
+</table>
+}}
+
+<!-- ========================= RARE ========================== -->
+|-|Rare=
+
+{{#tag:tabber|
+
+<!-- --------------------- RARE / NORMAL --------------------- -->
+{{!}}-{{!}}Normal=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Frost Blade]]'''</td>
+<td>22.2%</td>
+<td>{{Rare}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Tomb Hammer]]'''</td>
+<td>22.2%</td>
+<td>{{Rare}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Blood Sickle]]'''</td>
+<td>22.2%</td>
+<td>{{Rare}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Iron Armor]]'''</td>
+<td>33.3%</td>
+<td>{{Rare}}</td>
+<td>Normal</td>
+</tr>
+</table>
+
+<!-- --------------------- RARE / HEROIC --------------------- -->
+{{!}}-{{!}}Heroic=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Frost Blade]]'''</td>
+<td>17.4%</td>
+<td>{{Rare}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Tomb Hammer]]'''</td>
+<td>17.4%</td>
+<td>{{Rare}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Blood Sickle]]'''</td>
+<td>17.4%</td>
+<td>{{Rare}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Wing blade]]'''</td>
+<td>17.4%</td>
+<td>{{Rare}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Iron Armor]]'''</td>
+<td>30.4%</td>
+<td>{{Rare}}</td>
+<td>Heroic</td>
+</tr>
+</table>
+
+<!-- -------------------- RARE / NIGHTMARE ------------------- -->
+{{!}}-{{!}}Nightmare=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Frost Blade]]'''</td>
+<td>20.0%</td>
+<td>{{Rare}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Tomb Hammer]]'''</td>
+<td>20.0%</td>
+<td>{{Rare}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Blood Sickle]]'''</td>
+<td>20.0%</td>
+<td>{{Rare}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Wing blade]]'''</td>
+<td>20.0%</td>
+<td>{{Rare}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Iron Armor]]'''</td>
+<td>20.0%</td>
+<td>{{Rare}}</td>
+<td>Nightmare</td>
+</tr>
+</table>
+}}
+
+<!-- ========================= EPIC ========================== -->
+|-|Epic=
+
+{{#tag:tabber|
+
+<!-- --------------------- EPIC / NORMAL --------------------- -->
+{{!}}-{{!}}Normal=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Gold Armor]]'''</td>
+<td>28.6%</td>
+<td>{{Epic}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Ninja Blade]]'''</td>
+<td>35.7%</td>
+<td>{{Epic}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Forged Steel]]'''</td>
+<td>35.7%</td>
+<td>{{Epic}}</td>
+<td>Normal</td>
+</tr>
+</table>
+
+<!-- --------------------- EPIC / HEROIC --------------------- -->
+{{!}}-{{!}}Heroic=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Gold Armor]]'''</td>
+<td>24.8%</td>
+<td>{{Epic}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Ninja Blade]]'''</td>
+<td>14.2%</td>
+<td>{{Epic}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Buster Blade]]'''</td>
+<td>15.6%</td>
+<td>{{Epic}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Nightmare Blade]]'''</td>
+<td>15.6%</td>
+<td>{{Epic}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Shadow Scythe]]'''</td>
+<td>15.6%</td>
+<td>{{Epic}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Forged Steel]]'''</td>
+<td>14.2%</td>
+<td>{{Epic}}</td>
+<td>Heroic</td>
+</tr>
+</table>
+
+<!-- -------------------- EPIC / NIGHTMARE ------------------- -->
+{{!}}-{{!}}Nightmare=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Gold Armor]]'''</td>
+<td>15.9%</td>
+<td>{{Epic}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Ninja Blade]]'''</td>
+<td>15.9%</td>
+<td>{{Epic}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Buster Blade]]'''</td>
+<td>17.5%</td>
+<td>{{Epic}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Nightmare Blade]]'''</td>
+<td>17.5%</td>
+<td>{{Epic}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Shadow Scythe]]'''</td>
+<td>17.5%</td>
+<td>{{Epic}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Forged Steel]]'''</td>
+<td>15.9%</td>
+<td>{{Epic}}</td>
+<td>Nightmare</td>
+</tr>
+</table>
+}}
+
+<!-- ====================== LEGENDARY ======================== -->
+|-|Legendary=
+
+{{#tag:tabber|
+
+<!-- ------------------ LEGENDARY / NORMAL ------------------- -->
+{{!}}-{{!}}Normal=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Infested Blade]]'''</td>
+<td>33.3%</td>
+<td>{{Legendary}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Imperialist]]'''</td>
+<td>33.3%</td>
+<td>{{Legendary}}</td>
+<td>Normal</td>
+</tr>
+
+<tr>
+<td>'''[[Elden Armor]]'''</td>
+<td>33.3%</td>
+<td>{{Legendary}}</td>
+<td>Normal</td>
+</tr>
+</table>
+
+<!-- ------------------ LEGENDARY / HEROIC ------------------- -->
+{{!}}-{{!}}Heroic=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Infested Blade]]'''</td>
+<td>30.8%</td>
+<td>{{Legendary}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Imperialist]]'''</td>
+<td>30.8%</td>
+<td>{{Legendary}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Solar]]'''</td>
+<td>7.7%</td>
+<td>{{Legendary}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Onyx Armor]]'''</td>
+<td>15.4%</td>
+<td>{{Legendary}}</td>
+<td>Heroic</td>
+</tr>
+
+<tr>
+<td>'''[[Elden Armor]]'''</td>
+<td>15.4%</td>
+<td>{{Legendary}}</td>
+<td>Heroic</td>
+</tr>
+</table>
+
+<!-- ----------------- LEGENDARY / NIGHTMARE ----------------- -->
+{{!}}-{{!}}Nightmare=
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Rarity</th>
+<th>Difficulty</th>
+</tr>
+
+<tr>
+<td>'''[[Infested Blade]]'''</td>
+<td>30.8%</td>
+<td>{{Legendary}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Imperialist]]'''</td>
+<td>27.9%</td>
+<td>{{Legendary}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Solar]]'''</td>
+<td>27.9%</td>
+<td>{{Legendary}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Stellar]]'''</td>
+<td>9.2%</td>
+<td>{{Legendary}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Onyx Armor]]'''</td>
+<td>20.9%</td>
+<td>{{Legendary}}</td>
+<td>Nightmare</td>
+</tr>
+
+<tr>
+<td>'''[[Elden Armor]]'''</td>
+<td>14.0%</td>
+<td>{{Legendary}}</td>
+<td>Nightmare</td>
+</tr>
+</table>
+}}
+</tabber>
+<!-- ======================= RAID DROPS ======================= -->
+== Raid Drops ==
+<tabber>
+|-|Wave 0-5=
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>35%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Common Item'''</td>
+<td>25%</td>
+<td>4</td>
+</tr>
+
+<tr>
+<td>'''Rare Item'''</td>
+<td>25%</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>10%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Epic Item'''</td>
+<td>5%</td>
+<td>1</td>
+</tr>
+</table>
+
+<!-- ====================== WAVE 5-10 ======================= -->
+|-|Wave 5-10=
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>52%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Wooden Chest'''</td>
+<td>25%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>15%</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>'''Royal Chest'''</td>
+<td>4%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Class Dice'''</td>
+<td>2%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Godly Chest'''</td>
+<td>1%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Super Ring'''</td>
+<td>1%</td>
+<td>1</td>
+</tr>
+</table>
+
+<!-- ===================== WAVE 15-20 ======================= -->
+|-|Wave 15-20=
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>47%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Royal Chest'''</td>
+<td>25%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>15%</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>'''Godly Chest'''</td>
+<td>5%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Class Dice'''</td>
+<td>4%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Super Ring'''</td>
+<td>4%</td>
+<td>1</td>
+</tr>
+</table>
+
+<!-- ======================= WAVE 25+ ======================== -->
+|-|Wave 25+=
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>42%</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>'''Royal Chest'''</td>
+<td>20%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>15%</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>'''Godly Chest'''</td>
+<td>10%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Class Dice'''</td>
+<td>4%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Super Ring'''</td>
+<td>9%</td>
+<td>1</td>
+</tr>
+</table>
+</tabber>
+
+
+== Quests ==
+<tabber>
+|-|Boss Quests=
+
+{| class="wikitable" style="width:100%;text-align:left;"
+! Quest !! NPC Name !! Objective !! Rewards
+|-
+| '''[[Defeat Thorngrave]]''' || NPC Name Placeholder || Defeat Thorngrave on Wave 20 || '''1''' Godly Chest, '''1''' Wooden Chest, '''1000''' Coins, '''100''' Stardust, '''1''' Wish, and '''1''' Super Ring
+|-
+| '''[[Defeat John the Lumberjack]]''' || Clyde || Defeat John the Lumberjack once, then return to Clyde || '''1''' World Chest 2 and '''250''' Coins
+|-
+| '''[[Defeat the Giant Goblin]]''' || Clyde || Defeat the Giant Goblin once, then return to Clyde || '''1''' World Chest 3, '''250''' Coins, and '''5''' Energy Flasks
+|-
+| '''[[Defeat the Kingslayer]]''' || Clyde || Defeat the Kingslayer once, then return to Clyde || '''1''' Legendary Chest, '''500''' Coins, '''50''' Stardust, '''10''' Health Flasks, and '''1''' Wish
+|}
+
+<!-- =================== HERALD: GRASSLANDS ================== -->
+|-|Herald Quests=
+
+{| class="wikitable" style="width:100%;text-align:left;"
+! Quest !! NPC Name !! Objective !! Rewards
+|-
+| '''[[Grasslands I]]''' || Herald || Collect '''10''' Undead Flesh and '''10''' Leather Scrap, then return to Herald || '''1''' World Chest 2, '''250''' Coins, and '''1''' Class Die
+|-
+| '''[[Grasslands II]]''' || Herald || Collect '''15''' Gunpowder and '''25''' Crystal Balls, then return to Herald || '''1''' World Chest 3, '''250''' Coins, and '''1''' Class Die
+|-
+| '''[[Grasslands III]]''' || Herald || Collect '''20''' Undead Flesh and '''20''' Gunpowder, then return to Herald || '''500''' Coins, '''2''' Class Dice, and '''1''' Wish
+|-
+| '''[[Grasslands IV]]''' || Herald || Collect '''25''' Leather Scrap and '''25''' Crystal Balls, then return to Herald || '''500''' Coins, '''2''' Class Dice, and '''1''' Wish
+|-
+| '''[[Grasslands V]]''' || Herald || Collect '''25''' Undead Flesh, '''25''' Leather Scrap, and '''20''' Gunpowder, then return to Herald || '''1000''' Coins, '''5''' Class Dice, and '''1''' Wish
+|-
+| '''[[Grasslands VI]]''' || Herald || Collect '''25''' Undead Flesh, '''25''' Leather Scrap, '''25''' Gunpowder, and '''25''' Crystal Balls, then return to Herald || '''1000''' Coins, '''8''' Class Dice, and '''1''' Wish
+|}
+
+<!-- ================= GRASSLANDS BOUNTIES =================== -->
+|-|Bounty Quests=
+
+{| class="wikitable" style="width:100%;text-align:left;"
+! Quest !! NPC Name !! Objective !! Rewards
+|-
+| '''[[Grasslands Bounty I]]''' || Captain Brenna || Defeat '''15''' Zombies, '''10''' Archers, '''10''' Giants, '''10''' Mortar Goblins, '''10''' Cannon Goblins, '''12''' Bolts, and '''10''' Mages; then return to Captain Brenna || '''1''' World Chest 2 and '''250''' Coins
+|-
+| '''[[Grasslands Bounty II]]''' || Captain Brenna || Defeat '''35''' Zombies, '''30''' Archers, '''25''' Giants, '''25''' Mortar Goblins, '''25''' Cannon Goblins, '''30''' Bolts, and '''25''' Mages; then return to Captain Brenna || '''1''' World Chest 3, '''500''' Coins, '''50''' Stardust, '''1''' Wish, and '''5''' Rare World Weapons
+|-
+| '''[[Grasslands Bounty III]]''' || Captain Brenna || Defeat '''70''' Zombies, '''60''' Archers, '''45''' Giants, '''60''' Mortar Goblins, '''60''' Cannon Goblins, '''80''' Bolts, and '''70''' Mages; then return to Captain Brenna || '''1000''' Coins, '''3''' Class Dice, '''100''' Stardust, and '''1''' Wish
+|-
+| '''[[Grasslands Bounty IV]]''' || Captain Brenna || Defeat '''105''' Zombies, '''90''' Archers, '''70''' Giants, '''90''' Mortar Goblins, '''90''' Cannon Goblins, '''120''' Bolts, '''105''' Mages, and John the Lumberjack '''3''' times; then return to Captain Brenna || '''1000''' Coins, '''3''' Class Dice, '''100''' Stardust, and '''1''' Wish
+|-
+| '''[[Grasslands Bounty V]]''' || Captain Brenna || Defeat '''145''' Zombies, '''125''' Archers, '''95''' Giants, '''125''' Mortar Goblins, '''125''' Cannon Goblins, '''170''' Bolts, '''145''' Mages, John the Lumberjack '''5''' times, and the Giant Goblin '''3''' times; then return to Captain Brenna || '''2000''' Coins, '''6''' Class Dice, '''250''' Stardust, and '''2''' Wishes
+|-
+| '''[[Grasslands Bounty VI]]''' || Captain Brenna || Defeat '''195''' Zombies, '''170''' Archers, '''125''' Giants, '''170''' Mortar Goblins, '''170''' Cannon Goblins, '''225''' Bolts, '''195''' Mages, John the Lumberjack '''8''' times, and the Giant Goblin '''6''' times; then return to Captain Brenna || '''2000''' Coins, '''6''' Class Dice, '''250''' Stardust, and '''2''' Wishes
+|-
+| '''[[Grasslands Bounty VII]]''' || Captain Brenna || Defeat '''250''' Zombies, '''215''' Archers, '''160''' Giants, '''215''' Mortar Goblins, '''215''' Cannon Goblins, '''290''' Bolts, '''250''' Mages, John the Lumberjack '''12''' times, the Giant Goblin '''10''' times, and the Kingslayer '''5''' times; then return to Captain Brenna || '''2000''' Coins, '''9''' Class Dice, '''250''' Stardust, and '''2''' Wishes
+|}
+
+<!-- ====================== TOWN QUESTS ====================== -->
+|-|Town Quests=
+
+{| class="wikitable" style="width:100%;text-align:left;"
+! Quest !! NPC Name !! Objective !! Rewards
+|-
+| '''[[Meet the Townsfolk]]''' || Clyde || Talk to the Alchemist and Herald (Hodor), then return to Clyde || None
+|-
+| '''[[Meet the Captain]]''' || Clyde || Talk to Captain Brenna, then return to Clyde || None
+|}
+
+</tabber>
+
+'''<u>NOTE:</u>''' World 1 raids do '''<u>NOT</u>''' count toward Grasslands Bounty quests for Cannon Goblins and Mortar Goblins. Raids also do not drop Gunpowder, because it is only dropped by Cannon Goblins and Mortar Goblins.
+
+== Tips ==
+* Coming Soon..
+
+== Gallery ==
+[[File:World1.png|center|frameless|1151x1151px]]
+
+{{Navigation}}
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Locations]]
+[[Category:Worlds]]

@@ -1,0 +1,672 @@
+<div style="max-width: 1100px; margin: 0 auto; display: block;">
+
+<!-- HERO BANNER -->
+<div style="background-image: linear-gradient(180deg, #1b1034, #140a29 55%, #0e071f); border: 2px solid #2b1869; border-radius: 18px; padding: 22px; margin-bottom: 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.45); text-align: center;">
+<div style="font-family: 'Press Start 2P', Courier, monospace; font-size: 1.35em; font-weight: bold; background: linear-gradient(to right, #b794f4, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;">
+♦ COMBAT ROLES ♦
+</div>
+<div style="font-size: 1.6em; font-weight: 900; color: #ffffff; letter-spacing: 1px; margin-bottom: 8px;">CLASSES DIRECTORY</div>
+<p style="color: #d1d5db; font-size: 1em; max-width: 750px; margin: 0 auto 16px auto; line-height: 1.5;">Classes are obtained by rolling with Class Dice. Inspect base perks, role stat kits, and roll probabilities.</p>
+
+<!-- OVERVIEW BOX -->
+<div style="background: rgba(18, 9, 47, 0.75); border: 1px solid #41298d; border-radius: 12px; padding: 16px; text-align: left; box-shadow: inset 0 0 16px rgba(0,0,0,0.5);">
+<div style="font-weight: 900; color: #ffd700; text-transform: uppercase; margin-bottom: 10px; font-size: 0.95em; letter-spacing: 1px; border-bottom: 1px solid #2b1869; padding-bottom: 6px;">
+♦ CLASS SYSTEM & ROLLING OVERVIEW ♦
+</div>
+<ul style="margin: 0; padding-left: 20px; line-height: 1.8; color: #efeaff; font-size: 0.95em;">
+<li><b>Rolling Classes:</b> Spend Dice at the Mother Tree spawn altar to roll for new combat classes across 5 rarity tiers.</li>
+<li><b>Combat Roles:</b> Classes fulfill distinct party roles — <span style="color: #fca5a5; font-weight: bold;">DPS</span> (damage dealers), <span style="color: #93c5fd; font-weight: bold;">Tank</span> (shield blocks & aggro), and <span style="color: #86efac; font-weight: bold;">Healer</span> (support & sustain).</li>
+<li><b>Stat Modifiers:</b> Equipping a class grants permanent baseline stat bonuses alongside strategic role trade-offs.</li>
+<li><b>Passive Perks:</b> Higher rarity classes unlock up to 5 unique signature perks that activate on parries, dashes, spirit collection, and ability casts.</li>
+</ul>
+</div>
+</div>
+
+<h2 class="pb-section-header">Available Classes</h2>
+
+<tabber>
+All=
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 14px;">
+
+<!-- Townsperson -->
+<div style="background: #12092f; border: 2px solid #555555; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Townsperson</span>
+<span style="background: #333333; color: #bbbbbb; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Starter</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"No class yet. No perks, no penalties."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Role: None</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: Default</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #6b7280; font-size: 0.9em;">■ No role bonuses.</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="color: #9ca3af; font-size: 0.9em;"><b>No Perks:</b> Roll a class to gain some.</div>
+</div>
+</div>
+
+<!-- Warrior -->
+<div style="background: #12092f; border: 2px solid #bbbbbb; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Warrior</span>
+<span style="background: #bbbbbb; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Common</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A front-line fighter who is rewarded for parrying and dashing."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #fca5a5; font-weight: bold;">Role: DPS</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 26%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -10% Max Health</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +10% Spirit Heal</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Punishing Parry:</b> <span style="color: #d1d5db; font-size: 0.9em;">Parried enemies stay vulnerable 50% longer.</span></div>
+<div><b style="color: #fff;">Spirit Surge:</b> <span style="color: #d1d5db; font-size: 0.9em;">50% chance for a collected spirit to refund a dash.</span></div>
+</div>
+</div>
+
+<!-- Knight -->
+<div style="background: #12092f; border: 2px solid #bbbbbb; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Knight</span>
+<span style="background: #bbbbbb; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Common</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"An armored defender who blocks with a shield."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #93c5fd; font-weight: bold;">Role: Tank</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 19%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Health</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -5% Move Speed</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shield Wall:</b> <span style="color: #d1d5db; font-size: 0.9em;">With a sword or greatsword, blocking stops projectiles and cuts other hits to 25% damage. You walk 25% slower while blocking.</span></div>
+<div><b style="color: #fff;">Shield Bash:</b> <span style="color: #d1d5db; font-size: 0.9em;">Dash while blocking to charge forward for 50% weapon damage. Costs 2x stamina.</span></div>
+</div>
+</div>
+
+<!-- Alchemist -->
+<div style="background: #12092f; border: 2px solid #bbbbbb; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Alchemist</span>
+<span style="background: #bbbbbb; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Common</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A potion brewer who carries an extra flask."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 18%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div><b style="color: #fff;">Extra Flask:</b> <span style="color: #d1d5db; font-size: 0.9em;">1 extra potion slot.</span></div>
+</div>
+</div>
+
+<!-- Tree -->
+<div style="background: #12092f; border: 2px solid #60A5FA; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(96,165,250,0.2);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #60A5FA;">Tree</span>
+<span style="background: #60A5FA; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Rare</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A rooted guardian who grows shields for nearby allies."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #93c5fd; font-weight: bold;">Role: Tank</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 15%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Health</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -5% Move Speed</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Deep Roots:</b> <span style="color: #d1d5db; font-size: 0.9em;">Take 50% less knockback.</span></div>
+<div><b style="color: #fff;">Sheltering Canopy:</b> <span style="color: #d1d5db; font-size: 0.9em;">Out of combat, allies within 12 studs build a shield worth up to 15% of their max health.</span></div>
+</div>
+</div>
+
+<!-- Shroom -->
+<div style="background: #12092f; border: 2px solid #60A5FA; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(96,165,250,0.2);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #60A5FA;">Shroom</span>
+<span style="background: #60A5FA; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Rare</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A small healer whose fallen foes bloom into healing rings."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 11%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div><b style="color: #fff;">Healing Bloom:</b> <span style="color: #d1d5db; font-size: 0.9em;">15% chance a slain enemy leaves a 10-stud ring healing 1% max health every 0.2s.</span></div>
+</div>
+</div>
+
+<!-- Elemental Warden -->
+<div style="background: #12092f; border: 2px solid #A855F7; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(168,85,247,0.25);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #A855F7;">Elemental Warden</span>
+<span style="background: #A855F7; color: #ffffff; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Epic</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"An elemental caster whose afflictions stack up and explode."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #fca5a5; font-weight: bold;">Role: DPS</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 7%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -10% Max Health</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +10% Spirit Heal</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Elemental Overflow:</b> <span style="color: #d1d5db; font-size: 0.9em;">20% chance to apply one extra elemental stack.</span></div>
+<div><b style="color: #fff;">Elemental Explosion:</b> <span style="color: #d1d5db; font-size: 0.9em;">Hitting an enemy on 3+ stacks of an element spreads it to enemies within 15 studs.</span></div>
+</div>
+</div>
+
+<!-- Necromancer -->
+<div style="background: #12092f; border: 2px solid #A855F7; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(168,85,247,0.25);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #A855F7;">Necromancer</span>
+<span style="background: #A855F7; color: #ffffff; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Epic</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A grave-walker who fights alongside the dead and heals the party."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 3%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Raise Dead:</b> <span style="color: #d1d5db; font-size: 0.9em;">10% chance a slain enemy rises to fight for you, up to 5 at once.</span></div>
+<div><b style="color: #fff;">Spirit Communion:</b> <span style="color: #d1d5db; font-size: 0.9em;">Spirits you collect heal allies within 15 studs for 10% max health.</span></div>
+</div>
+</div>
+
+<!-- Paladin -->
+<div style="background: #12092f; border: 2px solid #FFD700; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(255,215,0,0.3);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #FFD700;">Paladin</span>
+<span style="background: #FFD700; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Legendary</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A holy guard who shields the party and calls down lightning."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #93c5fd; font-weight: bold;">Role: Tank</span>
+<span style="background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.4); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #ffd700; font-weight: bold;">Chance: 0.4%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Health</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -5% Move Speed</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Long Arm:</b> <span style="color: #d1d5db; font-size: 0.9em;">+15% melee reach.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shield Wall:</b> <span style="color: #d1d5db; font-size: 0.9em;">With a sword or greatsword, blocking stops projectiles and cuts other hits to 25% damage. You walk 25% slower while blocking.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shield Bash:</b> <span style="color: #d1d5db; font-size: 0.9em;">Dash while blocking to charge forward for 50% weapon damage. Costs 2x stamina.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Divine Ward:</b> <span style="color: #d1d5db; font-size: 0.9em;">Each hit on an enemy charges your shield 1% of max health, up to 25%, and at most 5% a second.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Radiant Aura:</b> <span style="color: #d1d5db; font-size: 0.9em;">You and allies within 40 studs attack 10% faster.</span></div>
+<div><b style="color: #fff;">Smite:</b> <span style="color: #d1d5db; font-size: 0.9em;">15% chance a melee hit calls lightning for +50% weapon damage, chaining to 3 nearby enemies.</span></div>
+</div>
+</div>
+
+<!-- Reaper -->
+<div style="background: #12092f; border: 2px solid #FFD700; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(255,215,0,0.3);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #FFD700;">Reaper</span>
+<span style="background: #FFD700; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Legendary</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A fast, fragile striker with long reach and extra dashes."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #fca5a5; font-weight: bold;">Role: DPS</span>
+<span style="background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.4); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #ffd700; font-weight: bold;">Chance: 0.3%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -20% Max Health</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +10% Spirit Heal</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Harvester's Reach:</b> <span style="color: #d1d5db; font-size: 0.9em;">+15% melee reach.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Tireless Step:</b> <span style="color: #d1d5db; font-size: 0.9em;">1 extra dash, and dashes cost 15% less stamina.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shadowstep:</b> <span style="color: #d1d5db; font-size: 0.9em;">Air dashes blink you up to 36 studs, hitting everything within 12 studs on arrival for 25% weapon damage.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Soul Drink:</b> <span style="color: #d1d5db; font-size: 0.9em;">10% chance for a hit to heal 30% of the damage dealt.</span></div>
+<div><b style="color: #fff;">Riposte:</b> <span style="color: #d1d5db; font-size: 0.9em;">25% chance a parry raises attack speed 15% and damage 15% for 3s.</span></div>
+</div>
+</div>
+
+<!-- Mage -->
+<div style="background: #12092f; border: 2px solid #FFD700; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(255,215,0,0.3);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Mage</span>
+<span style="background: #FFD700; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Legendary</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A powerful spellcaster whose three orbs fight alongside them."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.4); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #ffd700; font-weight: bold;">Chance: 0.3%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Arcane Orbs:</b> <span style="color: #d1d5db; font-size: 0.9em;">3 orbs circle you and strike enemies within 15 studs every 0.3s, each hit dealing 20% of your weapon's base DPS.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Arcane Blessing:</b> <span style="color: #d1d5db; font-size: 0.9em;">Orb hits charge orbs, up to 4 tiers. Casting an ability spends the charge: That cast's damage and buffs are up to 20% stronger.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Siphoning Orbs:</b> <span style="color: #d1d5db; font-size: 0.9em;">While your orbs damage enemies, you and your nearby teammates heal 3% health a second.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Healing Chain:</b> <span style="color: #d1d5db; font-size: 0.9em;">A beam heals teammates within 30 studs 1% health a second, chaining on between them. At full health, it charges a shield of up to 10%, which lasts 3s after the beam lets go.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Vanishing Act:</b> <span style="color: #d1d5db; font-size: 0.9em;">A hit that leaves you under 25% health makes you invisible for 3s and invulnerable for 1s. 60s cooldown.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Nerf: Vulnerable:</b> <span style="color: #d1d5db; font-size: 0.9em;">Enemy hits and debuffs are 15% stronger against you.</span></div>
+</div>
+</div>
+
+</div>
+|-|DPS=
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 14px;">
+
+<!-- Warrior -->
+<div style="background: #12092f; border: 2px solid #bbbbbb; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Warrior</span>
+<span style="background: #bbbbbb; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Common</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A front-line fighter who is rewarded for parrying and dashing."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #fca5a5; font-weight: bold;">Role: DPS</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 26%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -10% Max Health</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +10% Spirit Heal</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Punishing Parry:</b> <span style="color: #d1d5db; font-size: 0.9em;">Parried enemies stay vulnerable 50% longer.</span></div>
+<div><b style="color: #fff;">Spirit Surge:</b> <span style="color: #d1d5db; font-size: 0.9em;">50% chance for a collected spirit to refund a dash.</span></div>
+</div>
+</div>
+
+<!-- Elemental Warden -->
+<div style="background: #12092f; border: 2px solid #A855F7; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(168,85,247,0.25);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #A855F7;">Elemental Warden</span>
+<span style="background: #A855F7; color: #ffffff; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Epic</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"An elemental caster whose afflictions stack up and explode."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #fca5a5; font-weight: bold;">Role: DPS</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 7%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -10% Max Health</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +10% Spirit Heal</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Elemental Overflow:</b> <span style="color: #d1d5db; font-size: 0.9em;">20% chance to apply one extra elemental stack.</span></div>
+<div><b style="color: #fff;">Elemental Explosion:</b> <span style="color: #d1d5db; font-size: 0.9em;">Hitting an enemy on 3+ stacks of an element spreads it to enemies within 15 studs.</span></div>
+</div>
+</div>
+
+<!-- Reaper -->
+<div style="background: #12092f; border: 2px solid #FFD700; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(255,215,0,0.3);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #FFD700;">Reaper</span>
+<span style="background: #FFD700; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Legendary</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A fast, fragile striker with long reach and extra dashes."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(239, 68, 68, 0.2); border: 1px solid #ef4444; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #fca5a5; font-weight: bold;">Role: DPS</span>
+<span style="background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.4); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #ffd700; font-weight: bold;">Chance: 0.3%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -20% Max Health</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +10% Spirit Heal</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Harvester's Reach:</b> <span style="color: #d1d5db; font-size: 0.9em;">+15% melee reach.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Tireless Step:</b> <span style="color: #d1d5db; font-size: 0.9em;">1 extra dash, and dashes cost 15% less stamina.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shadowstep:</b> <span style="color: #d1d5db; font-size: 0.9em;">Air dashes blink you up to 36 studs, hitting everything within 12 studs on arrival for 25% weapon damage.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Soul Drink:</b> <span style="color: #d1d5db; font-size: 0.9em;">10% chance for a hit to heal 30% of the damage dealt.</span></div>
+<div><b style="color: #fff;">Riposte:</b> <span style="color: #d1d5db; font-size: 0.9em;">25% chance a parry raises attack speed 15% and damage 15% for 3s.</span></div>
+</div>
+</div>
+
+</div>
+|-|Tank=
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 14px;">
+
+<!-- Knight -->
+<div style="background: #12092f; border: 2px solid #bbbbbb; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Knight</span>
+<span style="background: #bbbbbb; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Common</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"An armored defender who blocks with a shield."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #93c5fd; font-weight: bold;">Role: Tank</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 19%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Health</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -5% Move Speed</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shield Wall:</b> <span style="color: #d1d5db; font-size: 0.9em;">With a sword or greatsword, blocking stops projectiles and cuts other hits to 25% damage. You walk 25% slower while blocking.</span></div>
+<div><b style="color: #fff;">Shield Bash:</b> <span style="color: #d1d5db; font-size: 0.9em;">Dash while blocking to charge forward for 50% weapon damage. Costs 2x stamina.</span></div>
+</div>
+</div>
+
+<!-- Tree -->
+<div style="background: #12092f; border: 2px solid #60A5FA; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(96,165,250,0.2);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #60A5FA;">Tree</span>
+<span style="background: #60A5FA; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Rare</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A rooted guardian who grows shields for nearby allies."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #93c5fd; font-weight: bold;">Role: Tank</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 15%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Health</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -5% Move Speed</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Deep Roots:</b> <span style="color: #d1d5db; font-size: 0.9em;">Take 50% less knockback.</span></div>
+<div><b style="color: #fff;">Sheltering Canopy:</b> <span style="color: #d1d5db; font-size: 0.9em;">Out of combat, allies within 12 studs build a shield worth up to 15% of their max health.</span></div>
+</div>
+</div>
+
+<!-- Paladin -->
+<div style="background: #12092f; border: 2px solid #FFD700; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(255,215,0,0.3);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #FFD700;">Paladin</span>
+<span style="background: #FFD700; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Legendary</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A holy guard who shields the party and calls down lightning."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(59, 130, 246, 0.2); border: 1px solid #3b82f6; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #93c5fd; font-weight: bold;">Role: Tank</span>
+<span style="background: rgba(255,215,0,0.15); border: 1px solid rgba(255,215,0,0.4); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #ffd700; font-weight: bold;">Chance: 0.4%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Health</div>
+<div style="color: #f87171; font-size: 0.9em;">▼ -5% Move Speed</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Long Arm:</b> <span style="color: #d1d5db; font-size: 0.9em;">+15% melee reach.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shield Wall:</b> <span style="color: #d1d5db; font-size: 0.9em;">With a sword or greatsword, blocking stops projectiles and cuts other hits to 25% damage. You walk 25% slower while blocking.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Shield Bash:</b> <span style="color: #d1d5db; font-size: 0.9em;">Dash while blocking to charge forward for 50% weapon damage. Costs 2x stamina.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Divine Ward:</b> <span style="color: #d1d5db; font-size: 0.9em;">Each hit on an enemy charges your shield 1% of max health, up to 25%, and at most 5% a second.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Radiant Aura:</b> <span style="color: #d1d5db; font-size: 0.9em;">You and allies within 40 studs attack 10% faster.</span></div>
+<div><b style="color: #fff;">Smite:</b> <span style="color: #d1d5db; font-size: 0.9em;">15% chance a melee hit calls lightning for +50% weapon damage, chaining to 3 nearby enemies.</span></div>
+</div>
+</div>
+
+</div>
+|-|Healer=
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; margin-top: 14px;">
+
+<!-- Alchemist -->
+<div style="background: #12092f; border: 2px solid #bbbbbb; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(0,0,0,0.4);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Alchemist</span>
+<span style="background: #bbbbbb; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Common</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A potion brewer who carries an extra flask."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 18%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div><b style="color: #fff;">Extra Flask:</b> <span style="color: #d1d5db; font-size: 0.9em;">1 extra potion slot.</span></div>
+</div>
+</div>
+
+<!-- Shroom -->
+<div style="background: #12092f; border: 2px solid #60A5FA; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(96,165,250,0.2);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #60A5FA;">Shroom</span>
+<span style="background: #60A5FA; color: #000000; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Rare</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A small healer whose fallen foes bloom into healing rings."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 11%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div><b style="color: #fff;">Healing Bloom:</b> <span style="color: #d1d5db; font-size: 0.9em;">15% chance a slain enemy leaves a 10-stud ring healing 1% max health every 0.2s.</span></div>
+</div>
+</div>
+
+<!-- Necromancer -->
+<div style="background: #12092f; border: 2px solid #A855F7; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(168,85,247,0.25);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #A855F7;">Necromancer</span>
+<span style="background: #A855F7; color: #ffffff; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Epic</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A grave-walker who fights alongside the dead and heals the party."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 3%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Raise Dead:</b> <span style="color: #d1d5db; font-size: 0.9em;">10% chance a slain enemy rises to fight for you, up to 5 at once.</span></div>
+<div><b style="color: #fff;">Spirit Communion:</b> <span style="color: #d1d5db; font-size: 0.9em;">Spirits you collect heal allies within 15 studs for 10% max health.</span></div>
+</div>
+</div>
+
+<!-- Mage -->
+<div style="background: #12092f; border: 2px solid #FFD700; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(255,215,0,0.3);">
+<div>
+<div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 10px;">
+<span style="font-size: 1.25em; font-weight: bold; color: #ffffff;">Mage</span>
+<span style="background: #FFD700; color: #111111; padding: 3px 10px; border-radius: 999px; font-size: 0.75em; font-weight: bold; text-transform: uppercase;">Legendary</span>
+</div>
+<div style="color: #9ca3af; font-style: italic; font-size: 0.9em; margin-bottom: 12px; min-height: 38px;">"A powerful spellcaster whose three orbs fight alongside them."</div>
+<div style="display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap;">
+<span style="background: rgba(34, 197, 94, 0.2); border: 1px solid #22c55e; padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #86efac; font-weight: bold;">Role: Healer</span>
+<span style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 4px 10px; border-radius: 8px; font-size: 0.85em; color: #d1d5db;">Chance: 0.3%</span>
+</div>
+<div style="background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px;">
+<div style="color: #9ca3af; font-weight: bold; font-size: 0.8em; letter-spacing: 0.5px; margin-bottom: 4px;">STAT MODIFIERS</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ +15% Max Energy</div>
+<div style="color: #4ade80; font-size: 0.9em;">▲ -15% Ability Cooldowns</div>
+</div>
+</div>
+<div style="background: rgba(0,0,0,0.45); border: 1px solid rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;">
+<div style="color: #ffd700; font-weight: bold; font-size: 0.85em; letter-spacing: 0.5px; margin-bottom: 6px;">CLASS PERKS</div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Arcane Orbs:</b> <span style="color: #d1d5db; font-size: 0.9em;">3 orbs circle you and strike enemies within 15 studs every 0.3s, each hit dealing 20% of your weapon's base DPS.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Arcane Blessing:</b> <span style="color: #d1d5db; font-size: 0.9em;">Orb hits charge orbs, up to 4 tiers. Casting an ability spends the charge: That cast's damage and buffs are up to 20% stronger.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Siphoning Orbs:</b> <span style="color: #d1d5db; font-size: 0.9em;">While your orbs damage enemies, you and your nearby teammates heal 3% health a second.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Healing Chain:</b> <span style="color: #d1d5db; font-size: 0.9em;">A beam heals teammates within 30 studs 1% health a second, chaining on between them. At full health, it charges a shield of up to 10%, which lasts 3s after the beam lets go.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Vanishing Act:</b> <span style="color: #d1d5db; font-size: 0.9em;">A hit that leaves you under 25% health makes you invisible for 3s and invulnerable for 1s. 60s cooldown.</span></div>
+<div style="margin-bottom: 6px;"><b style="color: #fff;">Nerf: Vulnerable:</b> <span style="color: #d1d5db; font-size: 0.9em;">Enemy hits and debuffs are 15% stronger against you.</span></div>
+</div>
+</div>
+
+</div>
+</tabber>
+
+<h2 class="pb-section-header">Class Roll Odds</h2>
+
+<!-- WIKITEXT TABLE -->
+{| class="article-table" style="width:100%; margin-top:14px; border:2px solid #2b1869; border-radius:10px; overflow:hidden;"
+! style="background:#1f114c; color:#ffd700; padding:10px; text-align:left;" | Class
+! style="background:#1f114c; color:#ffd700; padding:10px; text-align:center;" | Rarity
+! style="background:#1f114c; color:#ffd700; padding:10px; text-align:center;" | Role
+! style="background:#1f114c; color:#ffd700; padding:10px; text-align:center;" | Roll Chance
+! style="background:#1f114c; color:#ffd700; padding:10px; text-align:left;" | Base Stat Modifiers
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Townsperson'''
+| style="text-align:center; padding:10px;" | <span style="color:#888;">Starter</span>
+| style="text-align:center; padding:10px; color:#9ca3af;" | None
+| style="text-align:center; padding:10px; color:#d1d5db;" | Default
+| style="padding:10px; color:#888;" | None
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Warrior'''
+| style="text-align:center; padding:10px;" | <span style="color:#bbb;">Common</span>
+| style="text-align:center; padding:10px;" | <span style="color:#f87171; font-weight:bold;">DPS</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 26%
+| style="padding:10px;" | <span style="color:#f87171;">-10% Max HP</span>, <span style="color:#4ade80;">+10% Spirit Heal</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Knight'''
+| style="text-align:center; padding:10px;" | <span style="color:#bbb;">Common</span>
+| style="text-align:center; padding:10px;" | <span style="color:#60a5fa; font-weight:bold;">Tank</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 19%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max HP</span>, <span style="color:#f87171;">-5% Move Speed</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Alchemist'''
+| style="text-align:center; padding:10px;" | <span style="color:#bbb;">Common</span>
+| style="text-align:center; padding:10px;" | <span style="color:#4ade80; font-weight:bold;">Healer</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 18%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max Energy</span>, <span style="color:#4ade80;">-15% Ability Cooldowns</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Tree'''
+| style="text-align:center; padding:10px;" | <span style="color:#60a5fa; font-weight:bold;">Rare</span>
+| style="text-align:center; padding:10px;" | <span style="color:#60a5fa; font-weight:bold;">Tank</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 15%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max HP</span>, <span style="color:#f87171;">-5% Move Speed</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Shroom'''
+| style="text-align:center; padding:10px;" | <span style="color:#60a5fa; font-weight:bold;">Rare</span>
+| style="text-align:center; padding:10px;" | <span style="color:#4ade80; font-weight:bold;">Healer</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 11%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max Energy</span>, <span style="color:#4ade80;">-15% Ability Cooldowns</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Elemental Warden'''
+| style="text-align:center; padding:10px;" | <span style="color:#a855f7; font-weight:bold;">Epic</span>
+| style="text-align:center; padding:10px;" | <span style="color:#f87171; font-weight:bold;">DPS</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 7%
+| style="padding:10px;" | <span style="color:#f87171;">-10% Max HP</span>, <span style="color:#4ade80;">+10% Spirit Heal</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Necromancer'''
+| style="text-align:center; padding:10px;" | <span style="color:#a855f7; font-weight:bold;">Epic</span>
+| style="text-align:center; padding:10px;" | <span style="color:#4ade80; font-weight:bold;">Healer</span>
+| style="text-align:center; padding:10px; font-weight:bold;" | 3%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max Energy</span>, <span style="color:#4ade80;">-15% Ability Cooldowns</span>
+|- style="border-bottom: 1px solid rgba(255,255,255,0.05);"
+| style="padding:10px;" | '''Paladin'''
+| style="text-align:center; padding:10px;" | <span style="color:#ffd700; font-weight:bold; text-shadow:0 0 8px rgba(255,215,0,0.5);">Legendary</span>
+| style="text-align:center; padding:10px;" | <span style="color:#60a5fa; font-weight:bold;">Tank</span>
+| style="text-align:center; padding:10px; font-weight:bold; color:#ffd700;" | 0.4%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max HP</span>, <span style="color:#f87171;">-5% Move Speed</span>
+|-
+| style="padding:10px;" | '''Reaper'''
+| style="text-align:center; padding:10px;" | <span style="color:#ffd700; font-weight:bold; text-shadow:0 0 8px rgba(255,215,0,0.5);">Legendary</span>
+| style="text-align:center; padding:10px;" | <span style="color:#f87171; font-weight:bold;">DPS</span>
+| style="text-align:center; padding:10px; font-weight:bold; color:#ffd700;" | 0.3%
+| style="padding:10px;" | <span style="color:#f87171;">-20% Max HP</span>, <span style="color:#4ade80;">+10% Spirit Heal</span>
+|-
+| style="padding:10px;" | '''Mage'''
+| style="text-align:center; padding:10px;" | <span style="color:#ffd700; font-weight:bold; text-shadow:0 0 8px rgba(255,215,0,0.5);">Legendary</span>
+| style="text-align:center; padding:10px;" | <span style="color:#4ade80; font-weight:bold;">Healer</span>
+| style="text-align:center; padding:10px; font-weight:bold; color:#ffd700;" | 0.3%
+| style="padding:10px;" | <span style="color:#4ade80;">+15% Max Energy, -15% Ability Cooldowns</span>
+|}
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Class slots</div>
+<b>Class Slots</b> were added in the Mage update which let you have up to 3 '''Classes''' stored, first class slot costs ''10'' class Dices then the second one costs ''20''.
+</div>
+
+</div>Credits to DevArqf and TheChickenman for updating the Classes page
+
+[[Category:Gameplay]]
+[[Category:Classes]]

@@ -1,0 +1,65 @@
+{{Statsbox
+|image=Katars.png
+|stats-1=Damage: NA<br />Crit: NA<br />Knockback: NA
+|copy-1=NA
+|stats-2=Damage: NA<br />Crit: NA<br />Knockback: NA
+|copy-2=4
+|coinreq-2=10
+|xpreq-2=500
+|stats-3=Damage: NA<br />Crit: NA<br />Knockback: NA
+|copy-3=10
+|coinreq-3=20
+|xpreq-3=500
+|stats-4=Damage: NA<br />Crit: NA<br />Knockback: NA
+|copy-4=20
+|coinreq-4=20
+|xpreq-4=500
+|stats-5=Damage: NA<br />Crit: NA<br />Knockback: NA
+|copy-5=40
+|coinreq-5=25
+|xpreq-5=500
+|stats-6=Damage: NA<br />Crit: NA<br />Knockback: NA
+|copy-6=65
+|coinreq-6=50
+|xpreq-6=500
+}}
+
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">[[File:Katars.png|150x150px|frameless]]</span>
+<div class="pb-grow">
+<div class="pb-title">Katars</div>
+<div class="pb-row-center">
+<span class="pb-pill">⭐ Rarity: NA</span>
+<span class="pb-pill pb-pill--alt">🗡️ Weapon: NA</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+Katars is a weapon in Pixel Blade. ''(Details to be added.)''
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Ability</div>
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:Katars.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Ability</div>
+<div class="pb-description-box">''To be added.''</div>
+</div>
+</div>
+</div>
+
+== Ideal Enchants ==
+''To be determined.''
+
+''See the full [[Weapons#Ideal Enchants|ideal enchants table]] for all weapons.''
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Weapons]]
