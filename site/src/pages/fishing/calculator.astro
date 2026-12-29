@@ -1,0 +1,10 @@
+---
+import Calculator from '../../components/Calculator.svelte';
+import Shell from '../../components/Shell.astro';
+import { fishing } from '../../lib/data.ts';
+import { FISHING } from '../../lib/rows.ts';
+---
+<Shell section="fishing" title="Fishing calculator" list={FISHING} current="/fishing/calculator" back={{ href: '/fishing', label: 'Fishing' }} search={{ kind: 'Fishing', color: '#f2b84b', icon: 'bars' }}>
+  <h1 class="desktop" style="margin-bottom:14px">Fishing calculator</h1>
+  <Calculator client:load {...fishing} />
+</Shell>

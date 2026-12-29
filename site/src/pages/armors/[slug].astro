@@ -1,0 +1,8 @@
+---
+import ItemPage from '../../components/ItemPage.astro';
+import { slugOf, armors, type LocalItem } from '../../lib/data.ts';
+import { itemRow } from '../../lib/rows.ts';
+export const getStaticPaths = () => armors.map((item) => ({ params: { slug: slugOf(item.path) }, props: { item } }));
+const { item } = Astro.props as { item: LocalItem };
+---
+<ItemPage item={item} section="more" list={armors.map(itemRow)} home="/armors" label="Armors" />

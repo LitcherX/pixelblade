@@ -4,3 +4,7 @@ dist/
 .env
 data/
 *.log
+test-results/
+playwright-report/
+.astro/
+site/.astro/

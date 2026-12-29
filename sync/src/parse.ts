@@ -131,7 +131,8 @@ export function parseItem(title: string, wikitext: string): Item | null {
   const prose = plain(wikitext.replace(box, ''));
   const rarity = readRarity(prose);
   const weaponType = prose.match(/Weapon:\s*(?!NA\b)([A-Za-z]+(?: (?!Attack|Overview)[A-Z][a-z]+)?)/)?.[1];
-  const obtain = prose.match(/(?:^|[.!?] )([^.!?]*\b(?:obtained|obtainable|dropped|purchased|bought)\b[^.!?]*[.!?])/)?.[1];
+  const obtain = prose.match(/(?:^|[.!?] )([^.!?]*\b(?:obtained|obtainable|dropped|purchased|bought)\b[^.!?]*[.!?])/)?.[1]
+    ?.replace(/^.*\bOverview\b[=:]*\s+/, '').replace(/ +([,.)])/g, '$1');
   const saleWindow = rarity === 'Vaulted' ? readSaleWindow(prose) : undefined;
   return {
     name: title, kind, rarity, tiers,

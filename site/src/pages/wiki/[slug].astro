@@ -1,0 +1,7 @@
+---
+import ArticlePage from '../../components/ArticlePage.astro';
+import { articles, type Article } from '../../lib/data.ts';
+export const getStaticPaths = () => [...articles].map(([slug, article]) => ({ params: { slug }, props: { article } }));
+const { article } = Astro.props as { article: Article };
+---
+<ArticlePage slug={Astro.params.slug!} article={article} />

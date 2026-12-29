@@ -1,0 +1,6 @@
+---
+import ItemPage from '../../components/ItemPage.astro';
+import { vaulted } from '../../lib/data.ts';
+import { vaultedRow } from '../../lib/rows.ts';
+---
+<ItemPage item={vaulted[0]!} section="vaulted" list={vaulted.map(vaultedRow)} home="/vaulted" label="Vaulted" index />

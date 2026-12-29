@@ -6,6 +6,10 @@ const fixture = (name: string) => readFileSync(new URL(`../../fixtures/${name}.w
 const item = (title: string, file: string) => parseItem(title, fixture(file))!;
 
 describe('parseItem', () => {
+  it('reads where to get it without the headings before it', () => {
+    const page = `{{Statsbox\n|stats-1=Damage: 5\n}}\n'''Rarity: Epic'''\n'''Weapon: Greatsword'''\nAttack Speed: Medium\n==Overview==\nMace is an Epic Greatsword obtained from the depths , early on.`;
+    expect(parseItem('Mace', page)!.obtain).toBe('Mace is an Epic Greatsword obtained from the depths, early on.');
+  });
   it('reads Atlantis', () => {
     const a = item('Atlantis', 'atlantis');
     expect(a.kind).toBe('weapon');

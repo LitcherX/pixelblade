@@ -1,0 +1,8 @@
+---
+import ItemPage from '../../components/ItemPage.astro';
+import { slugOf, vaulted, type LocalItem } from '../../lib/data.ts';
+import { vaultedRow } from '../../lib/rows.ts';
+export const getStaticPaths = () => vaulted.map((item) => ({ params: { slug: slugOf(item.path) }, props: { item } }));
+const { item } = Astro.props as { item: LocalItem };
+---
+<ItemPage item={item} section="vaulted" list={vaulted.map(vaultedRow)} home="/vaulted" label="Vaulted" />

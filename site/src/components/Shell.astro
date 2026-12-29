@@ -1,0 +1,80 @@
+---
+import '@fontsource/inter/latin-400.css';
+import '@fontsource/inter/latin-600.css';
+import '@fontsource/space-grotesk/latin-700.css';
+import '../styles/tokens.css';
+import type { IconName } from '../lib/look.ts';
+import type { Row as RowData } from '../lib/rows.ts';
+import Row from './Row.astro';
+import Search from './Search.astro';
+import Tabs, { type Section } from './Tabs.astro';
+
+interface Props {
+  section: Section;
+  /** Heading on phones and the page title. */
+  title: string;
+  sub?: string;
+  titleColor?: string;
+  list?: RowData[];
+  /** Address of the list row that is open. */
+  current?: string;
+  /** What a phone shows: the section's list or the details. */
+  phone?: 'list' | 'main';
+  back?: { href: string; label: string };
+  /** Puts the page in the search index. */
+  search?: { kind: string; color?: string; icon?: IconName; image?: string };
+}
+const { section, title, sub, titleColor, list = [], current, phone = 'main', back, search } = Astro.props;
+const meta = search && Object.keys(search).filter((k) => search[k as keyof typeof search]);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#181d27" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{title} · Pixel Blade</title>
+  </head>
+  <body data-phone={phone} data-back={back ? '' : undefined}>
+    <header class="top">
+      <a class="brand" href="/">Pixel Blade</a>
+      <Tabs section={section} />
+      <div class="title phone">
+        {back && <a class="back" href={back.href}>‹ {back.label}</a>}
+        <h1 style={titleColor && `color:${titleColor}`}>{title}</h1>
+        {sub && <div class="muted">{sub}</div>}
+        {!back && <div style="height:12px"></div>}
+      </div>
+      <Search />
+    </header>
+    <div class="cols">
+      <aside class="list" aria-label={`${section} list`}>
+        {list.map((row) => <Row row={row} current={row.path === current} edge={!!(row.tiers || row.nameColor)} />)}
+      </aside>
+      <div class="detail">
+        <main data-pagefind-body={search ? '' : undefined}>
+          {search && <span hidden data-kind={search.kind} data-color={search.color} data-icon={search.icon} data-image={search.image}
+            data-pagefind-meta={meta!.map((k) => `${k}[data-${k}]`).join(', ')}></span>}
+          <slot />
+        </main>
+        <footer class="foot">
+          An unofficial fan site, not made by the Pixel Blade developers. Text and pictures from{' '}
+          <a href="https://pixelblade.fandom.com" rel="noopener noreferrer">pixelblade.fandom.com</a> and{' '}
+          <a href="https://pixelblade.wiki" rel="noopener noreferrer">pixelblade.wiki</a>, under CC BY-SA.
+        </footer>
+      </div>
+    </div>
+    <script>
+      import { saleState } from '../lib/sale.ts';
+      for (const el of document.querySelectorAll<HTMLElement>('.sale')) {
+        const { from, to } = el.dataset;
+        const { onSale, label } = saleState(from && to ? { from, to } : undefined, new Date());
+        el.textContent = label;
+        el.style.setProperty('--c', `var(--${onSale ? 'good' : 'bad'})`);
+      }
+      document.querySelector('.list [aria-current]')?.scrollIntoView({ block: 'center' });
+    </script>
+  </body>
+</html>

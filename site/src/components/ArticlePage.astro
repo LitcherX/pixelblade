@@ -1,0 +1,42 @@
+---
+import { articles, type Article } from '../lib/data.ts';
+import { FISHING, type Row } from '../lib/rows.ts';
+import Shell from './Shell.astro';
+
+interface Props { slug: string; article: Article; index?: boolean }
+const { slug, article, index = false } = Astro.props;
+const path = `/wiki/${slug}`;
+const fishing = slug === 'void-fishing';
+const list: Row[] = fishing ? FISHING : [...articles].map(([s, a]) => ({ path: `/wiki/${s}`, name: a.title, icon: 'page' as const, color: '#b8c0cc' }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+/** Items and worlds have a page of their own here. */
+const own = article.path !== path;
+---
+<Shell
+  section={fishing ? 'fishing' : 'more'} title={index ? 'All wiki pages' : article.title} sub={index ? `${list.length} pages` : 'Wiki page'} list={list} current={path}
+  phone={index ? 'list' : 'main'} back={fishing ? { href: '/fishing', label: 'Fishing' } : index ? { href: '/more', label: 'More' } : { href: '/wiki', label: 'All wiki pages' }}
+  search={index || own ? undefined : { kind: 'Wiki page', icon: fishing ? 'fish' : 'page' }}
+>
+  <h1 class="desktop">{article.title}</h1>
+  {own && <p><a href={article.path}><b>‹ Stats and overview</b></a></p>}
+  <div class="wiki" set:html={article.html} />
+  <p class="muted small">From <a href={`https://pixelblade.fandom.com/wiki/${encodeURIComponent(article.title.replaceAll(' ', '_'))}`} rel="noopener noreferrer">the Pixel Blade Fandom wiki</a>, CC BY-SA.</p>
+</Shell>
+<script>
+  /** Fandom's tabs need its own script. These are plain buttons; without them every part is simply shown. */
+  for (const tabber of document.querySelectorAll('.wds-tabber')) {
+    const labels = [...tabber.querySelectorAll<HTMLElement>(':scope > .wds-tabs__wrapper .wds-tabs__tab')];
+    const parts = [...tabber.querySelectorAll<HTMLElement>(':scope > .wds-tab__content')];
+    const buttons = labels.map((label) => {
+      const button = Object.assign(document.createElement('button'), { type: 'button', textContent: label.textContent!.trim() });
+      label.replaceChildren(button);
+      return button;
+    });
+    const show = (at: number) => {
+      buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === at)));
+      parts.forEach((p, i) => (p.hidden = i !== at));
+    };
+    buttons.forEach((b, i) => b.addEventListener('click', () => show(i)));
+    show(0);
+  }
+</script>
