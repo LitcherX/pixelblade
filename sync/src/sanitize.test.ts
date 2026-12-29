@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { sanitize, slugs } from './sanitize.ts';
 
 const links = new Map([['Bow Of Luna', '/weapons/bow-of-luna'], ['Codes', '/wiki/codes']]);
-const images = new Map([['Volt.png', '/img/volt.png']]);
-const clean = (html: string) => sanitize(html, links, images);
+const picture = (file: string) => (file === 'Volt.png' ? '/img/volt.png' : undefined);
+const clean = (html: string) => sanitize(html, links, picture);
 
 describe('sanitize', () => {
   it.each([

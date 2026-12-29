@@ -1,5 +1,9 @@
 const FANDOM = 'https://pixelblade.fandom.com/api.php';
 const SECOND = 'https://pixelblade.wiki/wiki/';
+const PICTURES = 'https://static.wikitide.net/pixelbladewiki/';
+const PICTURE_TYPES = /^image\/(png|jpeg|webp|gif)\b/;
+const MAX_PICTURE_BYTES = 2_000_000;
+const PICTURE_WAIT = 500;
 const USER_AGENT = 'pixel-blade-wiki-sync/1.0 (private read-only copy)';
 /** Main, project, help, category and blog pages. No talk, walls, threads, comments or user pages. */
 const NAMESPACES = [0, 4, 12, 14, 500, 502];
@@ -109,6 +113,18 @@ export function createClient(deps: { fetch?: typeof fetch; sleep?: (ms: number) 
         if (res.ok) pages.push({ title, html: await res.text() });
       }
       return pages;
+    },
+
+    async fetchPicture(url: string): Promise<Uint8Array> {
+      const { href } = new URL(url);
+      if (!href.startsWith(PICTURES)) throw new Error('not a picture of pixelblade.wiki');
+      await sleep(PICTURE_WAIT);
+      const res = await get(href);
+      const type = res.headers.get('content-type') ?? '';
+      if (!res.ok || !PICTURE_TYPES.test(type)) throw new Error(`no picture: ${res.status} ${type}`);
+      const bytes = new Uint8Array(await res.arrayBuffer());
+      if (bytes.length > MAX_PICTURE_BYTES) throw new Error(`picture too large: ${bytes.length} bytes`);
+      return bytes;
     },
   };
 }

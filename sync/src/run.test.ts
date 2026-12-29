@@ -32,6 +32,10 @@ const client = (): Client => ({
     return titles.flatMap((title) => title === 'Weapons' ? [{ title, html: '<a href="/wiki/Bow_of_Luna">x</a><a href="/wiki/Unrelated">x</a>' }]
       : title === 'Bow of Luna' ? [{ title, html: fixture('second-bow-of-luna.html') }] : []);
   },
+  async fetchPicture(url) {
+    calls.push(`picture ${url.split('/').at(-1)}`);
+    return new TextEncoder().encode(url);
+  },
   ...broken,
 });
 const sync = (opts: Partial<SyncOptions> = {}) => runSync({ full: false, dir, client: client(), log: (m) => logs.push(m), ...opts });
@@ -110,6 +114,48 @@ describe('runSync', () => {
     await sync({ full: true });
     expect(existsSync(join(dir, 'current/pages/empty.json'))).toBe(false);
     expect(read('pages/books.json').html).toBe('<p>ok <span>x</span></p>');
+  });
+  describe('pictures', () => {
+    const img = (dir: string, name: string) => `<img src="//static.wikitide.net/pixelbladewiki/thumb/a/ab/${name}.png/${dir}px-${name}.png">`;
+    let shown: string;
+    beforeEach(() => {
+      shown = img('220', 'Bow_Of_Luna') + img('66', 'Sunken_Depths_Island') + img('90', 'Classic_Pole') + img('90', 'Normal-Morvik');
+      broken.fetchSecondSource = async (titles) => titles.includes('Weapons') ? [{ title: 'Weapons', html: shown }] : [];
+      broken.fetchHtml = async () => '<p>ok</p><img data-image-key="Classic_Pole.png"><img data-image-key="Nope.png">';
+    });
+    it('stores them locally and gives them to items, worlds, bosses, poles and articles', async () => {
+      await sync({ full: true });
+      const { image } = read('items.json')[0];
+      expect(image).toMatch(/^\/img\/bow-of-luna-[0-9a-f]{8}\.png$/);
+      expect(readFileSync(join(dir, 'current', image), 'utf8')).toMatch(/220px-Bow_Of_Luna/);
+      const depths = read('worlds.json').find((w: { name: string }) => w.name === 'Sunken Depths');
+      expect(depths.image).toMatch(/sunken-depths-island/);
+      expect(depths.bosses.at(-1).image).toMatch(/normal-morvik/);
+      expect(read('fishing.json').poles.find((p: { name: string }) => p.name === 'Classic Pole').image).toMatch(/classic-pole/);
+      expect(read('pages/books.json').html).toMatch(/^<p>ok<\/p><img src="\/img\/classic-pole-[^"]+" loading="lazy" \/>$/);
+    });
+    it('has no picture rather than an outside or missing one', async () => {
+      shown = '';
+      await sync({ full: true });
+      expect(read('items.json')[0]).not.toHaveProperty('image');
+      expect(read('rings.json')[0]).not.toHaveProperty('image');
+    });
+    it('downloads each only once and carries on when one fails', async () => {
+      const ok = broken.fetchPicture;
+      broken.fetchPicture = async (url) => { if (url.includes('Luna')) throw new Error('too big'); return new Uint8Array([1]); };
+      expect(await sync({ full: true })).toBe('published');
+      expect(logs.join()).toMatch(/Bow_Of_Luna\.png.*too big/);
+      broken.fetchPicture = ok;
+      delete broken.fetchPicture;
+      calls = [];
+      expect(await sync({ full: true })).toBe('published');
+      expect(calls.filter((c) => c.startsWith('picture'))).toEqual(['picture 220px-Bow_Of_Luna.png']);
+    });
+  });
+  it('publishes again when the site itself is a new version', async () => {
+    expect(await sync({ version: 'a' })).toBe('published');
+    expect(await sync({ version: 'a' })).toBe('unchanged');
+    expect(await sync({ version: 'b' })).toBe('published');
   });
   it('reads an item named like a built-in property', async () => {
     wiki.Constructor = { revid: 1, text: fixture('volt.wikitext') };

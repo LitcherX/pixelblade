@@ -46,8 +46,8 @@ function target(href: string, links: Map<string, string>): string | null {
   }
 }
 
-/** Wiki HTML without scripts, styles or outside images. `links`: page title to local path. `images`: wiki file name to local path. */
-export function sanitize(html: string, links: Map<string, string>, images: Map<string, string> = new Map()): string {
+/** Wiki HTML without scripts, styles or outside images. `links`: page title to local path. `picture`: local path of a wiki file. */
+export function sanitize(html: string, links: Map<string, string>, picture: (file: string) => string | undefined = () => undefined): string {
   return sanitizeHtml(html, {
     allowedTags: [
       'a', 'b', 'big', 'blockquote', 'br', 'caption', 'center', 'code', 'dd', 'del', 'div', 'dl', 'dt', 'em', 'figcaption', 'figure',
@@ -67,7 +67,7 @@ export function sanitize(html: string, links: Map<string, string>, images: Map<s
         return { tagName: 'a', attribs: { href: to, ...(id && { id }), ...(/^http/.test(to) && { rel: 'noopener noreferrer' }) } };
       },
       img: (_, { 'data-image-key': key = '', alt, width, height }) => {
-        const src = images.get(key.replaceAll('_', ' ')) ?? images.get(key);
+        const src = picture(key);
         return { tagName: 'img', attribs: src ? { src, ...(alt && { alt }), ...(width && { width }), ...(height && { height }), loading: 'lazy' } : {} };
       },
     },

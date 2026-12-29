@@ -37,11 +37,11 @@ export interface WeaponStats {
 }
 
 /** A chance in percent, for one cast without any luck. */
-export interface Drop { name: string; chance: number; area: string }
+export interface Drop { name: string; chance: number; area: string; image?: string }
 /** Luck in percent. The lure is the kind of catch it draws, null for none. */
-export interface Tackle { name: string; luck: number | null; lure: string | null }
-export interface World { name: string; number?: number; bosses: { name: string; nightmare?: string }[] }
-export interface Enchantment { name: string; on: 'weapon' | 'armor'; buff: string; nerf: string; maxLevel: number }
+export interface Tackle { name: string; luck: number | null; lure: string | null; image?: string }
+export interface World { name: string; number?: number; bosses: { name: string; nightmare?: string; image?: string }[]; image?: string }
+export interface Enchantment { name: string; on: 'weapon' | 'armor'; buff: string; nerf: string; maxLevel: number; image?: string }
 export interface Ring { name: string; rarity: Rarity | null; bonuses: string[]; image?: string }
 export interface GameClass {
   name: string;
@@ -50,4 +50,5 @@ export interface GameClass {
   chance?: number;
   modifiers: string[];
   perks: { name: string; text: string }[];
+  image?: string;
 }

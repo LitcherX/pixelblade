@@ -69,3 +69,21 @@ export function merge(item: Item, { type, rarity, tiers: second }: SecondItem): 
   });
   return { ...item, rarity: item.rarity ?? rarity ?? null, ...(type && item.kind === 'weapon' && { weaponType: type }), tiers };
 }
+
+export interface Picture { name: string; width: number; url: string }
+/** Pictures that only say a photo is still to come. */
+const PLACEHOLDERS = ['Voidsucks.jpg'];
+
+/** The largest version of every picture on a rendered pixelblade.wiki page. */
+export function parsePictures(html: string): Picture[] {
+  const found = new Map<string, Picture>();
+  for (const [tag] of html.matchAll(/<img[^>]*>/g)) {
+    for (const [url, file, px] of tag.matchAll(/\/\/static\.wikitide\.net\/pixelbladewiki\/(?:thumb\/)?\w\/\w\w\/([^/"\s]+)(?:\/(\d+)px[^"\s]*)?/g)) {
+      const name = decodeURIComponent(file!);
+      const width = Number(px ?? 0);
+      if (PLACEHOLDERS.includes(name) || width < (found.get(name)?.width ?? 0)) continue;
+      found.set(name, { name, width, url: `https:${url}` });
+    }
+  }
+  return [...found.values()];
+}

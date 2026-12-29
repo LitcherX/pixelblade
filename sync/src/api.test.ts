@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { BlockedError, createClient } from './api.ts';
 
-type Reply = { status?: number; json?: unknown; text?: string; url?: string };
+type Reply = { status?: number; json?: unknown; text?: string; url?: string; type?: string };
 
 /** Answers each request from `answer`; records the URLs asked for. */
 function client(answer: (url: URL, call: number) => Reply | Error) {
@@ -16,7 +16,7 @@ function client(answer: (url: URL, call: number) => Reply | Error) {
     if (r instanceof Error) throw r;
     const res = new Response(r.text ?? JSON.stringify(r.json), {
       status: r.status ?? 200,
-      headers: { 'content-type': r.text === undefined ? 'application/json' : 'text/html' },
+      headers: { 'content-type': r.type ?? (r.text === undefined ? 'application/json' : 'text/html') },
     });
     Object.defineProperty(res, 'url', { value: r.url ?? url.href });
     return res;
@@ -127,5 +127,22 @@ describe('fetchSecondSource', () => {
     const { c, urls } = client(() => ({ status: 403, text: '' }));
     await expect(c.fetchSecondSource(['A', 'B'])).rejects.toBeInstanceOf(BlockedError);
     expect(urls).toHaveLength(1);
+  });
+});
+
+describe('fetchPicture', () => {
+  const url = 'https://static.wikitide.net/pixelbladewiki/thumb/f/f5/Volt.png/270px-Volt.png';
+  it('downloads a picture', async () => {
+    const { c, waits } = client(() => ({ text: 'PNG', type: 'image/png' }));
+    expect(new TextDecoder().decode(await c.fetchPicture(url))).toBe('PNG');
+    expect(waits).toEqual([500]);
+  });
+  it('refuses other places, page text, drawings with scripts and huge files', async () => {
+    const { c, urls } = client((u) => u.pathname.endsWith('big.png') ? { text: 'x'.repeat(2_000_001), type: 'image/png' }
+      : u.pathname.endsWith('svg') ? { text: '<svg>', type: 'image/svg+xml' } : { text: 'no' });
+    for (const bad of ['https://static.wikia.nocookie.net/a.png', 'https://static.wikitide.net/otherwiki/a.png', 'http://static.wikitide.net/pixelbladewiki/a.png',
+      'https://static.wikitide.net/pixelbladewiki/../otherwiki/a.png']) await expect(c.fetchPicture(bad)).rejects.toThrow();
+    expect(urls).toHaveLength(0);
+    for (const file of ['a.png', 'a.svg', 'big.png']) await expect(c.fetchPicture(`https://static.wikitide.net/pixelbladewiki/${file}`)).rejects.toThrow();
   });
 });

@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseItem } from './parse.ts';
-import { merge, parseSecondSource } from './second.ts';
+import { merge, parsePictures, parseSecondSource } from './second.ts';
 
 const read = (f: string) => readFileSync(new URL(`../../fixtures/${f}`, import.meta.url), 'utf8');
 const both = (title: string, wikitext: string, html: string) => merge(parseItem(title, read(wikitext))!, parseSecondSource(read(html)));
@@ -73,5 +73,18 @@ describe('merge', () => {
     const row = (n: number, dmg: string) => `<tr><td><span class="pb-tier-pill">Tier ${n}</span></td><td class="td-dmg">${dmg}</td><td class="td-spd">1.0</td></tr>`;
     const { tiers } = parseSecondSource(row(1, '10') + row(2, '—') + row(3, '30') + row(4, '—'));
     expect(tiers.map((t) => t.stats.Damage)).toEqual([10, undefined, 30]);
+  });
+});
+
+describe('parsePictures', () => {
+  it('finds the largest version of each picture of this wiki', () => {
+    const base = '//static.wikitide.net/pixelbladewiki';
+    const html = `<img src="${base}/thumb/9/9a/Dragon%27s_Heart.png/110px-Dragon%27s_Heart.png" srcset="${base}/thumb/9/9a/Dragon%27s_Heart.png/220px-Dragon%27s_Heart.png 2x">
+      <img src="${base}/thumb/9/9a/Dragon%27s_Heart.png/40px-Dragon%27s_Heart.png"><img src="${base}/a/ab/Small.png"><img src="${base}/thumb/0/0c/Voidsucks.jpg/220px-Voidsucks.jpg">
+      <img src="https://meta.miraheze.org/cc.png"><img src="//static.wikitide.net/commonswiki/f/fe/Powered.svg">`;
+    expect(parsePictures(html)).toEqual([
+      { name: "Dragon's_Heart.png", width: 220, url: `https:${base}/thumb/9/9a/Dragon%27s_Heart.png/220px-Dragon%27s_Heart.png` },
+      { name: 'Small.png', width: 0, url: `https:${base}/a/ab/Small.png` },
+    ]);
   });
 });
