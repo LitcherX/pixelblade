@@ -1,0 +1,36 @@
+{{Statsbox
+|image=Atlantis.png
+|stats-1=Damage: 4309.5<br />Crit: 21.7%<br />Knockback: 2.0<br />Frost: 0.0%
+|copy-1=1
+
+|stats-2=Damage: 6942.4<br />Crit: 28.5%<br />Knockback: 2.0<br />Frost: 0.0%
+|copy-2=2
+|coinreq-2=500
+|xpreq-2=4000
+
+|stats-3=Damage: 9953.3<br />Crit: 36.3%<br />Knockback: 2.0<br />Frost: 15.0%
+Ability buff:
+Soak dmg increase x0.2 -> x0.25
+|copy-3=4
+|coinreq-3=500
+|xpreq-3=4000
+
+|stats-4=Damage: 13125.6<br />Crit: 44.5%<br />Knockback: 3.0<br />Frost: 20.0%
+Attack speed increase 0.8 -> 0.9
+|copy-4=7
+|coinreq-4=750
+|xpreq-4=4000
+
+|stats-5=Damage: 16407.3<br />Crit: 53.0%<br />Knockback: 3.0<br />Frost: 27.5%
+Ability buff:
+How often the wave re-bites an enemy inside it x1 -> x1.25
+|copy-5=12
+|coinreq-5=750
+|xpreq-5=4000
+
+|stats-6=Damage: 19773.0<br />Crit: 61.7%<br />Knockback: 3.0<br />Frost: 42.5%
+Attack speed increase 1.0
+|copy-6=15
+|coinreq-6=1250
+|xpreq-6=4000
+}}

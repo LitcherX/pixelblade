@@ -1,0 +1,1273 @@
+<div class="pb-wrapper">
+<div class="pb-hero">
+<div class="pb-row-center">
+
+=='''Overview''' ==
+'''Sunken Depths''' is the fifth world in Pixel Blade. Like the previous worlds, it has 3 chapters: the first two each end in a mini-boss fight that leads into the next chapter, and the final chapter holds the world boss. Sunken Depths has three difficulties: '''Normal''', '''Heroic''' and '''Nightmare''' (Nightmare was added in a patch after the world launched in version 2.1.0).
+
+The final boss of Sunken Depths is '''Morvik, the Ghost Lord'''. Clearing the world grants the [[Titles|Sunken Hero]] title, and clearing it on Nightmare grants [[Titles|Sunken God]].
+
+Clearing Sunken Depths with a '''Mythical Relic Charm''' equipped grants a dormant '''Relic Core''', the first step toward forging Mythical-rarity gear (''Volt'', ''Dragon Spear'', ''Ink Gauntlets'', ''Elk Armor'', and ''Valor Armor'') via the [[Relic|Relic System]] and Mythical Forge. Additionally, opening a '''Daily Chest''' while inside Sunken Depths draws from the Sunken Depths drop pool.
+
+Sunken Depths has '''9''' normal enemy types, '''2''' mini-bosses and '''1''' final boss. Its enemies drop three world materials used in Herald quests:
+*'''Shadow Sand''': Drowned Zombie, Undead Archer, Undead Rogue
+*'''Void Pearls''': Drowned Cyclops, Illusionist, Cluster Bomber Goblin
+*'''Sunken Crystals''': Juggernaut, Ghost, Necromancer
+
+<tabber>
+|-|Quests=
+
+Sunken Depths quests unlock '''sequentially''' (each unlocks after completing the previous). There are bounty quests (enemy kills), Herald collection quests, and a Nightmare line.
+
+{{#tag:tabber|Bounty Quests=
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Quest Name</th>
+<th>Objective</th>
+<th>Rewards</th>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty I</span></td>
+<td>Defeat:
+<ul>
+<li>30 Drowned Zombies</li>
+<li>30 Undead Archers</li>
+<li>25 Undead Rogues</li>
+<li>5 Drowned Cyclopes</li>
+<li>8 Juggernauts</li>
+<li>25 Ghosts</li>
+<li>5 Illusionists</li>
+<li>5 Cluster Bomber Goblins</li>
+<li>12 Necromancers</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Void Chest</li>
+<li>250 Coins</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty II</span></td>
+<td>Defeat:
+<ul>
+<li>60 Drowned Zombies</li>
+<li>60 Undead Archers</li>
+<li>45 Undead Rogues</li>
+<li>10 Drowned Cyclopes</li>
+<li>15 Juggernauts</li>
+<li>25 Ghosts</li>
+<li>10 Illusionists</li>
+<li>10 Cluster Bomber Goblins</li>
+<li>25 Necromancers</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Void Chest</li>
+<li>500 Coins</li>
+<li>50 Stardust</li>
+<li>1 Wish</li>
+<li>5 Weapon Rare</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty III</span></td>
+<td>Defeat:
+<ul>
+<li>90 Drowned Zombies</li>
+<li>90 Undead Archers</li>
+<li>70 Undead Rogues</li>
+<li>15 Drowned Cyclopes</li>
+<li>25 Juggernauts</li>
+<li>70 Ghosts</li>
+<li>15 Illusionists</li>
+<li>15 Cluster Bomber Goblins</li>
+<li>40 Necromancers</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>1,000 Coins</li>
+<li>3 Class Dice</li>
+<li>100 Stardust</li>
+<li>2 Wishes</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty IV</span></td>
+<td>Defeat:
+<ul>
+<li>135 Drowned Zombies</li>
+<li>135 Undead Archers</li>
+<li>105 Undead Rogues</li>
+<li>20 Drowned Cyclopes</li>
+<li>35 Juggernauts</li>
+<li>105 Ghosts</li>
+<li>20 Illusionists</li>
+<li>20 Cluster Bomber Goblins</li>
+<li>55 Necromancers</li>
+<li>3 Drowned Gladiators</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>1,000 Coins</li>
+<li>3 Class Dice</li>
+<li>100 Stardust</li>
+<li>2 Wishes</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty V</span></td>
+<td>''To be confirmed''</td>
+<td>
+<ul>
+<li>2000 Coin</li>
+<li>4 Dice</li>
+<li>250 Stardust</li>
+<li>2 Wish</li>
+<li>1 Legendary Charm</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty VI</span></td>
+<td>''To be confirmed''</td>
+<td>
+<ul>
+<li>2000 Coin</li>
+<li>4 Dice</li>
+<li>250 Stardust</li>
+<li>2 Wish</li>
+<li>1 Legendary Charm</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Sunken Depths Bounty VII</span></td>
+<td>''To be confirmed''</td>
+<td>
+<ul>
+<li>2000 Coin</li>
+<li>4 Dice</li>
+<li>250 Stardust</li>
+<li>2 Wish</li>
+<li>1 Legendary Charm</li>
+<li>1 Legendary Ultimate Charm</li>
+</ul>
+</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Herald Quests=
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Quest Name</th>
+<th>NPC</th>
+<th>Objective</th>
+<th>Rewards</th>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths I</span></td>
+<td>Joe (Blacksmith)</td>
+<td>Collect:
+<ul>
+<li>18 Shadow Sand</li>
+<li>18 Void Pearls</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>2 Void Chests</li>
+<li>500 Coins</li>
+<li>1 Class Dice</li>
+<li>1 Wish</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths II</span></td>
+<td>Joe (Blacksmith)</td>
+<td>Collect:
+<ul>
+<li>30 Shadow Sand</li>
+<li>25 Sunken Crystals</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>3 Void Chests</li>
+<li>500 Coins</li>
+<li>1 Class Dice</li>
+<li>1 Wish</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths III</span></td>
+<td>Joe (Blacksmith)</td>
+<td>Collect:
+<ul>
+<li>36 Void Pearls</li>
+<li>36 Sunken Crystals</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>1,000 Coins</li>
+<li>3 Class Dice</li>
+<li>1 Wish</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths IV</span></td>
+<td>Joe (Blacksmith)</td>
+<td>Collect:
+<ul>
+<li>45 Shadow Sand</li>
+<li>45 Void Pearls</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>1,000 Coins</li>
+<li>3 Class Dice</li>
+<li>2 Wishes</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths V</span></td>
+<td>Joe (Blacksmith)</td>
+<td>''To be confirmed''</td>
+<td>''To be confirmed''</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths VI</span></td>
+<td>Joe (Blacksmith)</td>
+<td>''To be confirmed''</td>
+<td>''To be confirmed''</td>
+</tr>
+<tr>
+<td><span style="color:#FFD700;">Herald: Sunken Depths VII</span></td>
+<td>Joe (Blacksmith)</td>
+<td>''To be confirmed''</td>
+<td>''To be confirmed''</td>
+</tr>
+</table>
+}}
+
+|-|Normal Enemies=
+
+{{#tag:tabber|Drowned Zombie=
+==&nbsp;Description ==
+'''Drowned Zombies''' are close-range melee enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Shadow Sand''' (needed for Herald quests)
+*Nightmare variant: '''Sunken Zombie'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Undead Archer=
+==&nbsp;Description ==
+'''Undead Archers''' are long-ranged bow enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Shadow Sand''' (needed for Herald quests)
+*Nightmare variant: '''Abyssal Archer'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Undead Rogue=
+==&nbsp;Description ==
+'''Undead Rogues''' are fast-moving close-range melee enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Shadow Sand''' (needed for Herald quests)
+*Nightmare variant: '''Abyssal Rogue'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Drowned Cyclops=
+==&nbsp;Description ==
+'''Drowned Cyclopes''' are heavy frontline melee enemies found in Sunken Depths that rely on slow, high-damage smash attacks, and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Void Pearls''' (needed for Herald quests)
+*Nightmare variant: '''Sunken Cyclops'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Juggernaut=
+==&nbsp;Description ==
+'''Juggernauts''' are durable, heavy-hitting tank enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Sunken Crystals''' (needed for Herald quests)
+*Nightmare variant: '''Sunken Juggernaut'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Ghost=
+==&nbsp;Description ==
+'''Ghosts''' are ethereal floating enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Sunken Crystals''' (needed for Herald quests)
+*Nightmare variant: '''Abyssal Ghost'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Illusionist=
+==&nbsp;Description ==
+'''Illusionists''' are ranged magic enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Void Pearls''' (needed for Herald quests)
+*Nightmare variant: '''Abyssal Illusionist'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+
+{{!}}-{{!}}Cluster Bomber Goblin=
+==&nbsp;Description ==
+'''Cluster Bomber Goblins''' are ranged explosive enemies found in Sunken Depths that lob bombs splitting into secondary blasts, and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Void Pearls''' (needed for Herald quests)
+*Nightmare variant: ''None recorded''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+}}
+
+{{!}}-{{!}}Necromancer=
+==&nbsp;Description ==
+'''Necromancers''' are ranged magic/summoner enemies found in Sunken Depths and are targets in [[#Quests|Sunken Depths Bounty I–IV]]. ''(Exact attack details and stats to be confirmed.)''
+*Material drop: '''Sunken Crystals''' (needed for Herald quests)
+*Nightmare variant: '''Abyssal Necromancer'''
+{{#tag:tabber|Normal=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Heroic=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+{{!}}-{{!}}Nightmare=
+==&nbsp;Statistics ==
+*Health: ''TBC''
+*Armor: ''TBC''
+*Speed: ''TBC''
+*Strength: ''TBC''
+*Difficulty: ''TBC''
+&nbsp;<span style="color: #87CEEB">'''Note: Enemies in Nightmare Mode have different names, looks, and Armor.'''</span>
+}}
+}}
+
+|-|Mini-Bosses=
+{{#tag:tabber|Drowned Gladiator=
+== Description ==
+The '''Drowned Gladiator''' is the first mini-boss of Sunken Depths, fought at the end of Chapter 1. It is also a target in [[#Quests|Sunken Depths Bounty IV]] (defeat 3). ''(Further details to be confirmed.)''
+=== Attacks ===
+*''To be confirmed''
+{{#tag:tabber|Normal=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Chest Drops: '''[[Sunken Chest]]''' (75.0%), '''[[Cyclops Chest]]''' (25.0%)
+{{!}}-{{!}}Heroic=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Chest Drops: '''[[Sunken Chest]]''' (75.0%), '''[[Cyclops Chest]]''' (25.0%)
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Chest Drops: '''[[Sunken Chest]]''' (75.0%), '''[[Cyclops Chest]]''' (25.0%)
+}}
+{{!}}-{{!}}The Ancient=
+== Description ==
+'''The Ancient''' is the second mini-boss of Sunken Depths, fought at the end of Chapter 2 before advancing into the final chapter. ''(Further details to be confirmed.)''
+=== Attacks ===
+*Utilizes heavy, sweeping area-of-effect (AoE) pressure attacks that punish poor spacing and recovery-frame greed. ''(Specific attack names and damage values to be confirmed.)''
+{{#tag:tabber|Normal=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Chest Drops: '''[[Sunken Chest]]''' (75.0%), '''[[Cyclops Chest]]''' (25.0%)
+{{!}}-{{!}}Heroic=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Chest Drops: '''[[Sunken Chest]]''' (75.0%), '''[[Cyclops Chest]]''' (25.0%)
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Chest Drops: '''[[Sunken Chest]]''' (75.0%), '''[[Cyclops Chest]]''' (25.0%)
+}}
+}}
+
+|-|Boss=
+==&nbsp;Overview ==
+'''Morvik, the Ghost Lord''' is the final boss of Sunken Depths, fought at the end of Chapter 3. Defeating him clears the world and grants the [[Titles|Sunken Hero]] title (or [[Titles|Sunken God]] on Nightmare difficulty).
+
+The encounter begins with an intro cutscene and is structured into '''two phases''':
+*'''Phase 1:''' Morvik fights using spectral/dark-elemental melee sweeps, heavy projectiles, and area-denial attacks across the arena.
+*'''Phase 2:''' Triggered roughly halfway through the fight via a mid-fight cutscene, Morvik becomes faster and more aggressive, firing denser projectile and hazard patterns.
+
+==&nbsp;Attacks ==
+*Spectral projectiles, sweeping dark melee strikes, and arena-denial wave/hazard attacks across Phase 1 and Phase 2. ''(Exact move names and damage values to be confirmed.)''
+
+{{#tag:tabber|Normal=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Rewards: '''[[Cyclops Chest]]''' (70.0%), '''[[Void Chest]]''' (30.0%)
+{{!}}-{{!}}Heroic=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Rewards: '''[[Cyclops Chest]]''' (70.0%), '''[[Void Chest]]''' (30.0%)
+{{!}}-{{!}}Nightmare=
+== Statistics ==
+*Health: ''TBC''
+*Strength: ''TBC''
+*Rewards: '''[[Void Chest]]''' (76.9%), '''[[Sunken Electric Chest]]''' (23.1%)
+*Title: [[Titles|Sunken God]]
+}}
+
+</tabber>
+</div>
+
+== Item Drops ==
+*'''Relic / Mythical Note:''' Mythical gear ([[Volt]], [[Dragon Spear]], [[Ink Gauntlets]], [[Elk Armor]], [[Valor Armor]]) does '''not''' drop directly from chests here. Clear the world with a '''Mythical Relic Charm''' equipped to earn a '''Relic Core''', then forge the item via the [[Relic|Relic System]].
+
+<tabber>
+|-|Common=
+
+{{#tag:tabber|Normal=
+== COMMON / NORMAL ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Flesh Scythe]]'''</td>
+<td>33.4%</td>
+</tr>
+<tr>
+<td>'''[[Longsword]]'''</td>
+<td>33.3%</td>
+</tr>
+<tr>
+<td>'''[[Vertebral Sword]]'''</td>
+<td>33.3%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Heroic=
+== COMMON / HEROIC ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Flesh Scythe]]'''</td>
+<td>33.4%</td>
+</tr>
+<tr>
+<td>'''[[Longsword]]'''</td>
+<td>33.3%</td>
+</tr>
+<tr>
+<td>'''[[Vertebral Sword]]'''</td>
+<td>33.3%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Nightmare=
+== COMMON / NIGHTMARE ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Flesh Scythe]]'''</td>
+<td>33.4%</td>
+</tr>
+<tr>
+<td>'''[[Longsword]]'''</td>
+<td>33.3%</td>
+</tr>
+<tr>
+<td>'''[[Vertebral Sword]]'''</td>
+<td>33.3%</td>
+</tr>
+</table>
+}}
+
+|-|Rare=
+
+{{#tag:tabber|Normal=
+== RARE / NORMAL ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Katars]]'''</td>
+<td>22.8%</td>
+</tr>
+<tr>
+<td>'''[[Seashell Armor]]'''</td>
+<td>22.7%</td>
+</tr>
+<tr>
+<td>'''[[Water Staff]]'''</td>
+<td>22.7%</td>
+</tr>
+<tr>
+<td>'''[[Cursed Guillotine]]'''</td>
+<td>15.9%</td>
+</tr>
+<tr>
+<td>'''[[Scarlets_Rose|Scarlet's Rose]]'''</td>
+<td>15.9%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Heroic=
+== RARE / HEROIC ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Seashell Armor]]'''</td>
+<td>30.6%</td>
+</tr>
+<tr>
+<td>'''[[Katars]]'''</td>
+<td>20.4%</td>
+</tr>
+<tr>
+<td>'''[[Water Staff]]'''</td>
+<td>20.4%</td>
+</tr>
+<tr>
+<td>'''[[Cursed Guillotine]]'''</td>
+<td>14.3%</td>
+</tr>
+<tr>
+<td>'''[[Scarlets_Rose|Scarlet's Rose]]'''</td>
+<td>14.3%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Nightmare=
+== RARE / NIGHTMARE ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Seashell Armor]]'''</td>
+<td>30.6%</td>
+</tr>
+<tr>
+<td>'''[[Katars]]'''</td>
+<td>20.4%</td>
+</tr>
+<tr>
+<td>'''[[Water Staff]]'''</td>
+<td>20.4%</td>
+</tr>
+<tr>
+<td>'''[[Cursed Guillotine]]'''</td>
+<td>14.3%</td>
+</tr>
+<tr>
+<td>'''[[Scarlets_Rose|Scarlet's Rose]]'''</td>
+<td>14.3%</td>
+</tr>
+</table>
+}}
+
+|-|Epic=
+
+{{#tag:tabber|Normal=
+== EPIC / NORMAL ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Chained Daggers]]'''</td>
+<td>18.5%</td>
+</tr>
+<tr>
+<td>'''[[Poseidon Armor]]'''</td>
+<td>18.5%</td>
+</tr>
+<tr>
+<td>'''[[Mace]]'''</td>
+<td>18.5%</td>
+</tr>
+<tr>
+<td>'''[[Spirit Katana]]'''</td>
+<td>18.5%</td>
+</tr>
+<tr>
+<td>'''[[Echo_Of_The_Slain|Echo of the Slain]]'''</td>
+<td>13.0%</td>
+</tr>
+<tr>
+<td>'''[[Phantom Scythe]]'''</td>
+<td>13.0%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Heroic=
+== EPIC / HEROIC ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Poseidon Armor]]'''</td>
+<td>25.4%</td>
+</tr>
+<tr>
+<td>'''[[Chained Daggers]]'''</td>
+<td>17.0%</td>
+</tr>
+<tr>
+<td>'''[[Mace]]'''</td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>'''[[Spirit Katana]]'''</td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>'''[[Echo_Of_The_Slain|Echo of the Slain]]'''</td>
+<td>11.9%</td>
+</tr>
+<tr>
+<td>'''[[Phantom Scythe]]'''</td>
+<td>11.9%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Nightmare=
+== EPIC / NIGHTMARE ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Poseidon Armor]]'''</td>
+<td>25.4%</td>
+</tr>
+<tr>
+<td>'''[[Chained Daggers]]'''</td>
+<td>17.0%</td>
+</tr>
+<tr>
+<td>'''[[Mace]]'''</td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>'''[[Spirit Katana]]'''</td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>'''[[Echo_Of_The_Slain|Echo of the Slain]]'''</td>
+<td>11.9%</td>
+</tr>
+<tr>
+<td>'''[[Phantom Scythe]]'''</td>
+<td>11.9%</td>
+</tr>
+</table>
+}}
+
+|-|Legendary=
+
+{{#tag:tabber|Normal=
+== LEGENDARY / NORMAL ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Black Ice]]'''</td>
+<td>27.8%</td>
+</tr>
+<tr>
+<td>'''[[Elden Blade]]'''</td>
+<td>27.8%</td>
+</tr>
+<tr>
+<td>'''[[Mushroom Armor|Shroom Armor]]'''</td>
+<td>27.8%</td>
+</tr>
+<tr>
+<td>'''[[Atlantis]]'''</td>
+<td>8.3%</td>
+</tr>
+<tr>
+<td>'''[[DemonFang|Demonfang Trident]]'''</td>
+<td>8.3%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Heroic=
+== LEGENDARY / HEROIC ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Black Ice]]'''</td>
+<td>23.3%</td>
+</tr>
+<tr>
+<td>'''[[Elden Blade]]'''</td>
+<td>23.2%</td>
+</tr>
+<tr>
+<td>'''[[Mushroom Armor|Shroom Armor]]'''</td>
+<td>23.3%</td>
+</tr>
+<tr>
+<td>'''[[Atlantis]]'''</td>
+<td>11.6%</td>
+</tr>
+<tr>
+<td>'''[[DemonFang|Demonfang Trident]]'''</td>
+<td>11.6%</td>
+</tr>
+<tr>
+<td>'''[[Rifter]]'''</td>
+<td>7.0%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Nightmare=
+== LEGENDARY / NIGHTMARE ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>'''[[Black Ice]]'''</td>
+<td>19.1%</td>
+</tr>
+<tr>
+<td>'''[[Elden Blade]]'''</td>
+<td>19.1%</td>
+</tr>
+<tr>
+<td>'''[[Mushroom Armor|Shroom Armor]]'''</td>
+<td>19.0%</td>
+</tr>
+<tr>
+<td>'''[[Atlantis]]'''</td>
+<td>13.3%</td>
+</tr>
+<tr>
+<td>'''[[DemonFang|Demonfang Trident]]'''</td>
+<td>13.3%</td>
+</tr>
+<tr>
+<td>'''[[Rifter]]'''</td>
+<td>9.5%</td>
+</tr>
+<tr>
+<td>'''[[Void Daggers]]'''</td>
+<td>6.7%</td>
+</tr>
+</table>
+}}
+
+|-|Boss Chests=
+
+{{#tag:tabber|Normal=
+== BOSS CHESTS / NORMAL ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Source</th>
+<th>Chest</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>Boss (Mini-Boss)</td>
+<td>'''[[Sunken Chest]]'''</td>
+<td>75.0%</td>
+</tr>
+<tr>
+<td>Boss (Mini-Boss)</td>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>25.0%</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>70.0%</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>'''[[Void Chest]]'''</td>
+<td>30.0%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Heroic=
+== BOSS CHESTS / HEROIC ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Source</th>
+<th>Chest</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>Boss (Mini-Boss)</td>
+<td>'''[[Sunken Chest]]'''</td>
+<td>75.0%</td>
+</tr>
+<tr>
+<td>Boss (Mini-Boss)</td>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>25.0%</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>70.0%</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>'''[[Void Chest]]'''</td>
+<td>30.0%</td>
+</tr>
+</table>
+
+{{!}}-{{!}}Nightmare=
+== BOSS CHESTS / NIGHTMARE ==
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Source</th>
+<th>Chest</th>
+<th>Drop Chance</th>
+</tr>
+<tr>
+<td>Boss (Mini-Boss)</td>
+<td>'''[[Sunken Chest]]'''</td>
+<td>75.0%</td>
+</tr>
+<tr>
+<td>Boss (Mini-Boss)</td>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>25.0%</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>'''[[Void Chest]]'''</td>
+<td>76.9%</td>
+</tr>
+<tr>
+<td>Final Boss</td>
+<td>'''[[Sunken Electric Chest]]'''</td>
+<td>23.1%</td>
+</tr>
+</table>
+}}
+</tabber>
+
+== Raid Drops ==
+<tabber>
+|-|Wave 0-5=
+== WAVE 0-5 ==
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>35%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Common Item'''</td>
+<td>25%</td>
+<td>4</td>
+</tr>
+
+<tr>
+<td>'''Rare Item'''</td>
+<td>25%</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>10%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Epic Item'''</td>
+<td>5%</td>
+<td>1</td>
+</tr>
+</table>
+
+|-|Wave 5-10=
+== WAVE 5-10 ==
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>44%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''[[Sunken Chest]]'''</td>
+<td>25%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>15%</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>'''Class Dice'''</td>
+<td>6%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Super Ring'''</td>
+<td>5%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>4%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''[[Void Chest]]'''</td>
+<td>1%</td>
+<td>1</td>
+</tr>
+</table>
+
+|-|Wave 15-20=
+== WAVE 15-20 ==
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>39%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>25%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>15%</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>'''Class Dice'''</td>
+<td>8%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Super Ring'''</td>
+<td>8%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''[[Void Chest]]'''</td>
+<td>5%</td>
+<td>1</td>
+</tr>
+</table>
+
+|-|Wave 25+=
+== WAVE 25+ ==
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Item Name</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''[[Rings]]'''</td>
+<td>34%</td>
+<td>2</td>
+</tr>
+
+<tr>
+<td>'''[[Cyclops Chest]]'''</td>
+<td>20%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Page'''</td>
+<td>15%</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>'''Super Ring'''</td>
+<td>13%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''[[Void Chest]]'''</td>
+<td>10%</td>
+<td>1</td>
+</tr>
+
+<tr>
+<td>'''Class Dice'''</td>
+<td>8%</td>
+<td>1</td>
+</tr>
+</table>
+
+|-|Molten Obsidian=
+== MOLTEN OBSIDIAN ==
+
+<table class="wikitable" style="width:100%;text-align:left;">
+<tr>
+<th>Source</th>
+<th>Drop Chance</th>
+<th>Amount</th>
+</tr>
+
+<tr>
+<td>'''Every Wave'''</td>
+<td>100%</td>
+<td>1–2</td>
+</tr>
+
+<tr>
+<td>'''Every 5 Waves'''</td>
+<td>100%</td>
+<td>4</td>
+</tr>
+
+<tr>
+<td>'''Boss'''</td>
+<td>100%</td>
+<td>15–25</td>
+</tr>
+
+<tr>
+<td>'''Volcanic Kill'''</td>
+<td>25%</td>
+<td>1</td>
+</tr>
+</table>
+</tabber>
+</div>
+</div>
+
+{{Navigation}}
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Worlds]]

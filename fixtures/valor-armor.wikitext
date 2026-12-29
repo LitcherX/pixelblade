@@ -1,0 +1,126 @@
+{{Statsbox
+|title=Valor Armor
+|image=ValorArmor.png
+|stats-1=HP: 2880 <br />Speed: 23 <br />Energy: 195 <br />Energy REC: 6
+|stats-2=HP: 3240 <br />Speed: 23 <br />Energy: 195 <br />Energy REC: 6
+|stats-3=HP: 3672 <br />Speed: 23 <br />Energy: 215 <br />Energy REC: 6
+|stats-4=HP: 4176 <br />Speed: 23 <br />Energy: 215 <br />Energy REC: 6
+|stats-5=HP: 4824 <br />Speed: 23 <br />Energy: 234 <br />Energy REC: 6
+|copy-1=1
+|ability-1=Ferocity
+|copy-2=2
+|obsidianreq-2=30
+|coinreq-2=1250
+|xpreq-2=6000
+|copy-3=1
+|obsidianreq-3=48
+|coinreq-3=1750
+|xpreq-3=6000
+|ability-3=Golden Champion
+|copy-4=1
+|obsidianreq-4=72
+|coinreq-4=2500
+|xpreq-4=6000
+|copy-5=1
+|obsidianreq-5=102
+|coinreq-5=3750
+|xpreq-5=6000
+}}
+
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">{{#ifexist:File:ValorArmor.png|[[File:ValorArmor.png|150x150px|frameless]]|[[File:ValorArmor.png|150x150px|frameless]]}}</span>
+<div class="pb-grow">
+<div class="pb-title">Valor Armor</div>
+<div class="pb-row-center">
+<span class="pb-pill">⭐ Rarity: {{Mythical}}</span><span class="pb-pill pb-pill--alt">🛡️ Armor</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+<b>Valor Armor</b> is 1 of the 2 first '''Mythical Armors''' in Pixel Blade.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Set Bonus & Passives</div>
+
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:Ferocity.png|130px|frameless|link=]]</span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Ferocity (Set Bonus)</div>
+<div class="pb-description-box">
+If you roll this increases:<br /><br />
+Ferocity<br />
+If you roll or parry increased attack speed 4% movement speed 6%
+</div>
+</div>
+</div>
+
+<div style="margin-top:16px;">
+<span class="pb-avatar" style="display:inline-block;margin-bottom:8px;">[[File:GoldenChampion.png|130px|frameless|link=]]</span>
+<div class="pb-pill pb-pill--large">Golden Champion (Passive)</div>
+<div class="pb-description-box">
+If you reach 5 stacks of ferocity you do a golden slash which does 3x your weapons damage resetting your stacks
+</div>
+</div>
+
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Armor Stats & Scaling</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>HP Scaling</b><br />Scales from '''3280''' HP at Lv.1 up to <b>5160</b> HP at Lv.5</div>
+<div class="pb-stats-tile"><b>Speed</b><br />Fixed movement speed of '''23''' across all levels</div>
+<div class="pb-stats-tile"><b>Energy</b><br />Energy increases from <b>120</b> to <b>144</b> at higher levels</div>
+<div class="pb-stats-tile"><b>Energy Recovery</b><br />Energy REC rises from <b>6</b> up to '''6''' at max level</div>
+<div class="pb-stats-tile"><b>Set Synergy</b><br />Best paired with high attack speed weapons</div>
+<div class="pb-stats-tile"><b>Playstyle</b><br />Ideal for spirit/soul collectors and energy-based builds</div>
+</div>
+</div>
+
+<div class="pb-panel pb-panel--gallery">
+<div class="pb-panel__title">Media</div>
+<div class="pb-row-start-gap">
+</div>
+</div>
+
+</div>
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Armors]]

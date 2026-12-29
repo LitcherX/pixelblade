@@ -1,0 +1,20 @@
+---
+import { saleState } from '../lib/sale.ts';
+import type { Row } from '../lib/rows.ts';
+import Icon from './Icon.astro';
+import Stars from './Stars.astro';
+interface Props { row: Row; current?: boolean; edge?: boolean }
+const { row, current = false, edge = true } = Astro.props;
+const sale = row.sale && saleState(row.sale.window, new Date());
+---
+<a class:list={['row', { edge }]} href={row.path} aria-current={current ? 'page' : undefined} style={`--c:${row.color}`}>
+  <span class="box">{row.image ? <img src={row.image} alt="" loading="lazy" /> : <Icon name={row.icon} size={24} />}</span>
+  <span class="what">
+    <b style={row.nameColor && `color:${row.nameColor}`}>{row.name}</b>
+    <span class="sub">{row.tag && <em>{row.tag}</em>} <span class:list={[{ type: row.tag }]}>{row.sub}</span></span>
+    {row.tiers && <Stars count={row.tiers} />}
+  </span>
+  {sale
+    ? <span class="right sale" data-from={row.sale!.window?.from} data-to={row.sale!.window?.to} style={`--c:var(--${sale.onSale ? 'good' : 'bad'})`}>{sale.label}</span>
+    : row.right && <span class="right">{row.right}</span>}
+</a>

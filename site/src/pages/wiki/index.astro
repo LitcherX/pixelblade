@@ -1,0 +1,6 @@
+---
+import ArticlePage from '../../components/ArticlePage.astro';
+import { articles } from '../../lib/data.ts';
+const [slug, article] = [...articles].find(([, a]) => /^PIXEL BLADE Wiki$/i.test(a.title)) ?? [...articles][0]!;
+---
+<ArticlePage slug={slug} article={article} index />

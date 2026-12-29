@@ -1,0 +1,168 @@
+<div style="display:flex;align-items:flex-start;gap:18px;"><div class="pb-wrapper" style="flex:1 1 auto;">
+
+==Overview==
+<div class="pb-section--details pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Rings Overview</div>
+
+Rings are earned through '''Raids''', '''Daily Quests''', '''Achievements''', and '''Codes'''. Rings are powerful items that enhances your character beyond their normal limits, each offering unique and varied buffs.
+
+</div>
+
+<div style="display:flex;align-items:flex-start;gap:18px;"><div class="pb-wrapper" style="flex:1 1 auto;">
+
+==Rings==
+<div class="pb-section--details pb-card--large"><div class="pb-pill pb-pill--heading pb-pill--alt">Rings</div>
+
+In the Forgery, you can view, equip, and refine your rings.
+
+Refining uses Stardust, which you get by melting other rings, fishing or selling items.
+
+Refining improves the ring’s quality and can unlock features like banner upgrades.
+</div>
+
+==Drop Rate==
+<div class="pb-section--dark pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Raid Drop Rates</div>
+<ul class="pb-panel__list">
+<li>'''Ring Drop Rate''': 10% every wave past wave 10.</li>
+<li>'''Super Ring Drop Rate''': 7.5% every wave past wave 30 and 15% past wave 50.</li>
+<li>'''Super Rings''': 33% Legendary (Legendary rate reduced), guaranteed Epic.</li>
+<li>'''Normal Rings''': 40% Common, 38% Rare, 15% Epic, 7% Legendary.</li>
+</ul>
+</div>
+
+==All Rings==
+<div class="pb-section--alt pb-card--large">
+
+<div class="pixel-blade-nav-header">Rings</div>
+<div class="pixel-blade-nav-grid">
+<div class="nav-box nav-weapons">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 160231-removebg-preview.png|thumb|100x100px|center|link=Dragon Ring]]
+<div class="nav-box-title">[[Dragon Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-armor">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155359-removebg-preview.png|thumb|100x100px|link=Timeless Ring]]
+<div class="nav-box-title">[[Timeless Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-codes">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155404-removebg-preview.png|thumb|100x100px|link=Forest Ring]]
+<div class="nav-box-title">[[Forest Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-rewards">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155347-removebg-preview.png|thumb|100x100px|link=Rage Ring]]
+<div class="nav-box-title">[[Rage Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-abilities">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155416-removebg-preview.png|thumb|100x100px|link=Power Ring]]
+<div class="nav-box-title">[[Power Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-chest">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155411-removebg-preview.png|thumb|100x100px|link=Vampire Ring]]
+<div class="nav-box-title">[[Vampire Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-banner">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155437-removebg-preview.png|thumb|100x100px|link=Shadow Ring]]
+<div class="nav-box-title">[[Shadow Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-maps">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155422-removebg-preview.png|thumb|100x100px|link=Serpent Ring]]
+<div class="nav-box-title">[[Serpent Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-lore">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155353-removebg-preview.png|thumb|102x102px|link=Health Ring]]
+<div class="nav-box-title">[[Health Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-tierlist">
+<div class="nav-box-inner">
+[[File:Screenshot 2025-08-05 155431-removebg-preview.png|thumb|100x100px|link=Polar Ring]]
+<div class="nav-box-title">[[Polar Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-element">
+<div class="nav-box-inner">
+[[File:ElementRing.png|thumb|100x100px|link=Element Ring]]
+<div class="nav-box-title">[[Element Ring]]</div>
+</div>
+</div>
+<div class="nav-box nav-ghost">
+<div class="nav-box-inner">
+[[File:GhostRing.png|thumb|100x100px|link=Ghost Ring]]
+<div class="nav-box-title">[[Ghost Ring]]</div>
+</div>
+</div>
+</div>
+</div>
+
+==Quality Types==
+<div class="pb-section--details pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Ring Quality</div>
+<p>
+Quality is randomly given when a ring is revealed, with a minimum based on its rarity. You can increase it by Refining, up to '''8,''' with the max possible quality being '''118.'''
+</p>
+<div style="text-align:center;">
+<span class="rarity-glow rarity-dull">'''Dull'''</span> (1-29) 
+<span class="rarity-glow rarity-runed">'''Runed'''</span> (30-59)
+<span class="rarity-glow rarity-enchanted">'''Enchanted'''</span> (60-69) <span class="rarity-glow rarity-blessed">'''Blessed'''</span> (70-79) <span class="rarity-glow rarity-shiny">'''Shiny'''</span> (80-89) 
+<span class="rarity-glow rarity-pristine">'''Pristine'''</span> (90-99) 
+<span class="rarity-glow rarity-volcanic">'''Volcanic'''</span> (100-109) 
+<span class="rarity-glow rarity-heirloom">'''Heirloom'''</span> (110-118)
+</div>
+</div>
+
+==Stardust Amount==
+<div class="pb-section--details pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Stardust needed</div>
+
+Note: The total amount of upgrades is 8. Each ring has level 1 at its base stat. 8-1 = 7. Total = 7 x (stardust per upgrade).
+*{{Common}} rings cost 75 stardust per upgrade. 7 x 75 = '''525''' stardust needed for max upgrade.
+*{{Rare}} rings cost 150 stardust per upgrade. 7 x 150 = '''1.05k''' stardust needed for max upgrade.
+*{{Epic}} rings cost 300 stardust per upgrade. 7 x 300 = '''2.1k''' stardust needed for max upgrade.
+*{{Legendary}} rings cost 600 stardust per upgrade. 7 x 600 = '''4.2k''' stardust needed for max upgrade.
+</div>
+
+==Tiers==
+<div class="pb-section--dark pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Rarity Tiers</div>
+<ul class="pb-panel__list">
+<li>{{Common}}: Only offers 1 stat boost.</li>
+<li>{{Rare}}: Offers 1 stat boost and T1 banner (when upgraded).</li>
+<li>{{Epic}}: Offers a stat boost and T1 banner + another stat boost (when upgraded).</li>
+<li>{{Legendary}}: Offers a stat boost and T1 banner, another stat boost, and T2 banner (when upgraded).</li>
+</ul>
+</div>
+
+==Specific Stats==
+<div class="pb-section--alt pb-card--large">
+<div class="pb-pill pb-pill--heading pb-pill--alt">Ring Stat Chart</div>
+<div style="text-align:center;">
+[[File:Rings_stats.png|frameless|640x640px]]
+<p style="font-size:12px;opacity:.85;">Credits to kennot for making this chart.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+__NOTOC__
+__NOEDITSECTION__
+[[ru:]]
+[[Category:Rings]]

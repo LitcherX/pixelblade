@@ -1,0 +1,118 @@
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:40px;" |#
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:75px;" |Icon
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Pole
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:65px;" |Power
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:65px;" |Range
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:65px;" |Luck
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Lure
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Cost
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Classic_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[Classic Pole|<span style="color:#ffffff;">Classic Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |1
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |25
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |0%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |'''FREE''' (Starter)
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |2
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Dynamic_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[Dynamic Pole|<span style="color:#ffffff;">Dynamic Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |1
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |35
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |20%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |'''400''' Gold
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |3
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Iron_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[Iron Pole|<span style="color:#5dade2;">Iron Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |2
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |50
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |35%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |'''2,000''' Gold
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |4
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Long_name_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[??? mih' pulk saw' pul ti' pulk ???|<span style="color:#f472b6;">??? (Secret)</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |4
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |50
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |55%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Page.png|20x20px|middle]] Page
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |'''FREE''' (Secret Quest)
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |5
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Python_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[Python Pole|<span style="color:#38bdf8;">Python Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |3
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |60
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |45%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |'''3,000''' Gold + '''20''' Mini Sandworm
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |6
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Frozen_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[Frozen Pole|<span style="color:#67e8f9;">Frozen Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |3
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |60
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |60%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |'''6,500''' Gold + '''100''' Arctic Berries
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |7
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Lunar_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[Lunar Pole|<span style="color:#c084fc;">Lunar Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |4
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |65
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |70%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Charm.png|20x20px|middle]] Charm
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |'''10,000''' Gold + '''2,000''' Stardust
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |8
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Dark_flesh_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[Dark Flesh Pole|<span style="color:#c084fc;">Dark Flesh Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |4
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |75
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |75%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |'''17,000''' Gold + '''100''' Flesh Grub
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |9
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Gold_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[Gold Pole|<span style="color:#fbbf24;">Gold Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |5
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |75
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |90%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Golden Tooth.png|20x20px|middle]] Tooth
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |'''40,000''' Gold
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |11
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Poltergeist_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[Poltergeist|<span style="color:#fbbf24;">Poltergeist</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |5
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |75
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |105%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Page.png|20x20px|middle]] Page
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |'''50,000''' Gold + '''3''' Teeth + '''5k''' Stardust
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |12
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Dragon_pole.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[Dragon Pole|<span style="color:#fbbf24;">Dragon Pole</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |5
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |75
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |105%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Dark_Key.png|20x20px|middle]] Dark Key
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |'''50,000''' Gold + '''3''' Teeth + '''5k''' Stardust
+|-
+| style="padding:12px 14px; text-align:center; font-weight:800; color:rgba(255,255,255,.7); background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |10
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:White Raven.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[White Raven|<span style="color:#fbbf24;">White Raven</span>]]
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |5
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |75
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |125%
+| style="padding:12px 14px; text-align:center; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">None</span>
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |'''50,000''' Gold + '''3''' Teeth + '''5k''' Stardust
+|}

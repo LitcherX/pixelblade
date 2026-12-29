@@ -1,0 +1,25 @@
+{{Statsbox
+|title=Mushroom Armor
+|image=MushroomArmor.png
+|stats-1=Health: 3520<br>Speed: 18<br>Max Energy: 125<br>Energy Recovery: 5
+|stats-2=Health: 3960<br>Speed: 18<br>Max Energy: 125<br>Energy Recovery: 5
+|stats-3=Health: 4488<br>Speed: 18<br>Max Energy: 125<br>Energy Recovery: 5
+|stats-4=Health: 5104<br>Speed: 18<br>Max Energy: 125<br>Energy Recovery: 5
+|stats-5=Health: 5896<br>Speed: 18<br>Max Energy: 125<br>Energy Recovery: 5
+|stats-6=Health: 6776<br>Speed: 18<br>Max Energy: 125<br>Energy Recovery: 5
+|copy-2=2
+|coinreq-2=500
+|xpreq-2=4000
+|copy-3=4
+|coinreq-3=500
+|xpreq-3=4000
+|copy-4=7
+|coinreq-4=750
+|xpreq-4=4000
+|copy-5=12
+|coinreq-5=750
+|xpreq-5=4000
+|copy-6=15
+|coinreq-6=1250
+|xpreq-6=4000
+}}

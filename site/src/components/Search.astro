@@ -1,0 +1,75 @@
+---
+import { ICONS } from '../lib/look.ts';
+---
+<div class="search" data-icons={JSON.stringify(ICONS)}>
+  <label class="sr" for="q">Search</label>
+  <input id="q" type="search" placeholder="Search anything" autocomplete="off" />
+  <section class="results" aria-label="Search results" hidden></section>
+</div>
+<script>
+  interface Sub { title: string; url: string; anchor?: { id: string } }
+  interface Found { url: string; meta: Record<string, string>; sub_results: Sub[] }
+  interface Pagefind { init(): Promise<void>; debouncedSearch(q: string, o: object, ms: number): Promise<{ results: { data(): Promise<Found> }[] } | null> }
+
+  /** Headings that are results of their own, by the start of their id. */
+  const PARTS: Record<string, [string, string]> = { boss: ['Boss', 'crown'], ench: ['Enchantment', 'book'], ring: ['Ring', 'ring'], class: ['Class', 'armor'] };
+  const kindOf = (s: Sub) => s.anchor?.id.split('-')[0] ?? '';
+
+  const root = document.querySelector<HTMLElement>('.search')!;
+  const input = root.querySelector('input')!;
+  const panel = root.querySelector<HTMLElement>('.results')!;
+  const icons = JSON.parse(root.dataset.icons!) as Record<string, string>;
+  let engine: Promise<Pagefind> | undefined;
+  const load = () => (engine ??= import(/* @vite-ignore */ `${location.origin}/pagefind/pagefind.js`).then(async (p: Pagefind) => { await p.init(); return p; }));
+
+  function row(url: string, name: string, sub: string, { color = '#b8c0cc', icon = 'page', image }: Record<string, string>) {
+    const a = document.createElement('a');
+    a.className = 'row edge';
+    a.href = url.replace(/\.html(?=#|$)/, '');
+    a.style.setProperty('--c', color);
+    const box = document.createElement('span');
+    box.className = 'box';
+    if (image) box.append(Object.assign(new Image(), { src: image, alt: '' }));
+    else {
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      for (const [k, v] of Object.entries({ class: 'icon', width: '24', height: '24', viewBox: '0 0 24 24', 'aria-hidden': 'true' })) svg.setAttribute(k, v);
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      path.setAttribute('d', icons[icon] ?? icons.page!);
+      svg.append(path);
+      box.append(svg);
+    }
+    const what = document.createElement('span');
+    what.className = 'what';
+    what.append(Object.assign(document.createElement('b'), { textContent: name }), Object.assign(document.createElement('span'), { className: 'sub', textContent: sub }));
+    a.append(box, what);
+    return a;
+  }
+
+  async function search() {
+    const q = input.value.trim();
+    if (!q) { panel.hidden = true; return; }
+    try {
+      const found = await (await load()).debouncedSearch(q, {}, 120);
+      if (!found || q !== input.value.trim()) return;
+      const pages = await Promise.all(found.results.slice(0, 8).map((r) => r.data()));
+      const words = q.toLowerCase().split(/\s+/);
+      const hits = (text: string) => words.every((w) => text.toLowerCase().includes(w));
+      const rows = pages.flatMap(({ url, meta, sub_results }) => {
+        const parts = sub_results.filter((s) => PARTS[kindOf(s)] && hits(s.title))
+          .map((s) => ({ exact: true, el: row(s.url, s.title, `${PARTS[kindOf(s)]![0]}, ${meta.title}`, { ...meta, icon: PARTS[kindOf(s)]![1], image: '' }) }));
+        return [...parts, { exact: hits(meta.title!), el: row(url, meta.title!, meta.kind ?? 'Wiki page', meta) }];
+      });
+      rows.sort((a, b) => Number(b.exact) - Number(a.exact));
+      panel.replaceChildren(...rows.map((r) => r.el));
+      if (!rows.length) panel.textContent = 'Nothing found';
+    } catch {
+      engine = undefined;
+      panel.textContent = 'Search is not available right now';
+    }
+    panel.hidden = false;
+  }
+  input.addEventListener('focus', () => { load().catch(() => (engine = undefined)); if (input.value) void search(); }, { passive: true });
+  input.addEventListener('input', () => void search());
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') panel.hidden = true; });
+  document.addEventListener('click', (e) => { if (!root.contains(e.target as Node) || (e.target as Element).closest('.results a')) panel.hidden = true; });
+</script>

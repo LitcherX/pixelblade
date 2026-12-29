@@ -1,0 +1,57 @@
+---
+import { articles, items, slugOf, worlds, type LocalWorld } from '../lib/data.ts';
+import { DIFFICULTY, worldColor } from '../lib/look.ts';
+import { itemRow, worldRow } from '../lib/rows.ts';
+import { firstParagraph } from '../lib/text.ts';
+import Icon from './Icon.astro';
+import Row from './Row.astro';
+import Shell from './Shell.astro';
+
+interface Props { world: LocalWorld; index?: boolean }
+const { world, index = false } = Astro.props;
+const color = worldColor(world.name);
+const slug = slugOf(world.path);
+const about = firstParagraph(articles.get(slug)?.html ?? '');
+const levels = [['Normal', 'Base health and damage'], ['Heroic', 'Enemies hit harder, more health'], ['Nightmare', 'Toughest, with armoured enemies']] as const;
+const found = items.filter((i) => i.obtain?.includes(world.name));
+const id = (name: string) => `boss-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+---
+<Shell
+  section="worlds" title={index ? 'Worlds and bosses' : world.name} titleColor={index ? undefined : color} sub={index ? undefined : `World ${world.number}`}
+  list={worlds.map(worldRow)} current={world.path} phone={index ? 'list' : 'main'} back={index ? undefined : { href: '/worlds', label: 'Worlds' }}
+  search={index ? undefined : { kind: `World ${world.number}`, color, icon: 'world', image: world.image }}
+>
+  <div class="stack" style={`--c:${color}`}>
+    <div class="hero">
+      <span class="box huge">{world.image ? <img src={world.image} alt="" /> : <Icon name="world" size={60} />}</span>
+      <h1 class="desktop" style={`color:${color}`}>{world.name}</h1>
+    </div>
+    <div class="two">
+      <section class="panel" aria-label="Difficulty levels">
+        <h2><Icon name="bars" color="var(--accent)" />Difficulty levels</h2>
+        {levels.map(([name, text]) => <div class="level"><span><span class="tag" style={`--c:${DIFFICULTY[name]}`}>{name}</span></span><span class="muted">{text}</span></div>)}
+      </section>
+      <section class="panel" aria-label="Bosses, in order">
+        <h2><Icon name="crown" color="#f08a9b" />Bosses, in order</h2>
+        {world.bosses.map((b) => (
+          <div class="boss">
+            <span class="box">{b.image ? <img src={b.image} alt="" loading="lazy" /> : <Icon name="crown" size={24} />}</span>
+            <div><h3 id={id(b.name)}>{b.name}</h3>{b.nightmare && <span><span class="tag" style={`--c:${DIFFICULTY.Nightmare}`}>Nightmare</span> <span class="muted">{b.nightmare}</span></span>}</div>
+          </div>
+        ))}
+        {world.bosses.length === 0 && <span class="muted">Not listed on the wiki.</span>}
+      </section>
+    </div>
+    {about && <section class="panel"><h2><Icon name="info" color="var(--muted)" />What to expect</h2>{about}</section>}
+    {found.length > 0 && <section class="stack" data-pagefind-ignore><h2 class="h2">Found here</h2>{found.map((i) => <Row row={itemRow(i)} />)}</section>}
+    {articles.has(slug) && <a href={`/wiki/${slug}`}><b>Enemies, traps and the full wiki page ›</b></a>}
+  </div>
+</Shell>
+<style>
+  .hero { display: flex; gap: 16px; align-items: center; justify-content: center; }
+  .level, .boss { display: flex; gap: 10px; align-items: center; padding: 5px 0; }
+  .level > :first-child { width: 92px; flex: none; }
+  h3 { font: 600 15px var(--body); scroll-margin-top: 80px; }
+  h3:target { color: var(--accent); }
+  @media (min-width: 900px) { .hero { justify-content: start; } .hero .huge { width: 82px; height: 82px; } }
+</style>

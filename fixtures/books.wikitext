@@ -1,0 +1,201 @@
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">[[File:Enchants.png|150x150px|frameless]]</span>
+<div class="pb-grow">
+<div class="pb-title">Books</div>
+<div class="pb-row-center">
+<span class="pb-pill">📘 Upgrade System</span>
+<span class="pb-pill pb-pill--alt">✨ Enchantments</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(200,170,255,.16);border:1px solid rgba(200,170,255,.35);display:inline-block;">Overview</div>
+<b>Books</b> are upgrade items in Pixel Blade that provide a <b>buff</b> in exchange for a <b>nerf</b>.
+
+To get books, you must go to the fishing island and fish for pages. 8 pages are needed for 1 book enchant.<br /><br />
+They are divided into two categories: <b>Armor Books</b> and <b>Weapon Books</b>.<br /><br />
+Each book has its own <b>maximum upgrade level</b>, shown with Roman numerals.
+
+Every book has its own buff and nerf for balance, and both the buff and nerf get stronger the higher the level of the book.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Armor Books</div>
+
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Name
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Buff
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Nerf
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Max Level
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Wings
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Gives a permanent double jump. (It can stack with Raven's Shadow Boots' double jump, effectively making it a triple jump.)
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Decreases max energy by 20%.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | I
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Berserk
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Deal more damage with less health (up to 100% multiplier per level).
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Increases ability cooldown by 15% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | II
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Elixir
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Potions are 25% more effective per level.
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Increases ability energy consumption by 5% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | II
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Magnet
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Spirit collection range increases by 100% per level.
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Campfires heal 20% less per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Greed
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Increases loot pulls by 1 per level. 
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Health decreases by 20% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Speed
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Increases speed by 15% per level.
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Lowers Crit Damage by 10% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015);" | Nature
+| style="padding:12px 14px; background:rgba(255,255,255,.015);" | Spirits heal 50% more per level and makes picking up spirits heal teammates.
+| style="padding:12px 14px; background:rgba(255,255,255,.015);" | Decreases rage spirit damage by 20% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Resistance
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Gain a passive 15% shield per level that regenerates. 
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Increases dash regeneration time by 20% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | IV
+|}
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Weapon Books</div>
+
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Name
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Buff
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Nerf
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" | Max Level
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Smite
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Melee hit has a 20% chance to smite, stunning and dealing 50% of your weapon's base damage to an enemy.
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Speed is reduced by 10%.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | I
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03);" | Spear Phish 
+| style="padding:12px 14px; background:rgba(255,255,255,.03);" | Makes spear's alternate ability not consume energy.
+| style="padding:12px 14px; background:rgba(255,255,255,.03);" | Makes spear's alternate ability have a short cooldown. 
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03);" | I
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Wind Gust
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Swinging creates a small wind gust that brings basic enemies (not bosses) in. (The range of the wind gust increases slightly per level.)
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Decreases base damage by 15% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | II
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Stamina Spirits
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Spirits give 250% energy per level.
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Spirits give 15% less speed per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Necromance
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Increases the chance to spawn a Necromancer Ghoul when any teammate kills any enemy (including Bosses) by 15% per level.
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Energy regeneration rate decreases by 10% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Ability Strength
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Increases ability damage by 10% per level. (It only affects abilities that directly deal damage.)
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Increases ability cooldown by 6% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Cripple
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Makes parrying do 25% of your weapon's damage per level, and the parry stun length increases by 100% per level.
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | Increases damage taken by 10% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" | III
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Aerodynamic
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Gives a bigger damage boost the higher your speed. (The damage boost is bigger per level.)
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Health decreases by 20% per level.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | IV
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Overhead
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Increases damage done by 20% per level while airborne.
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Decreases damage done by 10% per level while grounded.
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | IV
+|}
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(180,140,255,.16);border:1px solid rgba(180,140,255,.35);display:inline-block;">Tier List</div><br>This is a General Tier List of all the Enchantments from best to worst. Keep in mind, some Enchantments work better on some sets but worse on others, and some Enchantment combinations are very good while others are not.
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | S Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Magnet, Smite, Wind Gust I, Spear Phish, Greed, Stamina Spirits
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | A Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Speed, Necromance, Aerodynamic, Resistance, Berserk
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | B Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Overhead, Nature
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | C Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Ability Strength, Elixir
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | D Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Wings
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | E Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Wind Gust II
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | F Tier
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Cripple
+|}
+
+<br>Here are some important tips for using these enchantments, as they are better on some sets, but worse for others, and certain Enchantments can either help or sabotage each other:
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Smite
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Worse on Bows.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Wind Gust I
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Better on Weapons with an attack speed greater than 1. Very strong when run with the Smite Enchantment. Never use it on Bows.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Spear Phish
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Only use it on Spears.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Greed and Stamina Spirits
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Best not to run them with the Aerodynamic Enchantment.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Aerodynamic
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Best to run it with the Speed Enchantment, alongside a Ring with Speed as one of its buffs. Best not to run it with the Greed Enchantment or the Stamina Spirits Enchantment.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Resistance
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Best not to run it with the Berserk Enchantment. If you are using Halo with Golden Shield, then only run it at Level I.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Berserk
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Best not to run it with the Resistance Enchantment.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Ability Strength
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Its buff only affects abilities that directly deal damage. Any abilities that do not directly deal damage will not receive its buff, but will receive its nerf.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Wings
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | It can be used to help land more of the Overhead Enchantment's buffs.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Wind Gust II
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Never use it on Bows.
+|-
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Cripple
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" | Never use it on Spears, Dual Blades, or Bows.
+|}
+</div>
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Game Mechanics]]
+[[Category:Upgrades]]
+[[Category:Books]]

@@ -1,0 +1,59 @@
+---
+import type { Drop } from '../../../../shared/types.ts';
+import Icon from '../../components/Icon.astro';
+import Shell from '../../components/Shell.astro';
+import { fishing } from '../../lib/data.ts';
+import { RARITIES, rarityOf } from '../../lib/fishing.ts';
+import { num, type IconName } from '../../lib/look.ts';
+import { FISHING } from '../../lib/rows.ts';
+
+const areas = Map.groupBy(fishing.drops.toSorted((a, b) => b.chance - a.chance), (d) => d.area);
+const most = Math.max(...fishing.drops.map((d) => d.chance));
+const title = (area: string) => (area === 'lobby' ? 'Lobby' : area);
+const iconOf = ({ name }: Drop): IconName =>
+  /boot/i.test(name) ? 'boot' : /key/i.test(name) ? 'key' : /page/i.test(name) ? 'page' : /charm|stone|wish/i.test(name) ? 'gem' : 'fish';
+---
+<Shell section="fishing" title="Fishing chances" list={FISHING} current="/fishing" search={{ kind: 'Fishing', color: '#5dade2', icon: 'fish' }}>
+  <div class="stack">
+    <h1 class="desktop">Fishing chances</h1>
+    <div class="links phone"><a class="button" href="/fishing/calculator">Calculator</a><a class="button quiet" href="/wiki/void-fishing">How to fish</a></div>
+    <div class="legend">{RARITIES.map((r) => <span style={`color:${r.color}`}>● {r.label}</span>)}</div>
+    {[...areas].map(([area, drops]) => (
+      <section aria-label={title(area)}>
+        <h2 class="h2">{title(area)}</h2>
+        <ul class="panel">
+          {drops.map((d) => {
+            const r = rarityOf(d.chance);
+            return (
+              <li style={`--c:${r.color}`}>
+                <span class="box">{d.image ? <img src={d.image} alt="" loading="lazy" /> : <Icon name={iconOf(d)} size={24} />}</span>
+                <b class="name">{d.name}</b><span class="muted rar">{r.label}</span>
+                <span class="bar"><span style={`width:${(d.chance / most) * 100}%`}></span></span>
+                <b class="value">{num(d.chance)}%</b>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+    <p class="muted small">For one catch without any luck. Published on the wiki; the lobby table there adds up to less than 100%, so something is missing from it.</p>
+  </div>
+</Shell>
+<style>
+  .links { display: flex; gap: 10px; }
+  .links a { flex: 1; }
+  .quiet { background: var(--panel); color: var(--text); border: 1px solid var(--field); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; }
+  ul { list-style: none; margin: 0; }
+  li { display: grid; grid-template: 'box name value' 'box rar value' 'box bar value' / 42px minmax(0, 1fr) 62px; gap: 2px 12px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  li:last-child { border: 0; }
+  .box { grid-area: box; } .name { grid-area: name; } .rar { grid-area: rar; font-size: 13px; } .bar { grid-area: bar; } .value { grid-area: value; text-align: right; color: var(--c); }
+  .bar { background: var(--line); border-radius: 4px; height: 6px; overflow: hidden; }
+  .bar span { display: block; height: 100%; min-width: 3px; border-radius: 4px; background: var(--c); }
+  @media (min-width: 900px) {
+    li { grid-template: 'box name rar bar value' / 34px 170px 90px minmax(0, 1fr) 70px; }
+    .box { width: 34px; height: 34px; }
+    .rar { font-size: 15px; }
+    .bar { height: 8px; }
+  }
+</style>

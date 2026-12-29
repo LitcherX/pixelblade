@@ -1,0 +1,108 @@
+﻿{{Statsbox
+|image=DemonFang.png
+|stats-1=Damage: 2805.0<br />Crit: 21.7%<br />Knockback: 2.0<br />Bleed Chance: 20.0%
+|copy-1=1
+
+|stats-2=Damage: 4518.7<br />Crit: 28.5%<br />Knockback: 2.0<br />Bleed Chance: 20.0%
+|copy-2=2
+|coinreq-2=500
+|xpreq-2=4000
+
+|stats-3=Damage: 6478.5<br />Crit: 36.3%<br />Knockback: 2.0<br />Bleed Chance: 35.0%
+Impale dmg, as a multiple of a weapon dmg x1.5 -> x1.75
+|copy-3=4
+|coinreq-3=500
+|xpreq-3=4000
+
+|stats-4=Damage: 8543.3<br />Crit: 44.5%<br />Knockback: 2.0<br />Bleed Chance: 40.0%
+Attack speed increase 1.1 -> 1.2
+|copy-4=7
+|coinreq-4=750
+|xpreq-4=4000
+
+|stats-5=Damage: 10679.3<br />Crit: 53.0%<br />Knockback: 2.0<br />Bleed Chance: 47.5%
+Ability buff:
+Impale dmg, as a multiple of a weapon dmg x1.75 -> x2
+|copy-5=12
+|coinreq-5=750
+|xpreq-5=4000
+
+|stats-6=Damage: 12870.0<br />Crit: 61.7%<br />Knockback: 4.0<br />Bleed Chance: 62.5%
+Attack speed increase 1.1 -> 1.2
+|copy-6=15
+|coinreq-6=1250
+|xpreq-6=4000
+|title=Demonfang Trident}}
+
+<div class="pb-wrapper">
+
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">[[File:DemonFang.png|150x150px|frameless]]</span>
+<div class="pb-grow">
+<div class="pb-title">Demonfang Trident</div>
+<div class="pb-row-center">
+<span class="pb-pill" style="display:block; margin-bottom:10px;>⭐ Rarity: {{Legendary}}</span>
+<span class="pb-pill pb-pill--alt" style="display:block; margin-bottom:10px;>🗡️ Weapon: '''Spear'''</span>
+<span class="pb-pill pb-pill--alt" style="display:block; margin-bottom:10px;>⚡ Attack Speed: '''Medium'''</span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(255,220,140,.16);border:1px solid rgba(255,220,140,.35);display:inline-block;">Overview</div>
+Demonfang Trident is a legendary weapon that used to be obtained during a limited-time event called "Hell Raids". It could be obtained by completing certain Hell Raid quests and opening Devil's Rewards chests (also obtained by completing certain Hell Raid quests), and by Perry the Traveling Merchant for a limited time. Now, it can be permanently obtained in Sunken Depths.
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(255,200,120,.16);border:1px solid rgba(255,200,120,.35);display:inline-block;">Abilities</div>
+
+<div class="pb-row-start-gap" style="margin-bottom:16px;">
+<span class="pb-avatar">[[File:Demon Impale.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Demon Impale</div>
+<div class="pb-description-box">
+Launch your Trident forward, dealing 1.5x dmg. If an enemy is hit, it creates a powerful blood explosion. Every 6s gets a charge, scaling with ability recovery (max 3).
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details — Demon Impale</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile">'''Damage Multiplier'''<br />Thrown Trident itself deals 1.5x dmg.</div>
+<div class="pb-stats-tile">'''Role'''<br />Ideal kiting against all enemies and bosses.</div>
+<div class="pb-stats-tile">'''Successful Strike Effect'''<br />Triggers a powerful explosion: Deals heavy dmg to targeted enemy but little dmg to closeby enemies</div>
+<div class="pb-stats-tile">'''Number Of Charges'''<br />3 charges, means it can be used thrice in a row.</div>
+<div class="pb-stats-tile">'''Charge Time'''<br />3-3.5 seconds per charge: affected by certain books, rings and banners</div>
+</div>
+</div>
+</div>
+
+<div class="pb-panel pb-panel--gallery">
+<div class="pb-panel__title">Gallery</div>
+<!-- Add images or videos here --><gallery>
+</gallery></div>
+
+== Trivia ==
+
+* This is the only non-Vaulted weapon that used to be limited-time to obtain and level up. Now, it can be permanently obtained in Sunken Depths.
+* Demon Impale takes out Korth in mere minutes as of v2.0.0.
+** Although players still must avoid his laser, the laser has been revamped in the update
+
+== Ideal Enchants ==
+* Smite I
+* Overhead IV (only if you can spam jumps and attack)
+* Wind Gust I (optional)
+* Stamina Spirits I-II
+* Spear Phish I
+'''Armor:''' Magnet III + Speed III
+
+''See the full [[Weapons#Ideal Enchants|ideal enchants table]] for all weapons.''
+
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Weapons]]

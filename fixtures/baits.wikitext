@@ -1,0 +1,71 @@
+{| style="width:100%; border-collapse:separate; border-spacing:0; overflow:hidden; border:1px solid rgba(180,140,255,.30); border-radius:14px; background:rgba(20,24,38,.55); box-shadow:0 10px 24px rgba(0,0,0,.18);"
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:75px;" |Icon
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Bait
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:left; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |World
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08);" |Special Lure
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:80px;" |Luck
+! style="padding:12px 14px; background:linear-gradient(180deg, rgba(156,112,214,.96), rgba(112,76,168,.96)); color:white; text-align:center; font-size:14px; border-bottom:1px solid rgba(255,255,255,.08); width:80px;" |Bite
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Worms.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Worms
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Grasslands
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">General</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |+20%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |~7s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Crab_Claws.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Crab Claws
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Ancient Sands
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">General</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |+40%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |~6s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Mini_Sandworm.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Mini Sandworm
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Ancient Sands
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Golden Tooth.png|20x20px|middle]] Tooth
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |+50%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |~4s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Arctic_Berries.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Arctic Berries
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Haunted Tundra
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">General</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |+60%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |~5s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Glowing_Eel.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Glowing Eel
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Haunted Tundra
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Dark Key.png|20x20px|middle]] Dark Key
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |+70%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |~3s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Flesh_Grubs.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Flesh Grubs
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Crimson Abyss
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">General</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |+70%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |~4.5s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Magic_Eyeballs.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Magic Eyeballs
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Crimson Abyss
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Page.png|20x20px|middle]] Page
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |+125%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |~3.5s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Void_Snail.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Void Snail
+| style="padding:12px 14px; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |Sunken Depths
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |<span style="color:rgba(255,255,255,.45);">General</span>
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |+80%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.015); border-bottom:1px solid rgba(255,255,255,.06);" |~4.25s
+|-
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Angler_Fish.png|center|60x60px]]
+| style="padding:12px 14px; font-weight:800; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Angler Fish
+| style="padding:12px 14px; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |Sunken Depths
+| style="padding:12px 14px; text-align:center; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |[[File:Charm.png|20x20px|middle]] Charm
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |+140%
+| style="padding:12px 14px; text-align:center; font-weight:800; color:#f3d7ff; background:rgba(255,255,255,.03); border-bottom:1px solid rgba(255,255,255,.06);" |~2.75s
+|}

@@ -1,0 +1,13 @@
+---
+import type { IconName } from '../lib/look.ts';
+import Icon from './Icon.astro';
+export type Section = 'weapons' | 'fishing' | 'vaulted' | 'worlds' | 'more';
+interface Props { section: Section }
+const { section } = Astro.props;
+const tabs: [Section, string, IconName][] = [
+  ['weapons', 'Weapons', 'sword'], ['fishing', 'Fishing', 'fish'], ['vaulted', 'Vaulted', 'lock'], ['worlds', 'Worlds', 'world'], ['more', 'More', 'more'],
+];
+---
+<nav class="tabs" aria-label="Sections">
+  {tabs.map(([id, label, icon]) => <a href={`/${id}`} aria-current={id === section ? 'page' : undefined}><Icon name={icon} size={20} />{label}</a>)}
+</nav>

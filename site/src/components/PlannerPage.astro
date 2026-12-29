@@ -1,0 +1,15 @@
+---
+import { catalogue } from '../lib/catalogue.ts';
+import { MORE } from '../lib/rows.ts';
+import Planner from './Planner.svelte';
+import Shell from './Shell.astro';
+interface Props { index?: boolean; search?: boolean }
+const { index = false, search = false } = Astro.props;
+---
+<Shell
+  section="more" title={index ? 'More' : 'Build planner'} sub={index ? undefined : 'One mythical slot, as in the game'} list={MORE} current="/planner" phone={index ? 'list' : 'main'}
+  back={index ? undefined : { href: '/more', label: 'More' }} search={search ? { kind: 'Make and share a build', color: '#f2b84b', icon: 'gem' } : undefined}
+>
+  <h1 class="desktop" style="margin-bottom:14px">Build planner</h1>
+  <Planner client:only="svelte" catalogue={catalogue}><p slot="fallback" class="muted">Loading the planner. It needs JavaScript.</p></Planner>
+</Shell>

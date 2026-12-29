@@ -1,0 +1,7 @@
+---
+import WorldPage from '../../components/WorldPage.astro';
+import { slugOf, worlds, type LocalWorld } from '../../lib/data.ts';
+export const getStaticPaths = () => worlds.map((world) => ({ params: { slug: slugOf(world.path) }, props: { world } }));
+const { world } = Astro.props as { world: LocalWorld };
+---
+<WorldPage world={world} />

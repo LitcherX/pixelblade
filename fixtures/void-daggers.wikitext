@@ -1,0 +1,81 @@
+{{Statsbox
+|image=Void Daggers.png
+|stats-1=Damage: 2550.0<br />Crit: 21.7%<br />Attack Speed: 1.0<br />Knockback: 1.5
+Ability unlocked: Void Warp
+|copy-1=4
+|stats-2=Damage: NA<br />Crit: NA<br />Attack Speed: NA<br />Knockback: 1.5
+|copy-2=2
+|coinreq-2=500
+|xpreq-2=4000
+|stats-3=Damage: 5889.5<br />Crit: 36.3%<br />Attack Speed: 1.1<br />Knockback: 1.5
+|copy-3=4
+|coinreq-3=500
+|xpreq-3=4000
+|stats-4=Damage: NA<br />Crit: NA<br />Attack Speed: NA<br />Knockback: NA
+|copy-4=7
+|coinreq-4=750
+|xpreq-4=4000
+|stats-5=Damage: NA<br />Crit: NA<br />Attack Speed: NA<br />Knockback: NA
+|copy-5=12
+|coinreq-5=750
+|xpreq-5=4000
+|stats-6=Damage: NA<br />Crit: NA<br />Attack Speed: NA<br />Knockback: NA
+|copy-6=15
+|coinreq-6=1250
+|xpreq-6=4000
+}}
+
+<div class="pb-wrapper">
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">[[File:Void Daggers.png|150x150px|frameless]]</span>
+<div class="pb-grow">
+<div class="pb-title">Void Daggers</div>
+<div class="pb-row-center">
+<span class="pb-pill" style="display:block; margin-bottom:10px;">⭐ Rarity: {{Legendary}}</span>
+<span class="pb-pill pb-pill--alt" style="display:block; margin-bottom:10px;">🗡️ Weapon: '''Dual Blades'''</span>
+<span class="pb-pill pb-pill--alt" style="display:block; margin-bottom:10px;">⚡ Attack Speed: '''Fast'''</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(255,220,140,.16);border:1px solid rgba(255,220,140,.35);display:inline-block;">Overview</div>
+Void Daggers is a {{Legendary}} pair of dual blades from World 5, Sunken Depths.
+
+Void Daggers lets the wielder hurl both blades and warp to the point of impact, detonating two void blasts that stun and leave enemies vulnerable, making it strong for closing distance and bursting grouped targets.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Ability</div>
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:Void Warp.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Void Warp</div>
+<div class="pb-description-box">Aim and throw your daggers. Where they hit, a void blast strikes everything within 14 studs for 2.4x damage. Then you warp to them: a second blast deals 2.4x damage, stuns and leaves enemies vulnerable (1.5s). You land invulnerable (0.5s).</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details — Void Warp</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Cooldown</b><br>8 seconds</div>
+<div class="pb-stats-tile"><b>Energy Cost</b><br>25</div>
+<div class="pb-stats-tile"><b>Blast Radius</b><br>14 studs</div>
+<div class="pb-stats-tile"><b>Blast Damage</b><br>x2.4 weapon damage (both blasts)</div>
+<div class="pb-stats-tile"><b>Vulnerable</b><br>1.5 seconds</div>
+<div class="pb-stats-tile"><b>Invulnerable (self)</b><br>0.5 seconds on landing</div>
+<div class="pb-stats-tile"><b>Effect</b><br>Damage + Stun + Vulnerability</div>
+<div class="pb-stats-tile"><b>Unlocks</b><br>Tier 1</div>
+</div>
+</div>
+
+== Ideal Enchants ==
+''To be determined.''
+
+''See the full [[Weapons#Ideal Enchants|ideal enchants table]] for all weapons.''
+
+[[Category:Weapons]]

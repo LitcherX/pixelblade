@@ -1,0 +1,116 @@
+{{Statsbox
+|image=BowOfLuna.png
+|stats-1=Damage: 26757.5<br />Crit: 36.3%<br />Attack Speed: 1.3<br />Knockback: 3.0<br />Frost: 50%
+|copy-1=0
+|copy-2=2
+|coinreq-2=1000
+|xpreq-2=4000
+|copy-3=1
+|coinreq-3=1000
+|xpreq-3=4000
+|copy-4=2
+|coinreq-4=1500
+|xpreq-4=4000
+|copy-5=1
+|coinreq-5=2000
+|xpreq-5=4000
+|copy-6=1
+|coinreq-6=2000
+|xpreq-6=4000
+}}
+
+<div class="pb-wrapper">
+<div class="pb-hero">
+<div class="pb-row-center">
+<span class="pb-avatar">[[File:BowOfLuna.png|150x150px|frameless]]</span>
+<div class="pb-grow">
+<div class="pb-title">Bow Of Luna</div>
+<div class="pb-row-center">
+<span class="pb-pill" style="display:block; margin-bottom:10px;">🔒 Vaulted</span>
+<span class="pb-pill pb-pill--alt" style="display:block; margin-bottom:10px;">🏹 Weapon: '''Bow'''</span>
+<span class="pb-pill pb-pill--alt" style="display:block; margin-bottom:10px;">🌍 World 5</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--dark">
+<div style="font-weight:900;margin-bottom:10px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Overview</div>
+Bow Of Luna is a '''Vaulted''' bow and the first Bow-type weapon, themed around frost and the moon. It carries a 50% frost status, and pairs an empowered Awakening shot with a rolling Celestial Snowball that lays down a frost trail. It is a natural pair with the [[Celestial Dragon Armor]].
+
+Bow Of Luna was available during its Vaulted window of '''Dec 17, 2026 - Jan 10, 2027'''. After Tier 1, the remaining tiers cost 2, 1, 2, 1, and 1 copies.
+</div>
+
+<div class="pb-section--alt">
+<div style="font-weight:900;margin-bottom:12px;padding:7px 12px;border-radius:10px;background:rgba(140,170,255,.16);border:1px solid rgba(140,170,255,.35);display:inline-block;">Abilities</div>
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:Awakening.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Awakening - CD 20s, 30 energy</div>
+<div class="pb-description-box">Fire an empowered shot: Luna bites for 1.8x weapon damage and an arrow rain pours down 0.3x every 0.5s. Unlocks at Tier 2.</div>
+</div>
+</div>
+<div class="pb-row-start-gap">
+<span class="pb-avatar">[[File:CelestialSnowball.png|130px|frameless|link=]]</span>
+<div class="pb-minwidth-280">
+<div class="pb-pill pb-pill--large">Celestial Snowball - CD 16s, 25 energy</div>
+<div class="pb-description-box">Roll a snowball that deals 0.4x weapon damage every 0.5s and leaves a frost trail for 4s, dealing 0.15x every 0.5s. Unlocks at Tier 4.</div>
+</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details - Awakening</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Cooldown</b><br>20 seconds</div>
+<div class="pb-stats-tile"><b>Energy Cost</b><br>30</div>
+<div class="pb-stats-tile"><b>Luna Bite</b><br>1.8x weapon damage</div>
+<div class="pb-stats-tile"><b>Arrow Rain</b><br>0.3x every 0.5s</div>
+<div class="pb-stats-tile"><b>Unlocks</b><br>Tier 2</div>
+<div class="pb-stats-tile"><b>Tier Bonuses</b><br>T3: Blast x2.5 -> x3, Stun 0 -> 2, Hunt 10s -> 12.5s · T6: Arrow Rain 5s -> 6.5s</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Ability Details - Celestial Snowball</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Cooldown</b><br>16 seconds</div>
+<div class="pb-stats-tile"><b>Energy Cost</b><br>25</div>
+<div class="pb-stats-tile"><b>Snowball</b><br>0.4x every 0.5s</div>
+<div class="pb-stats-tile"><b>Frost Trail</b><br>4s, 0.15x every 0.5s</div>
+<div class="pb-stats-tile"><b>Unlocks</b><br>Tier 4</div>
+<div class="pb-stats-tile"><b>Tier Bonuses</b><br>T5: Reach +0% -> +25%, Blast x2 -> x2.5</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Tier Costs</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Tier 1</b><br>Unlocked with your first copy</div>
+<div class="pb-stats-tile"><b>Tier 2</b><br>2 copies</div>
+<div class="pb-stats-tile"><b>Tier 3</b><br>1 copy</div>
+<div class="pb-stats-tile"><b>Tier 4</b><br>2 copies</div>
+<div class="pb-stats-tile"><b>Tier 5</b><br>1 copy</div>
+<div class="pb-stats-tile"><b>Tier 6</b><br>1 copy</div>
+</div>
+</div>
+
+<div class="pb-section--details">
+<div class="pb-panel__title">Colorways - 70 Wishes for all six</div>
+<div class="pb-grid-auto-fit">
+<div class="pb-stats-tile"><b>Traditional</b><br>Original colorway (Free)</div>
+<div class="pb-stats-tile"><b>Forged</b><br>10 Wishes</div>
+<div class="pb-stats-tile"><b>Gilded</b><br>10 Wishes</div>
+<div class="pb-stats-tile"><b>Hopper</b><br>10 Wishes</div>
+<div class="pb-stats-tile"><b>Lotus</b><br>20 Wishes</div>
+<div class="pb-stats-tile"><b>Hyperion</b><br>20 Wishes</div>
+</div>
+</div>
+
+== Ideal Enchants ==
+Overhead IV, Aerodynamic IV
+
+''See the full [[Weapons#Ideal Enchants|ideal enchants table]] for all weapons.''
+
+[[Category:Weapons]]

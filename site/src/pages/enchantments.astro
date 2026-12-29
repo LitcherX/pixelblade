@@ -1,0 +1,50 @@
+---
+import Icon from '../components/Icon.astro';
+import Shell from '../components/Shell.astro';
+import { classes, enchantments, rings } from '../lib/data.ts';
+import { rarityColor } from '../lib/look.ts';
+import { MORE } from '../lib/rows.ts';
+
+const id = (kind: string, name: string) => `${kind}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+const groups = [['For weapons', enchantments.filter((e) => e.on === 'weapon')], ['For armor', enchantments.filter((e) => e.on === 'armor')]] as const;
+---
+<Shell section="more" title="Enchantments and rings" list={MORE} current="/enchantments" back={{ href: '/more', label: 'More' }} search={{ kind: 'Effects', icon: 'book' }}>
+  <div class="stack">
+    <h1 class="desktop">Enchantments and rings</h1>
+    <p class="muted">Up to 6 different enchantments on the weapon and 6 on the armor. One ring at a time.</p>
+    <div class="two">
+      {groups.map(([title, list]) => (
+        <section class="stack"><h2 class="h2">{title}</h2>
+          {list.map((e) => (
+            <div class="panel entry" style="--c:#b8c0cc"><span class="box">{e.image ? <img src={e.image} alt="" loading="lazy" /> : <Icon name="book" size={24} />}</span>
+              <div><h3 id={id('ench', e.name)}>{e.name}</h3> <span class="muted small">up to level {ROMAN[e.maxLevel] ?? e.maxLevel}</span><div class="good small">+ {e.buff}</div><div class="bad small">− {e.nerf}</div></div></div>
+          ))}
+        </section>
+      ))}
+    </div>
+    <h2 class="h2">Rings</h2>
+    <p class="muted">The wikis list which bonuses a ring can have, but not how large they are.</p>
+    <div class="grid">
+      {rings.map((r) => (
+        <div class="panel entry" style={`--c:${rarityColor(r.rarity)}`}><span class="box">{r.image ? <img src={r.image} alt="" loading="lazy" /> : <Icon name="ring" size={24} />}</span>
+          <div><h3 id={id('ring', r.name)}>{r.name}</h3> <span class="small" style="color:var(--c)">{r.rarity}</span><div class="good small">+ {r.bonuses.join(', ')}</div></div></div>
+      ))}
+    </div>
+    <h2 class="h2">Classes</h2>
+    <div class="grid">
+      {classes.map((c) => (
+        <div class="panel entry" style={`--c:${rarityColor(c.rarity)}`}><span class="box">{c.image ? <img src={c.image} alt="" loading="lazy" /> : <Icon name="armor" size={24} />}</span>
+          <div><h3 id={id('class', c.name)}>{c.name}</h3> <span class="small muted">{[c.rarity, c.role, c.chance !== undefined && `${c.chance}%`].filter(Boolean).join(', ')}</span>
+            {c.modifiers.map((m) => <div class={`small ${/Cooldown/.test(m) === m.startsWith('-') ? 'good' : 'bad'}`}>{m.replace(/^-/, '−')}</div>)}
+            {c.perks.map((p) => <div class="small"><b>{p.name}:</b> {p.text}</div>)}</div></div>
+      ))}
+    </div>
+  </div>
+</Shell>
+<style>
+  .entry { display: flex; gap: 12px; align-items: start; }
+  .entry h3 { display: inline; font: 600 15px var(--body); scroll-margin-top: 80px; }
+  .entry h3:target { color: var(--accent); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 12px; }
+</style>

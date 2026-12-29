@@ -1,0 +1,6 @@
+---
+import ItemPage from '../../components/ItemPage.astro';
+import { armors } from '../../lib/data.ts';
+import { itemRow } from '../../lib/rows.ts';
+---
+<ItemPage item={armors[0]!} section="more" list={armors.map(itemRow)} home="/armors" label="Armors" index />
